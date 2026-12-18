@@ -157,4 +157,25 @@ if (!Capsule::table('config_app')->where('chave', 'juntos_migrado')->exists()) {
     echo "Ligações entre pessoas: $n.\n";
 }
 
+// Incidente de segurança do alwaysdata (15–16/12/2026): o atacante teve acesso aos ficheiros e às bases
+// de dados alojadas. Tudo o que é segredo guardado na BD passa a ser tratado como roubado. Uma vez só
+// (marcador em config_app), aplicado pelo próprio deploy, sem precisar de SSH:
+//   - 2FA do backoffice: segredos apagados → na próxima entrada configura-se com uma chave nova;
+//   - chaves VAPID: apagadas → o Notificador gera outras; as subscrições do site (feitas com as antigas)
+//     deixam de servir e são apagadas (cada pessoa volta a ligar as notificações no perfil);
+//   - sessões da app Android e "manter sessão iniciada": terminadas → toda a gente volta a entrar.
+// A chave do Firebase (~/firebase-conta.json) e a password do MySQL (config.php) não estão na BD:
+// trocam-se à mão (ver CHANGELOG).
+if (!Capsule::table('config_app')->where('chave', 'incidente_2026_12')->exists()) {
+    $doisFatores = Capsule::table('users')->whereNotNull('totp_segredo')
+        ->update(['totp_segredo' => null, 'totp_passo' => null]);
+    Capsule::table('config_app')->whereIn('chave', ['vapid_publica', 'vapid_privada'])->delete();
+    $subscricoes = Capsule::table('subscricoes')->delete();
+    $tokens      = Capsule::table('tokens')->delete();
+    $sessoes     = Capsule::table('sessoes_longas')->delete();
+    Capsule::table('config_app')->insert(['chave' => 'incidente_2026_12', 'valor' => date('Y-m-d H:i:s')]);
+    echo "Incidente 12/2026: 2FA repostos ($doisFatores), chaves VAPID novas, subscrições apagadas ($subscricoes), "
+        . "sessões terminadas ($tokens da app, $sessoes do site).\n";
+}
+
 echo "Estrutura atualizada.\n";

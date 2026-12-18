@@ -399,6 +399,16 @@ Por fazer (precisa do painel do alwaysdata): utilizador da base de dados só par
 
 ---
 
+## Incidente de segurança do alwaysdata (18 de dezembro de 2026)
+
+O alwaysdata foi invadido a 15–16/12/2026: o atacante teve acesso a tudo o que estava alojado e levou passwords, chaves e tokens que encontrou nos ficheiros. O repo nunca teve segredos (o `config.php` está no `.gitignore` desde o início), mas o servidor tinha.
+
+- **Feito pelo deploy** (`migrate.php`, uma vez só, marcador `incidente_2026_12` em `config_app`): 2FA do backoffice reposto em todas as contas, chaves VAPID novas, subscrições do site apagadas, sessões da app Android e do "manter sessão iniciada" terminadas.
+- **À mão:** chave nova da conta de serviço do Firebase (`~/firebase-conta.json`), password nova do MySQL (`config/config.php`), password e 2FA da conta alwaysdata, e reinstalação limpa (`rm -rf ~/repo-portfolio ~/.anime-a-dois-deploy` e correr o `atualizar.sh`).
+- Depois: voltar a configurar o 2FA do backoffice; quem usava notificações no site volta a ligá-las no perfil.
+
+---
+
 ## 4. O que falta
 
 - Confirmar no telemóvel o arranque sem quadrado. Para ver já, desinstala e volta a instalar a app.
