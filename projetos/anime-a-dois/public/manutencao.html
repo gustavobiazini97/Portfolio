@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt" data-tema="claro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#F5F3F8">
+<meta name="robots" content="noindex">
+<title>Em manutenção · Anime a Dois</title>
+<!-- Página mostrada pelo index.php quando config/manutencao.php tem 'ativa' => true (HTTP 503).
+     Mesmo visual da offline.html: só usa o app.css, sem estilos na página. -->
+<script src="js/tema.js"></script>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="fundo" aria-hidden="true"><i class="orbe orbe-tu"></i><i class="orbe orbe-par"></i></div>
+<main class="ecra">
+  <section class="auth">
+    <div class="auth-cabeca">
+      <img class="logo logo-grande" src="img/logo.svg" alt="" width="96" height="96">
+      <h1 class="auth-titulo">em manutenção</h1>
+      <!-- Os teus episódios estão guardados; a app só está parada enquanto se reforça a segurança -->
+      <p class="auth-sub">estamos a reforçar a segurança; os teus episódios estão guardados. voltamos em breve</p>
+    </div>
+    <a class="btn acao-fundo" href="./">Tentar outra vez</a>
+  </section>
+</main>
+</body>
+</html>

@@ -2,6 +2,19 @@
 // Ponto de entrada único (front controller). Todos os pedidos passam por aqui:
 // index.php?c=<controller>&a=<ação>
 
+// Modo de manutenção (config/manutencao.php): pára tudo antes da sessão e da base de dados.
+// 503 + Retry-After dizem aos browsers e aos motores de busca que é temporário.
+$manutencao = require __DIR__ . '/../config/manutencao.php';
+if (!empty($manutencao['ativa'])) {
+    http_response_code(503);
+    header('Retry-After: 3600');
+    header('Cache-Control: no-store');                  // quando voltar, ninguém fica preso nesta página
+    header('X-Content-Type-Options: nosniff');
+    header('Content-Type: text/html; charset=UTF-8');
+    readfile(__DIR__ . '/manutencao.html');
+    exit;
+}
+
 // Cookie de sessão: inacessível ao JavaScript e não enviado por outros sites.
 // HTTPS direto ou atrás do proxy do alojamento (X-Forwarded-Proto) → cookie só por HTTPS
 $https = !empty($_SERVER['HTTPS']) || ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https';

@@ -406,6 +406,7 @@ O alwaysdata foi invadido a 15–16/12/2026: o atacante teve acesso a tudo o que
 - **Feito pelo deploy** (`migrate.php`, uma vez só, marcador `incidente_2026_12` em `config_app`): 2FA do backoffice reposto em todas as contas, chaves VAPID novas, subscrições do site apagadas, sessões da app Android e do "manter sessão iniciada" terminadas.
 - **À mão:** chave nova da conta de serviço do Firebase (`~/firebase-conta.json`), password nova do MySQL (`config/config.php`), password e 2FA da conta alwaysdata, e reinstalação limpa (`rm -rf ~/repo-portfolio ~/.anime-a-dois-deploy` e correr o `atualizar.sh`).
 - Depois: voltar a configurar o 2FA do backoffice; quem usava notificações no site volta a ligá-las no perfil.
+- **Modo de manutenção ligado** (`config/manutencao.php`, `'ativa' => true`): o site mostra `manutencao.html` (503), a API responde 503 com a mensagem (a app Android mostra-a) e o Fcm não lê a chave do Firebase. Os testes do GitHub desligam-no só na cópia deles. **Para voltar ao normal:** depois de trocar as três passwords/chaves, pôr `'ativa' => false` e fazer commit no `main`.
 
 ---
 

@@ -64,6 +64,16 @@ jobs:
             file_put_contents("config/config.php", "<?php\nreturn " . var_export($c, true) . ";\n");
           '
 
+      # Os testes precisam da app a funcionar: desliga o modo de manutenção só nesta cópia
+      # (o config/manutencao.php do repo pode estar ligado em produção)
+      - name: Desligar a manutenção nos testes
+        run: |
+          php -r '
+            $m = require "config/manutencao.php";
+            $m["ativa"] = false;
+            file_put_contents("config/manutencao.php", "<?php\nreturn " . var_export($m, true) . ";\n");
+          '
+
       - name: Criar as tabelas
         run: php database/migrate.php
 

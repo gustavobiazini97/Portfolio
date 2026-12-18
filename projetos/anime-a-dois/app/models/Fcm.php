@@ -23,6 +23,12 @@ class Fcm
     // Conta de serviço lida do ficheiro, ou null se não existir / estiver incompleta
     public static function conta(): ?array
     {
+        // Modo de manutenção (config/manutencao.php): a chave do Firebase nem é lida → notificações desligadas
+        $manutencao = require dirname(__DIR__, 2) . '/config/manutencao.php';
+        if (!empty($manutencao['ativa'])) {
+            return null;
+        }
+
         $ficheiro = self::$contaFicheiro
             ?? (Database::config()['fcm_conta'] ?? dirname(__DIR__, 3) . '/firebase-conta.json');
         if (!is_file($ficheiro) || !is_readable($ficheiro)) {

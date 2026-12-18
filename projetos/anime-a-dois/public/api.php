@@ -9,6 +9,19 @@
 // Avisos do PHP nunca podem aparecer no meio do JSON
 ini_set('display_errors', '0');
 
+// Modo de manutenção (config/manutencao.php): responde antes de tocar na base de dados.
+// A app Android mostra o campo "mensagem" de qualquer resposta com ok: false.
+$manutencao = require __DIR__ . '/../config/manutencao.php';
+if (!empty($manutencao['ativa'])) {
+    http_response_code(503);
+    header('Retry-After: 3600');
+    header('Cache-Control: no-store');
+    header('X-Content-Type-Options: nosniff');
+    header('Content-Type: application/json; charset=UTF-8');
+    echo json_encode(['ok' => false, 'mensagem' => $manutencao['mensagem'], 'manutencao' => true], JSON_UNESCAPED_UNICODE);
+    exit;
+}
+
 require __DIR__ . '/../app/bootstrap.php';
 
 // Cabeçalhos de segurança (versão da API: só JSON)
