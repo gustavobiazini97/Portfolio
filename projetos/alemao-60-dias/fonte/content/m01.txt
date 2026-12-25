@@ -1,0 +1,551 @@
+%% 1 | Os sons do alemão | Sons e ortografia
+> Ler em voz alta quase qualquer palavra alemã
+> Reconhecer ä, ö, ü e ß e saber escrevê-los
+> Dizer olá e adeus a qualquer hora do dia
+== Boa notícia: o alemão lê-se como se escreve
+O português engole vogais («telefone» soa a «tlfón»). O alemão não: **quase todas as letras se pronunciam** e a mesma combinação soa quase sempre da mesma forma. Depois de aprenderes as regras desta aula, consegues ler palavras que nunca viste.
+Nas aulas encontras uma **pronúncia aproximada** escrita para ouvidos portugueses. A sílaba forte vem em MAIÚSCULAS. É uma muleta: usa sempre também o botão de ouvir.
+== As vogais especiais: ä, ö, ü
+Os dois pontos chamam-se *Umlaut* e mudam mesmo o som (e muitas vezes o significado). *schon* é «já»; *schön* é «bonito».
+| Letra | Como se faz | Exemplo
+| ä | como o «é» de «pé» | *spät* (tarde)
+| ö | diz «ê» com os lábios em posição de «o» | *schön* (bonito)
+| ü | diz «i» com os lábios em posição de «u» | *Tschüss* (adeus)
+Se o teclado não tiver estas letras, escreve-se ae, oe, ue. Na aplicação tens botões para elas.
+== O ß e os grupos de vogais
+O *ß* (*Eszett*) é apenas um «s» forte, como em «massa». Nunca é um «b». Aparece depois de vogal longa ou ditongo: *heißen*.
+| Escreve-se | Lê-se | Exemplo
+| ei | ai | *nein* (não)
+| ie | i longo | *Wien* (Viena)
+| eu / äu | ói | *neu* (novo)
+| au | au | *auf* (em cima de)
+O truque para *ei* e *ie*: lê o nome inglês da **segunda** letra. *ei* → «i» inglês (ai); *ie* → «e» inglês (i).
+== As consoantes que enganam os portugueses
+| Letra | Som | Exemplo
+| w | v | *Wasser* (água) = «VA-ssa»
+| v | f, quase sempre | *Vater* (pai) = «FA-ta»
+| z | ts | *zehn* (dez) = «tsên»
+| j | i, como em «iate» | *ja* (sim) = «iá»
+| s + vogal | z | *Sie* = «zi»
+| sch | x, como em «xá» | *schön*
+| st-, sp- no início | xt, xp | *Straße* (rua)
+| h no início | soprado, como em inglês «house» | *Hallo*
+Depois de vogal, o *h* não se lê: só alonga a vogal (*zehn*).
+== O famoso «ch»
+Tem dois sons, conforme a vogal que vem antes:
+- Depois de *a, o, u, au*: raspado no fundo da garganta, parecido com o «rr» de Lisboa mas sem voz. Escrevemos **rr**: *acht* (oito) = «arrt».
+- Depois de *e, i, ä, ö, ü, ei, eu* ou consoante: um sopro no céu-da-boca, como o início do inglês «huge». Escrevemos **hh**: *ich* (eu) = «ihh».
+== O fim das palavras
+- *-er* no fim soa a um «a» fechado: *Vater* = «FA-ta».
+- *-e* no fim **pronuncia-se** sempre, como o «e» de «de» dito com calma: *danke* = «DAN-ke».
+- *b, d, g* no fim soam a p, t, k: *Tag* = «tak»; *und* = «unt».
+- *-s* no fim é um «ss», nunca o «x» português: *das* = «dass», não «dax».
+- *-ig* no fim lê-se «-ihh» na norma alemã.
+== Maiúsculas: a regra que não existe em português
+Em alemão, **todos os substantivos** se escrevem com maiúscula, em qualquer posição: *der Tag*, *das Wasser*. Isto ajuda-te: numa frase desconhecida, sabes logo quais são os nomes.
+@V
+Hallo | olá | ha-LÔ
+Guten Morgen | bom dia (de manhã) | GU-ten MÓR-guen
+Guten Tag | bom dia / boa tarde | GU-ten tak
+Guten Abend | boa noite (ao chegar) | GU-ten A-bent
+Gute Nacht | boa noite (ao ir dormir) | GU-te narrt
+Tschüss | adeus (informal) | tchüss
+Auf Wiedersehen | adeus (formal) | auf VI-da-zên
+ja | sim | iá
+nein | não | nain
+danke | obrigado | DAN-ke
+bitte | por favor / de nada | BI-te
+und | e | unt
+schön | bonito | xön
+@E
+Guten Morgen! | Bom dia!
+Guten Abend und danke! | Boa noite e obrigado!
+Ja, bitte. | Sim, por favor.
+Nein, danke. | Não, obrigado.
+Danke schön! | Muito obrigado!
+Bitte schön! | De nada!
+Tschüss und gute Nacht! | Adeus e boa noite!
+@D Na padaria, de manhã
+Verkäuferin: Guten Morgen! | Bom dia!
+Kunde: Guten Morgen! | Bom dia!
+Verkäuferin: Bitte schön? | Faça favor?
+Kunde: Ein Wasser, bitte. | Uma água, por favor.
+Verkäuferin: Bitte schön. | Aqui tem.
+Kunde: Danke schön! Auf Wiedersehen! | Muito obrigado! Adeus!
+Verkäuferin: Tschüss! | Adeus!
+@N *Bitte* é a palavra mais útil da língua: «por favor», «de nada», «faça favor» e «aqui tem», conforme a situação. No sul da Alemanha e na Áustria ouvirás também *Grüß Gott* e *Servus*.
+@X
+guten tag => Guten Tag | *Tag* é um substantivo: leva sempre maiúscula.
+Ler «Wasser» com u => ler «VA-ssa» | O *w* alemão é o nosso «v».
+Gute Nacht ao chegar a um jantar => Guten Abend | *Gute Nacht* só se diz quando alguém vai dormir.
+@Q
+m|P|Como se lê o «w» em Wasser?|como v;como u;como f|O *w* alemão soa sempre ao «v» português. Quem soa a «f» é o *v* alemão.
+m|P|Como se lê o «z» em zehn?|ts;z;x|O *z* alemão é sempre «ts», como em «pizza». O som do nosso «z» escreve-se com *s* antes de vogal.
+m|P|Em que palavra se ouve «ai»?|nein;Wien;auf|*ei* lê-se «ai». *ie* (Wien) é um «i» longo e *au* (auf) é «au».
+m|P|Como soa o «d» no fim de und?|t;d;não se lê|No fim da palavra, *b, d, g* perdem a voz e soam a p, t, k: «unt».
+m|P|O «ch» de ich é…|um sopro suave no céu-da-boca;raspado na garganta;igual ao «ch» português|Depois de *i* e *e* o *ch* é suave («ihh»). Só é raspado depois de *a, o, u, au*, como em *acht*.
+m|V|São 20h e entras num restaurante. Dizes:|Guten Abend;Gute Nacht;Guten Morgen|*Guten Abend* é a saudação do fim do dia. *Gute Nacht* é só para quem vai dormir.
+m|O|Qual está bem escrita?|Guten Tag;guten tag;Guten tag|*Tag* é substantivo e leva maiúscula; *Guten* leva-a aqui por ser o início.
+m|O|O que representa o ß?|um s forte;um b;um z|*ß* é um «ss» depois de vogal longa ou ditongo. Na Suíça escreve-se mesmo *ss*.
+g|O|Sch___n! (Bonito!)|ö / oe|*schön* leva *ö*. Sem os pontos, *schon* significa «já».
+g|V|Auf ___! (Adeus, formal)|Wiedersehen|*Auf Wiedersehen* quer dizer, à letra, «até tornar a ver».
+t|V|Obrigado!|Danke / Danke schön|*Danke* basta em qualquer situação; *Danke schön* é um pouco mais caloroso.
+t|V|Não, obrigado.|Nein, danke|Tal como em português: a negação e o agradecimento, separados por vírgula.
+@O
+Guten Morgen! | Bom dia! | guten morgen / guten tag / hallo | Guten Morgen!
+Ein Wasser? | Uma água? | ja bitte / nein danke / ja danke | Ja, bitte.
+@S
+- *ä ö ü* são sons próprios; *ß* é um «s» forte.
+- *ei* = ai, *ie* = i, *eu* = ói, *w* = v, *v* = f, *z* = ts, *j* = i.
+- O *ch* depende da vogal anterior.
+- Todos os substantivos levam maiúscula.
+%% 2 | Tu ou o senhor? | du e Sie
+> Perceber a diferença entre du, ihr e Sie
+> Perguntar e dizer como se está
+> Agradecer, pedir desculpa e ser simpático
+== Porque é que há três maneiras de dizer «você»
+O português europeu distingue «tu» de «o senhor / a senhora». O alemão faz o mesmo, com regras mais claras:
+| Alemão | Para quem | Em português
+| *du* | uma pessoa próxima, criança, colega informal | tu
+| *ihr* | várias pessoas que tratas por tu | vocês (informal)
+| *Sie* | uma ou várias pessoas, formal | o senhor, a senhora, os senhores
+O *Sie* formal escreve-se **sempre com maiúscula**, mesmo no meio da frase. É isso que o distingue, por escrito, de *sie* (ela / eles).
+== Quando usar cada um
+- **Sie**: desconhecidos adultos, lojas, serviços públicos, médico, chefias, pessoas mais velhas.
+- **du**: família, amigos, crianças, colegas da mesma idade, desporto, internet.
+Em caso de dúvida, usa *Sie*. É a pessoa mais velha, ou com cargo mais alto, que propõe passar ao *du*. Em muitas empresas modernas o *du* é regra geral, mas espera que to digam.
+Existem até verbos para isto: *duzen* (tratar por tu) e *siezen* (tratar por *Sie*).
+== «Como estás?» à alemã
+À letra, o alemão pergunta «Como vai a ti?»:
+| Situação | Pergunta | Tradução
+| informal | *Wie geht es dir?* | Como estás?
+| curta | *Wie geht's?* | Como vai isso?
+| formal | *Wie geht es Ihnen?* | Como está o senhor?
+Estas frases aprendem-se inteiras, como blocos. *dir* e *Ihnen* são formas do dativo, um assunto que explicamos na aula 25. Por agora, decora o bloco.
+Para responder: *Gut, danke. Und dir?* (informal) ou *Gut, danke. Und Ihnen?* (formal).
+Atenção cultural: *Wie geht's?* é uma pergunta a sério. Um alemão pode mesmo responder *Nicht so gut*.
+== Senhor e senhora
+*Herr* e *Frau* usam-se com o apelido, nunca com o nome próprio: *Guten Tag, Frau Weber.* A palavra antiga *Fräulein* («menina») já não se usa.
+@V
+du | tu | du
+Sie | o senhor / a senhora | zi
+ihr | vocês | ia
+Herr | senhor | hér
+Frau | senhora / mulher | frau
+Wie geht's? | como vai isso? | vi guêts
+gut | bem / bom | gut
+sehr gut | muito bem | zêa gut
+nicht so gut | não muito bem | nihht zo gut
+es geht | vai-se andando | éss guêt
+schlecht | mal / mau | xlehht
+Entschuldigung | desculpe | ent-XUL-di-gung
+bis bald | até breve | biss balt
+bis morgen | até amanhã | biss MÓR-guen
+@E
+Hallo, wie geht's? | Olá, como vai isso?
+Wie geht es dir? | Como estás?
+Wie geht es Ihnen? | Como está o senhor?
+Danke, sehr gut. | Obrigado, muito bem.
+Gut, danke. Und dir? | Bem, obrigado. E tu?
+Guten Tag, Frau Weber. | Boa tarde, senhora Weber.
+Tschüss, bis morgen! | Adeus, até amanhã!
+@D Dois encontros
+Herr Klein: Guten Tag, Frau Weber. Wie geht es Ihnen? | Boa tarde, senhora Weber. Como está?
+Frau Weber: Danke, sehr gut. Und Ihnen? | Muito bem, obrigada. E o senhor?
+Herr Klein: Auch gut, danke. | Também bem, obrigado.
+Lea: Hallo, Tom! Wie geht's? | Olá, Tom! Como vai isso?
+Tom: Es geht. Und dir? | Vai-se andando. E tu?
+Lea: Sehr gut! Bis bald! | Muito bem! Até breve!
+@N *auch* significa «também» e vai aparecer em quase todas as conversas. Repara que o par formal usa *Ihnen* e o par informal usa *dir*.
+@X
+Wie geht es sie? => Wie geht es Ihnen? | Depois de *es geht* a forma muda: *Ihnen* (formal) ou *dir* (informal).
+Guten Tag, Herr Tom. => Guten Tag, Herr Klein. | *Herr* e *Frau* pedem apelido.
+Wie geht es ihnen? => Wie geht es Ihnen? | A forma formal leva maiúscula.
+@Q
+m|G|Falas com um polícia. Usas:|Sie;du;ihr|Com autoridades e desconhecidos adultos usa-se *Sie*. Tratar um polícia por *du* é visto como falta de respeito.
+m|G|Falas com dois amigos ao mesmo tempo. Usas:|ihr;du;Sie|*du* é só uma pessoa. Para várias pessoas que tratas por tu existe *ihr*.
+m|G|Quem propõe normalmente passar ao «du»?|a pessoa mais velha ou com cargo superior;a pessoa mais nova;ninguém|É uma regra social forte: espera que a outra pessoa ofereça o *du*.
+g|G|Guten Tag, Frau Weber. Wie geht es ___?|Ihnen|*Frau* + apelido pede tratamento formal, logo *Ihnen*, com maiúscula.
+g|G|Hallo, Lea! Wie geht es ___?|dir|Com amigos usa-se *du*, e neste bloco *du* transforma-se em *dir*.
+g|G|Danke, gut. Und ___? (a um amigo)|dir|A resposta mantém a forma da pergunta: *Wie geht es dir?* → *Und dir?*
+m|V|«Es geht.» quer dizer que a pessoa está…|mais ou menos;óptima;atrasada|É o equivalente a «vai-se andando».
+m|V|Pisaste alguém no metro. Dizes:|Entschuldigung!;Bis bald!;Bitte schön!|*Entschuldigung* serve para pedir desculpa e para chamar a atenção de alguém.
+m|O|Qual é a forma formal, no meio de uma frase?|Sie;sie;SIE|O *Sie* formal leva maiúscula. Com minúscula, *sie* é «ela» ou «eles».
+t|V|Muito bem, obrigado.|Sehr gut, danke / Danke, sehr gut|*sehr* = muito, antes de adjectivos e advérbios.
+t|F|Até amanhã!|Bis morgen / Bis morgen!|*bis* = até. *morgen* com minúscula é «amanhã»; *der Morgen* é «a manhã».
+t|F|Boa tarde, senhor Klein.|Guten Tag, Herr Klein|*Herr* seguido do apelido.
+@O
+Wie geht es dir? | Como estás? | gut danke / sehr gut / es geht / nicht so gut / danke gut | Gut, danke. Und dir?
+Wie geht es Ihnen? | Como está o senhor? | gut danke / sehr gut / es geht / danke gut | Danke, gut. Und Ihnen?
+@S
+- *du* (uma pessoa), *ihr* (várias), *Sie* (formal, sempre com maiúscula).
+- *Wie geht es dir?* / *Wie geht es Ihnen?* são blocos para decorar.
+- Na dúvida, *Sie*.
+%% 3 | Ser e estar num só verbo | sein e pronomes
+> Usar todos os pronomes pessoais
+> Conjugar o verbo sein
+> Dizer quem és e como estás
+== Os pronomes pessoais
+O pronome substitui o nome de quem faz a acção. Em português podemos calá-lo («sou português»). Em alemão **é obrigatório**: *Ich bin Portugiese.* Dizer só *bin Portugiese* soa a telegrama.
+| Alemão | Português
+| *ich* | eu
+| *du* | tu
+| *er / sie / es* | ele / ela / «isto, aquilo» (neutro)
+| *wir* | nós
+| *ihr* | vocês
+| *sie* | eles, elas
+| *Sie* | o senhor, a senhora, os senhores
+*ich* escreve-se com minúscula (ao contrário do inglês «I»), excepto no início da frase.
+== Três significados de sie
+*sie* pode ser «ela», «eles/elas» ou, com maiúscula, o tratamento formal. O **verbo** esclarece: *sie ist* = ela é; *sie sind* = eles são.
+== O verbo sein: ser e estar ao mesmo tempo
+O alemão não separa «ser» de «estar». *Ich bin müde* é «estou cansado» e *Ich bin Pedro* é «sou o Pedro». Para um português, é um verbo a menos para aprender. É totalmente irregular, como em todas as línguas, por isso decora-o:
+| Pronome | sein | Português
+| *ich* | *bin* | sou, estou
+| *du* | *bist* | és, estás
+| *er / sie / es* | *ist* | é, está
+| *wir* | *sind* | somos, estamos
+| *ihr* | *seid* | são, estão (vocês)
+| *sie / Sie* | *sind* | são, estão / é, está (formal)
+Ajuda do inglês: *ist* ≈ «is». As formas de *wir*, *sie* e *Sie* são sempre iguais entre si, em todos os verbos no presente. Regra de ouro!
+== Construir a frase
+Estrutura: **pronome + sein + informação**.
+- *Ich bin müde.* Estou cansado.
+- *Sie ist nett.* Ela é simpática.
+- *Wir sind hier.* Estamos aqui.
+O adjectivo depois de *sein* **não muda**: *er ist müde, sie ist müde, wir sind müde*. Nada de concordância em género ou número. Mais fácil do que em português!
+== Profissões e nacionalidades
+Dizem-se **sem artigo**, como em português: *Ich bin Student.* A forma feminina faz-se quase sempre com *-in*: *Student → Studentin*, *Portugiese → Portugiesin*.
+@V
+ich | eu | ihh
+er | ele | êa
+sie | ela / eles | zi
+wir | nós | via
+sein | ser / estar | zain
+müde | cansado | MÜ-de
+nett | simpático | nét
+hier | aqui | hia
+aus Portugal | de Portugal | auss PÓR-tu-gal
+der Student; die Studenten | o estudante | xtu-DENT
+die Studentin; die Studentinnen | a estudante | xtu-DEN-tin
+der Freund; die Freunde | o amigo | froint
+die Freundin; die Freundinnen | a amiga | FROIN-din
+auch | também | aurr
+@E
+Ich bin Student. | Sou estudante.
+Du bist sehr nett. | És muito simpático.
+Er ist müde. | Ele está cansado.
+Sie ist aus Portugal. | Ela é de Portugal.
+Wir sind hier. | Estamos aqui.
+Ihr seid Freunde. | Vocês são amigos.
+Sie sind auch müde. | Eles também estão cansados.
+Sind Sie Frau Weber? | É a senhora Weber?
+@D No primeiro dia do curso
+Marta: Hallo! Ich bin Marta. | Olá! Sou a Marta.
+Jonas: Hallo, Marta! Ich bin Jonas. | Olá, Marta! Sou o Jonas.
+Marta: Bist du Student? | És estudante?
+Jonas: Ja, ich bin Student. Und du? | Sim, sou estudante. E tu?
+Marta: Ich bin auch Studentin. Ich bin aus Portugal. | Também sou estudante. Sou de Portugal.
+Jonas: Sehr schön! | Que bom!
+@N Para perguntar, basta trocar a ordem: *du bist* → *bist du?* Tratamos disto a fundo na aula 13.
+@X
+Bin müde. => Ich bin müde. | O pronome sujeito é obrigatório em alemão.
+Ihr sind Freunde. => Ihr seid Freunde. | *ihr* tem forma própria: *seid*.
+Wir sind müden. => Wir sind müde. | Depois de *sein* o adjectivo nunca muda.
+@Q
+g|C|Ich ___ müde. (sein)|bin|*ich* → *bin*. É a única pessoa com esta forma.
+g|C|Du ___ nett. (sein)|bist|*du* → *bist*. Quase todos os verbos em *du* acabam em *-st*.
+g|C|Ihr ___ hier. (sein)|seid|*ihr* → *seid*, com *d*. *seit* com *t* é outra palavra («desde»).
+g|C|Lea und Tom ___ Freunde. (sein)|sind|*Lea und Tom* = eles, logo *sie sind*.
+g|C|Herr Klein, ___ Sie müde? (sein)|sind|O *Sie* formal usa sempre a forma do plural: *sind*.
+m|G|«Sie ist nett.» quer dizer:|Ela é simpática.;Eles são simpáticos.;O senhor é simpático.|*ist* é singular, por isso *sie* = ela. Com *sind* seria «eles» ou «o senhor».
+m|G|«Estou aqui.»|Ich bin hier.;Bin hier.;Ich ist hier.|O pronome não se omite e *ich* pede *bin*.
+m|G|Uma mulher diz que é estudante:|Ich bin Studentin.;Ich bin Student.;Ich bin eine Student.|O feminino faz-se com *-in*, e a profissão dispensa artigo.
+m|G|Quantos verbos alemães traduzem «ser» e «estar»?|um: sein;dois: sein e haben;três|*sein* cobre os dois. *haben* significa «ter».
+t|F|Nós estamos cansados.|Wir sind müde|O adjectivo não leva plural depois de *sein*.
+t|F|Ele também é simpático.|Er ist auch nett|*auch* vem depois do verbo.
+t|F|Ela é de Portugal.|Sie ist aus Portugal|*aus* indica origem.
+@O
+Bist du müde? | Estás cansado? | ja ich bin müde / nein ich bin nicht müde / ja sehr / nein | Ja, ich bin müde.
+Bist du aus Portugal? | És de Portugal? | ja ich bin aus portugal / ja / nein ich bin aus … | Ja, ich bin aus Portugal.
+@S
+- *ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind*.
+- *sein* = ser + estar.
+- O pronome sujeito é obrigatório; o adjectivo depois de *sein* não muda.
+%% 4 | Chamo-me, venho, moro | Presente regular
+> Conjugar verbos regulares no presente
+> Fazer perguntas com wer, wie, wo e woher
+> Apresentar-te completamente
+== Como funciona um verbo alemão
+O infinitivo acaba quase sempre em *-en*: *wohnen* (morar). Tira o *-en* e ficas com a **raiz**: *wohn-*. A cada pessoa junta-se uma terminação:
+| Pronome | Terminação | wohnen
+| *ich* | -e | *wohne*
+| *du* | -st | *wohnst*
+| *er / sie / es* | -t | *wohnt*
+| *wir* | -en | *wohnen*
+| *ihr* | -t | *wohnt*
+| *sie / Sie* | -en | *wohnen*
+Esta tabela serve para a esmagadora maioria dos verbos. Repara: *wir*, *sie* e *Sie* são iguais ao infinitivo.
+== Um presente que faz o trabalho de três
+O presente alemão traduz «moro», «estou a morar» e até futuro próximo. **Não existe** um equivalente gramatical a «estou a fazer»: *Ich lerne Deutsch* é «aprendo alemão» e «estou a aprender alemão».
+== Pequenos ajustes de pronúncia
+- Raiz terminada em *-t* ou *-d*: mete-se um *e* para se conseguir dizer: *arbeiten → du arbeitest, er arbeitet*.
+- Raiz terminada em *-s, -ß, -z*: em *du* junta-se só *-t*: *heißen → du heißt*.
+== As palavras interrogativas
+Quase todas começam por W (lê-se «v»):
+| Palavra | Significado | Exemplo
+| *wer* | quem | *Wer ist das?*
+| *was* | o que | *Was ist das?*
+| *wie* | como | *Wie heißt du?*
+| *wo* | onde (lugar fixo) | *Wo wohnst du?*
+| *woher* | de onde | *Woher kommst du?*
+Cuidado com o inglês: *wer* não é «where», é **quem**; *wo* não é «who», é **onde**.
+Estrutura: **interrogativo + verbo + sujeito**. O verbo vem logo a seguir à palavra W.
+== heißen: «chamar-se» sem o «se»
+Em alemão não há «me/te/se» aqui: *Ich heiße Ana* é à letra «eu chamo Ana».
+== aus e in
+*aus* = de (origem): *Ich komme aus Porto.* *in* = em: *Ich wohne in Leiria.* Cidades e a maioria dos países não levam artigo.
+@V
+heißen | chamar-se | HAI-ssen
+kommen | vir | KÓ-men
+wohnen | morar | VO-nen
+lernen | aprender / estudar | LÉR-nen
+arbeiten | trabalhar | AR-bai-ten
+wer | quem | vêa
+was | o que | vass
+wie | como | vi
+wo | onde | vo
+woher | de onde | vo-HÊA
+aus | de (origem) | auss
+in | em | in
+der Name; die Namen | o nome | NA-me
+Deutsch | alemão (língua) | dóitch
+jetzt | agora | ietst
+@E
+Ich heiße Pedro. | Chamo-me Pedro.
+Wie heißt du? | Como te chamas?
+Ich komme aus Portugal. | Venho de Portugal.
+Woher kommen Sie? | De onde vem o senhor?
+Wir wohnen in Leiria. | Moramos em Leiria.
+Wo arbeitet er? | Onde trabalha ele?
+Ich lerne jetzt Deutsch. | Agora estou a aprender alemão.
+Wer ist das? | Quem é aquele?
+@D No comboio para Berlim
+Clara: Hallo, ich heiße Clara. Und wie heißt du? | Olá, chamo-me Clara. E tu, como te chamas?
+Rui: Ich heiße Rui. | Chamo-me Rui.
+Clara: Woher kommst du, Rui? | De onde vens, Rui?
+Rui: Ich komme aus Portugal, aus Leiria. Und du? | Venho de Portugal, de Leiria. E tu?
+Clara: Ich komme aus Wien. Ich wohne jetzt in Berlin. | Venho de Viena. Agora moro em Berlim.
+Rui: Und was machst du in Berlin? | E o que fazes em Berlim?
+Clara: Ich arbeite. Und ich lerne Portugiesisch! | Trabalho. E estou a aprender português!
+@N *Was machst du?* («o que fazes?») vem do verbo regular *machen*. Já o sabes conjugar.
+@X
+Ich heiße mich Ana. => Ich heiße Ana. | *heißen* não é reflexivo.
+Du arbeitst. => Du arbeitest. | Raiz em *-t*: acrescenta-se *e*.
+Ich bin lerne Deutsch. => Ich lerne Deutsch. | Não há «estar a + verbo»; usa só o presente.
+@Q
+g|C|Ich ___ in Leiria. (wohnen)|wohne|*ich* → terminação *-e*: *wohn-e*.
+g|C|Er ___ aus Berlin. (kommen)|kommt|*er* → terminação *-t*: *komm-t*.
+g|C|Du ___ Pedro. (heißen)|heißt / heisst|A raiz acaba em *ß*, por isso em *du* junta-se só *-t*.
+g|C|Sie ___ in Wien. (ela, arbeiten)|arbeitet|A raiz acaba em *-t*: mete-se um *e* antes da terminação.
+g|C|Wir ___ Deutsch. (lernen)|lernen|*wir* é igual ao infinitivo.
+g|G|___ kommst du? Aus Portugal.|Woher|A resposta indica origem (*aus*), logo a pergunta é *woher* (de onde).
+g|G|___ ist das? Das ist Lea.|Wer|A resposta é uma pessoa: *wer* = quem.
+m|G|«Onde moras?»|Wo wohnst du?;Wer wohnst du?;Woher wohnst du?|*wo* = onde. *wer* = quem (não confundir com o inglês «where»).
+m|G|«Ich lerne Deutsch.» pode querer dizer:|«Aprendo» e «estou a aprender» alemão;só «aprendo alemão»;«aprendi alemão»|O presente cobre os dois sentidos, porque não há forma própria para «estar a».
+t|F|Como te chamas?|Wie heißt du / Wie heisst du / Wie heißt du?|Interrogativo + verbo + sujeito. O alemão pergunta «como», tal como nós.
+t|F|Venho de Portugal.|Ich komme aus Portugal|Origem = *aus*. O pronome *ich* é obrigatório.
+t|F|Ela trabalha em Berlim.|Sie arbeitet in Berlin|*arbeiten* leva *-et* na 3.ª pessoa.
+@O
+Wie heißt du? | Como te chamas? | ich heiße … / ich bin … / mein name ist … | Ich heiße Gustavo.
+Woher kommst du? | De onde vens? | ich komme aus … / aus … / ich bin aus … | Ich komme aus Portugal.
+Wo wohnst du? | Onde moras? | ich wohne in … / in … | Ich wohne in Leiria.
+@R O Tiago apresenta-se
+Hallo! Ich heiße Tiago und ich komme aus Portugal. Ich wohne jetzt in Berlin. Ich arbeite hier und ich lerne Deutsch. Meine Freundin heißt Anna. Sie kommt aus Wien. Sie ist sehr nett.
+? Wo wohnt Tiago? | in Berlin;in Portugal;in Wien | O texto diz *Ich wohne jetzt in Berlin*. De Portugal, ele **vem** (*komme aus*).
+? Quem é de Viena? | Anna;Tiago;os dois | *Sie kommt aus Wien*: *sie* refere-se à Anna.
+@S
+- Terminações: *-e, -st, -t, -en, -t, -en*.
+- Raiz em *-t/-d* mete um *e*; raiz em *-ß/-s/-z* leva só *-t* em *du*.
+- *wer* = quem, *wo* = onde, *woher* = de onde.
+- O presente traduz também «estar a».
+%% 5 | Números e contactos | Números 0–20
+> Contar de 0 a 20
+> Dar o número de telefone e soletrar o nome
+> Dizer que não percebeste
+== Os números de 0 a 12: decorar
+Tal como em português até ao quinze, os primeiros são palavras próprias:
+| | |
+| 0 *null* | 1 *eins* | 2 *zwei*
+| 3 *drei* | 4 *vier* | 5 *fünf*
+| 6 *sechs* | 7 *sieben* | 8 *acht*
+| 9 *neun* | 10 *zehn* | 11 *elf*
+| 12 *zwölf* | |
+Pistas de pronúncia: *zwei* = «tsvai»; *vier* = «fia»; *sechs* = «zéks» (aqui *chs* lê-se «ks»).
+== De 13 a 19: unidade + zehn
+O alemão diz **primeiro a unidade**: 13 = «três-dez». Compara com o inglês «four-teen».
+- *dreizehn* 13, *vierzehn* 14, *fünfzehn* 15, *achtzehn* 18, *neunzehn* 19.
+Duas formas encolhem: **sechzehn** (16, sem o *s*) e **siebzehn** (17, sem o *-en*).
+E 20 é *zwanzig*.
+== eins ou ein?
+Ao contar sozinho diz-se *eins*. Antes de um nome passa a *ein* ou *eine*: *ein Freund*, um amigo. Explicamos na aula 8.
+Ao telefone ouvirás *zwo* em vez de *zwei*, para não se confundir com *drei*.
+== Dar o número de telefone
+Diz-se algarismo a algarismo, ou em pares:
+- *Wie ist deine Telefonnummer?* Qual é o teu número de telefone?
+- *Meine Nummer ist null eins sieben sechs…*
+Repara no *wie* (como): o alemão pergunta «**como** é o teu número?».
+== Soletrar
+O nome das letras é parecido com o nosso, com excepções: A «á», E «ê», I «i», J «iót», V «fau», W «vê», Y «ÜP-si-lon», Z «tset», ß «ess-TSET». Pergunta-se: *Wie schreibt man das?* (Como se escreve isso?)
+*man* é um sujeito impessoal, como o nosso «se»: *man schreibt* = escreve-se.
+== O kit de sobrevivência
+Quando não percebes, tens estas frases:
+- *Ich verstehe nicht.* Não percebo.
+- *Noch einmal, bitte.* Outra vez, por favor.
+- *Langsam, bitte.* Devagar, por favor.
+*nicht* é «não» dentro da frase. *nein* é só a resposta «não».
+@V
+eins | um (número) | ainss
+zwei | dois | tsvai
+drei | três | drai
+fünf | cinco | fünf
+sieben | sete | ZI-ben
+acht | oito | arrt
+zehn | dez | tsên
+zwölf | doze | tsvölf
+sechzehn | dezasseis | ZEHH-tsên
+siebzehn | dezassete | ZIP-tsên
+zwanzig | vinte | TSVAN-tsihh
+die Nummer; die Nummern | o número | NU-ma
+das Telefon; die Telefone | o telefone | TÊ-le-fon
+schreiben | escrever | XRAI-ben
+verstehen | perceber / compreender | fea-XTÊ-en
+langsam | devagar | LANG-zam
+noch einmal | outra vez | nórr AIN-mal
+nicht | não (na frase) | nihht
+@E
+Meine Nummer ist null acht neun. | O meu número é zero oito nove.
+Wie ist deine Nummer? | Qual é o teu número?
+Ich verstehe nicht. | Não percebo.
+Noch einmal, bitte. | Outra vez, por favor.
+Langsam, bitte! | Devagar, por favor!
+Wie schreibt man das? | Como se escreve isso?
+Zwei und drei ist fünf. | Dois e três são cinco.
+@D Na recepção
+Mitarbeiter: Wie heißen Sie, bitte? | Como se chama, por favor?
+Inês: Ich heiße Inês Matos. | Chamo-me Inês Matos.
+Mitarbeiter: Entschuldigung, wie schreibt man das? | Desculpe, como se escreve isso?
+Inês: M – A – T – O – S. | M-A-T-O-S.
+Mitarbeiter: Danke. Und wie ist Ihre Telefonnummer? | Obrigado. E qual é o seu número de telefone?
+Inês: Null eins sieben zwei, fünf acht neun. | Zero um sete dois, cinco oito nove.
+Mitarbeiter: Langsam, bitte. Noch einmal! | Devagar, por favor. Outra vez!
+@N *deine* = «tua», informal; *Ihre* = «sua», formal e com maiúscula. O possessivo é tema da aula 10.
+@X
+sechszehn => sechzehn | 16 perde o *s* de *sechs*.
+siebenzehn => siebzehn | 17 perde o *-en* de *sieben*.
+Ich nein verstehe. => Ich verstehe nicht. | Dentro da frase usa-se *nicht*, depois do verbo.
+@Q
+g|V|dez + três = ___ (por extenso)|dreizehn|Primeiro a unidade, depois *zehn*: *drei* + *zehn*.
+g|O|16 = ___ (por extenso)|sechzehn|Cai o *s* de *sechs* para se conseguir pronunciar.
+g|O|17 = ___ (por extenso)|siebzehn|Cai o *-en* de *sieben*.
+g|V|8 = ___ (por extenso)|acht|*acht*: «ch» raspado, porque vem depois de *a*.
+g|V|12 = ___ (por extenso)|zwölf / zwoelf|Palavra própria, com *ö*.
+m|V|«neunzehn» é:|19;9;90|*neun* (9) + *zehn* (10).
+m|V|«vierzehn» é:|14;40;4|*vier* + *zehn* = 14. *vierzig* seria 40.
+m|G|«Não percebo.»|Ich verstehe nicht.;Ich verstehe nein.;Ich nicht verstehe.|*nicht* nega a frase e aqui vem depois do verbo. *nein* só serve como resposta.
+m|V|Ao telefone, «zwo» quer dizer:|dois;doze;vinte|*zwo* evita a confusão entre *zwei* e *drei*.
+m|G|«Wie schreibt man das?» significa:|Como se escreve isso?;Quem escreveu isso?;Escreve-me isso.|*man* + verbo = sujeito impessoal, como o nosso «se».
+t|F|Devagar, por favor.|Langsam, bitte / Bitte langsam|*langsam* = devagar ou lento.
+t|F|Qual é o teu número?|Wie ist deine Nummer / Wie ist deine Telefonnummer|O alemão usa *wie* (como), não «qual».
+@O
+Wie ist deine Telefonnummer? | Qual é o teu número de telefone? (inventa um) | meine nummer ist … / meine telefonnummer ist … / null … | Meine Nummer ist null neun eins sieben.
+Verstehst du das? | Percebes isto? | ja ich verstehe / nein ich verstehe nicht / ich verstehe nicht | Ich verstehe nicht. Noch einmal, bitte.
+@S
+- 0–12 decoram-se; 13–19 = unidade + *zehn* (*sechzehn*, *siebzehn* encolhem).
+- *Wie ist deine Nummer?* pergunta «como», não «qual».
+- *nicht* nega a frase; *nein* responde.
+%% 6 | Revisão: conhecer alguém | Revisão do módulo 1 | R
+> Juntar saudações, apresentação e números numa conversa
+> Consolidar sein e o presente regular
+> Avaliar o módulo 1
+== O mapa do módulo
+Em cinco dias aprendeste o suficiente para conhecer uma pessoa. Confirma se dominas cada linha:
+| Para… | Dizes
+| cumprimentar | *Guten Tag! / Hallo!*
+| perguntar o nome | *Wie heißt du? / Wie heißen Sie?*
+| dizer a origem | *Ich komme aus Portugal.*
+| dizer onde moras | *Ich wohne in Leiria.*
+| perguntar como está | *Wie geht es dir? / Wie geht es Ihnen?*
+| pedir para repetir | *Noch einmal, bitte.*
+== Os dois padrões verbais lado a lado
+| | sein (irregular) | wohnen (regular)
+| *ich* | *bin* | *wohne*
+| *du* | *bist* | *wohnst*
+| *er / sie* | *ist* | *wohnt*
+| *wir* | *sind* | *wohnen*
+| *ihr* | *seid* | *wohnt*
+| *sie / Sie* | *sind* | *wohnen*
+Procura o que é comum: *du* acaba em *-st*, *er/sie* e *ihr* acabam em *-t* ou *-d*, e *wir = sie = Sie*.
+== Apresentar outra pessoa
+*Das ist…* («este/esta é…») serve para apresentar qualquer pessoa ou coisa: *Das ist Marta. Sie kommt aus Porto.* No plural: *Das sind Marta und Rui.*
+O *das* aqui não muda com o género. É um «isto» universal.
+== Formal ou informal: muda tudo ao mesmo tempo
+| Informal | Formal
+| *Wie heißt du?* | *Wie heißen Sie?*
+| *Woher kommst du?* | *Woher kommen Sie?*
+| *Und dir?* | *Und Ihnen?*
+| *Tschüss!* | *Auf Wiedersehen!*
+Não mistures: *Guten Tag, Frau Weber, wie heißt du?* soa estranho.
+@V
+das ist | este é / isto é | dass ist
+das sind | estes são | dass zint
+freut mich | prazer em conhecer | froit mihh
+willkommen | bem-vindo | vil-KÓ-men
+machen | fazer | MA-rren
+sprechen | falar | XPRE-hhen
+Portugiesisch | português (língua) | pór-tu-GUI-zix
+Englisch | inglês (língua) | ÊNG-lix
+ein bisschen | um pouco | ain BISS-hhen
+@E
+Das ist Marta. | Esta é a Marta.
+Das sind Rui und Clara. | Estes são o Rui e a Clara.
+Freut mich! | Prazer em conhecer!
+Ich spreche Portugiesisch und Englisch. | Falo português e inglês.
+Ich spreche ein bisschen Deutsch. | Falo um pouco de alemão.
+Was machen Sie in Berlin? | O que faz em Berlim?
+@D Uma festa em Berlim
+Clara: Rui, das ist Jonas. Jonas, das ist Rui. | Rui, este é o Jonas. Jonas, este é o Rui.
+Jonas: Freut mich! Woher kommst du? | Prazer! De onde vens?
+Rui: Ich komme aus Portugal. Ich wohne jetzt hier. | Venho de Portugal. Agora moro aqui.
+Jonas: Du sprichst sehr gut Deutsch! | Falas muito bem alemão!
+Rui: Danke! Ein bisschen. Langsam, bitte! | Obrigado! Um pouco. Devagar, por favor!
+Jonas: Willkommen in Berlin! | Bem-vindo a Berlim!
+@N *du sprichst*: o verbo *sprechen* muda a vogal em *du* e *er*. É um grupo de verbos que vais conhecer na aula 14.
+@X
+Das sind Marta. => Das ist Marta. | Uma pessoa = *ist*; várias = *sind*.
+Ich spreche deutsch gut. => Ich spreche gut Deutsch. | A língua é substantivo (maiúscula) e *gut* vem antes.
+@Q
+g|C|Das ___ Rui und Clara. (sein)|sind|Duas pessoas: *sind*.
+g|C|___ du Student? (sein)|Bist|*du* → *bist*.
+g|C|Woher ___ ihr? (kommen)|kommt|*ihr* → terminação *-t*.
+g|C|Frau Weber, wo ___ Sie? (arbeiten)|arbeiten|*Sie* formal = forma do infinitivo.
+g|G|Guten Tag, Herr Klein! Wie heißen ___?|Sie|*Herr* + apelido é tratamento formal: *Sie*, com maiúscula.
+m|G|Qual é a conversa coerente?|Hallo Lea, wie geht es dir?;Hallo Lea, wie geht es Ihnen?;Frau Weber, wie geht es dir?|Nome próprio + *Hallo* pede *dir*; apelido pede *Ihnen*.
+m|V|Conheceste alguém agora. Dizes:|Freut mich!;Bis bald!;Noch einmal!|*Freut mich* = «alegra-me», ou seja, «prazer».
+m|G|Resposta certa a «Wer ist das?»|Das ist Jonas.;Das ist in Berlin.;Aus Portugal.|*Wer* pergunta por uma pessoa.
+t|F|Falo um pouco de alemão.|Ich spreche ein bisschen Deutsch|*ein bisschen* + língua, sem «de».
+t|F|Esta é a Clara.|Das ist Clara|Os nomes de pessoas não levam artigo na língua cuidada.
+t|F|O senhor vem de Berlim?|Kommen Sie aus Berlin|Na pergunta de sim/não, o verbo vai para o início.
+@O
+Wie heißt du? | Como te chamas? | ich heiße … / ich bin … / mein name ist … | Ich heiße Gustavo.
+Woher kommst du? | De onde vens? | ich komme aus … / aus … | Ich komme aus Portugal.
+Sprichst du Deutsch? | Falas alemão? | ja ein bisschen / ich spreche ein bisschen deutsch / ein bisschen / ja | Ja, ein bisschen.
+@R Quatro amigos em Berlim
+Das ist Marta. Sie kommt aus Portugal und wohnt in Berlin. Sie lernt Deutsch. Das ist Jonas. Er kommt aus Berlin und spricht ein bisschen Portugiesisch. Clara und Rui sind auch hier. Clara arbeitet in Berlin. Rui ist Student. Sie sind Freunde.
+? Wer lernt Deutsch? | Marta;Jonas;Clara | *Sie lernt Deutsch* refere-se à Marta.
+? Que língua fala o Jonas «um pouco»? | português;alemão;inglês | *Er spricht ein bisschen Portugiesisch.*
+? Was macht Clara? | Sie arbeitet.;Sie lernt Deutsch.;Sie ist Studentin. | *Clara arbeitet in Berlin.* Quem é estudante é o Rui.
+@S
+- Já consegues apresentar-te, apresentar outros e pedir ajuda.
+- *Das ist / das sind* apresenta pessoas e coisas.
+- Mantém o registo: tudo informal ou tudo formal.

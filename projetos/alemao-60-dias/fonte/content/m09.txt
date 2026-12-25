@@ -1,0 +1,502 @@
+%% 49 | O carro velho, a casa nova | Adjectivos I
+> Usar adjectivos antes do nome com artigo definido
+> Perceber a lógica das terminações
+> Descrever pessoas e roupa
+== Quando é que o adjectivo muda
+- **Depois do verbo** não muda: *Das Auto ist alt.*
+- **Antes do nome** ganha uma terminação: *das alt**e** Auto*.
+Em português o adjectivo concorda sempre; em alemão só quando está encostado ao nome, e vem sempre **antes** dele.
+== Depois de der, die, das: só -e ou -en
+| | masc. | fem. | neutro | plural
+| Nom. | *der alt**e** Mann* | *die alt**e** Frau* | *das alt**e** Haus* | *die alt**en** Häuser*
+| Acus. | *den alt**en** Mann* | *die alt**e** Frau* | *das alt**e** Haus* | *die alt**en** Häuser*
+| Dat. | *dem alt**en** Mann* | *der alt**en** Frau* | *dem alt**en** Haus* | *den alt**en** Häusern*
+== A lógica
+O artigo *der/die/das* já mostra género e caso. O adjectivo pode descansar e leva a terminação fraca. Em vez de decorar doze casas, decora duas ideias:
+- **-e** nas cinco casas «de dicionário»: nominativo singular (*der, die, das*) e os acusativos iguais ao nominativo (*die, das*).
+- **-en** em tudo o resto: plural, dativo e *den*.
+Ou mais curto: **se o artigo mudou em relação ao dicionário, ou se é plural, *-en***.
+== Outras palavras que funcionam assim
+*dieser* (este), *jeder* (cada), *welcher* (qual): *dies**er** alt**e** Mann, jed**en** Tag, welch**e** neu**e** Lampe?*
+*dieser, diese, dieses* tem as terminações do artigo definido e serve para apontar: *Dieses Hemd gefällt mir.*
+== Perguntar qual
+*Welcher Pullover gefällt dir? — Der blau**e**.* Pode omitir-se o nome: «o azul». A terminação fica.
+== Cores que não mudam
+*rosa* e *lila* são invariáveis na norma: *das rosa Kleid*. *dunkel* perde um *e* (*die dunkle Hose*) e *hoch* passa a *hoh-* (*der hohe Berg*).
+@V
+das Hemd; die Hemden | a camisa | hémt
+die Hose; die Hosen | as calças | HO-ze
+das Kleid; die Kleider | o vestido | klait
+der Pullover; die Pullover | a camisola | pu-LO-va
+die Jacke; die Jacken | o casaco (curto) | IA-ke
+der Schuh; die Schuhe | o sapato | xu
+der Rock; die Röcke | a saia | rók
+dieser | este | DI-za
+jeder | cada | IÊ-da
+anprobieren | experimentar (roupa) | AN-pro-bi-ren
+tragen | usar (roupa) / levar | TRA-guen
+gelb | amarelo | guélp
+braun | castanho | braun
+die Größe; die Größen | o tamanho | GRÖ-sse
+@E
+Der blaue Pullover gefällt mir. | Gosto da camisola azul.
+Ich nehme die schwarze Hose. | Levo as calças pretas.
+Kann ich dieses Hemd anprobieren? | Posso experimentar esta camisa?
+Siehst du den alten Mann dort? | Vês aquele homem velho ali?
+Die neuen Schuhe waren teuer. | Os sapatos novos foram caros.
+Sie wohnt in dem kleinen Haus. | Ela mora na casa pequena.
+Welche Größe haben Sie? | Que tamanho veste?
+Er trägt immer die braune Jacke. | Ele usa sempre o casaco castanho.
+@D Na loja de roupa
+Verkäuferin: Kann ich Ihnen helfen? | Posso ajudar?
+Rui: Ja, ich suche einen Pullover. Der blaue dort gefällt mir. | Sim, procuro uma camisola. Aquela azul agrada-me.
+Verkäuferin: Welche Größe haben Sie? | Que tamanho veste?
+Rui: M. Kann ich ihn anprobieren? | M. Posso experimentá-la?
+Verkäuferin: Natürlich. Die Kabinen sind neben den schwarzen Jacken. | Claro. Os provadores são ao lado dos casacos pretos.
+Rui: Er ist zu klein. Haben Sie den roten auch in L? | É demasiado pequena. Tem a vermelha também em L?
+Verkäuferin: Ja, hier bitte. Der rote steht Ihnen sehr gut! | Sim, aqui tem. A vermelha fica-lhe muito bem!
+@N *Das steht dir gut* = fica-te bem (dativo). *Das passt dir* refere-se ao tamanho.
+@X
+das Auto alte => das alte Auto | O adjectivo vem antes do nome.
+den alte Mann => den alten Mann | *den* não é forma de dicionário: *-en*.
+die neue Schuhe (plural) => die neuen Schuhe | Plural: *-en*.
+@Q
+g|G|der ___ Pullover (blau)|blaue|Nominativo singular: *-e*.
+g|G|Ich nehme den ___ Pullover. (rot)|roten|Acusativo masculino: *-en*.
+g|G|die ___ Schuhe (neu, plural)|neuen|Plural: *-en*.
+g|G|Sie wohnt in dem ___ Haus. (klein)|kleinen|Dativo: *-en*.
+g|G|Das ___ Hemd ist teuer. (weiß)|weiße / weisse|Neutro nominativo: *-e*.
+g|G|Ich kaufe die ___ Hose. (schwarz)|schwarze|Acusativo feminino igual ao nominativo: *-e*.
+g|G|___ Kleid gefällt mir. (este, das Kleid)|Dieses|*da**s** → diese**s***.
+g|G|Das Auto ist ___. (alt)|alt|Depois do verbo não há terminação.
+m|G|Quando leva o adjectivo «-en» depois de der/die/das?|no plural, no dativo e com «den»;sempre;só no plural|São todas as formas que não são «de dicionário».
+m|V|A camisola tem o tamanho certo. Dizes:|Er passt mir.;Er steht mich.;Er schmeckt mir.|*passen* = servir; *stehen* + dativo = ficar bem.
+m|G|«Qual preferes? — A azul.» (die Jacke)|Die blaue.;Die blau.;Die blauen.|Omite-se o nome, mas a terminação fica.
+t|F|Gosto dos sapatos pretos. (gefallen)|Die schwarzen Schuhe gefallen mir / Mir gefallen die schwarzen Schuhe|Plural: *-en* e *gefallen*.
+t|F|Posso experimentar o vestido vermelho?|Kann ich das rote Kleid anprobieren / Darf ich das rote Kleid anprobieren|Neutro acusativo: *-e*.
+@O
+Was trägst du heute? | O que trazes vestido hoje? | ich trage … / heute trage ich … | Ich trage eine Hose und einen Pullover.
+Welche Farbe gefällt dir? | De que cor gostas? | … gefällt mir / mir gefällt … / die farbe … gefällt mir | Blau gefällt mir.
+@S
+- Adjectivo só muda **antes** do nome.
+- Depois de *der/die/das*: *-e* (formas de dicionário) ou *-en* (resto).
+- *dieser, jeder, welcher* comportam-se como o artigo definido.
+%% 50 | Um carro velho | Adjectivos II
+> Usar adjectivos depois de ein, kein e mein
+> Usar adjectivos sem artigo
+> Descrever uma pessoa
+== O problema de ein
+*ein Mann, ein Haus*: o *ein* não diz se é masculino ou neutro. Então **o adjectivo assume essa tarefa** e mostra a letra que falta: *ein alt**er** Mann* (como *d**er***), *ein alt**es** Haus* (como *da**s***).
+Princípio de todo o sistema: **a marca de género e caso tem de aparecer uma vez**. Se o artigo não a mostra, mostra-a o adjectivo.
+== Depois de ein, kein, mein…
+| | masc. | fem. | neutro | plural (keine, meine)
+| Nom. | *ein alt**er** Mann* | *eine alt**e** Frau* | *ein alt**es** Haus* | *meine alt**en** Häuser*
+| Acus. | *einen alt**en** Mann* | *eine alt**e** Frau* | *ein alt**es** Haus* | *meine alt**en** Häuser*
+| Dat. | *einem alt**en** Mann* | *einer alt**en** Frau* | *einem alt**en** Haus* | *meinen alt**en** Häusern*
+Só **três casas** diferem da aula anterior: *ein alt**er***, e *ein alt**es*** (duas vezes). Exactamente onde *ein* não tem terminação.
+== Sem artigo nenhum
+Aqui o adjectivo faz tudo: leva a terminação do artigo definido:
+- *der Kaffee → kalt**er** Kaffee*; *das Bier → kalt**es** Bier*; *die Milch → kalt**e** Milch*
+- plural: *die Leute → nett**e** Leute*
+Por isso se diz *Gut**en** Morgen* (acusativo: «desejo-te uma boa manhã»), *Gut**e** Nacht*, *Schön**es** Wochenende*, *Frisch**er** Fisch*.
+== Descrever pessoas
+- *Sie hat lange, braune Haare und grüne Augen.* Cabelo comprido e castanho, olhos verdes.
+- *Er ist ein netter Mann mit einer großen Brille.*
+*die Haare* (cabelo) usa-se no plural.
+== Não bloqueies
+As terminações dos adjectivos são o último ponto a ficar automático, mesmo a quem vive na Alemanha. Se hesitares, diz algo parecido com *-e* ou *-en* e continua. Toda a gente te percebe.
+@V
+das Haar; die Haare | o cabelo | har
+das Auge; die Augen | o olho | AU-gue
+das Gesicht; die Gesichter | a cara | gue-ZIHHT
+schlank | elegante / magro | xlank
+dick | gordo / grosso | dik
+hübsch | giro / bonito | hüpx
+blond | loiro | blónt
+freundlich | amável | FRÓINT-lihh
+lustig | divertido | LUSS-tihh
+intelligent | inteligente | in-te-li-GUÊNT
+frisch | fresco | frix
+aussehen | parecer / ter aspecto | AUSS-zê-en
+@E
+Er ist ein netter Mann. | Ele é um homem simpático.
+Wir haben ein kleines Haus. | Temos uma casa pequena.
+Sie hat lange Haare und grüne Augen. | Ela tem cabelo comprido e olhos verdes.
+Ich suche einen neuen Job. | Procuro um emprego novo.
+Das ist eine gute Idee. | É uma boa ideia.
+Schönes Wochenende! | Bom fim-de-semana!
+Du siehst müde aus. | Pareces cansado.
+Mein alter Computer ist kaputt. | O meu computador velho está avariado.
+@D Quem é o novo colega?
+Lena: Hast du den neuen Kollegen schon gesehen? | Já viste o novo colega?
+Paul: Nein. Wie sieht er aus? | Não. Que aspecto tem?
+Lena: Er ist groß, hat kurze, schwarze Haare und trägt eine runde Brille. | É alto, tem cabelo curto e preto e usa óculos redondos.
+Paul: Und ist er nett? | E é simpático?
+Lena: Ja, ein sehr freundlicher Typ. Er hat uns portugiesischen Kuchen mitgebracht! | Sim, um tipo muito amável. Trouxe-nos bolo português!
+Paul: Dann ist er mein neuer bester Freund. | Então é o meu novo melhor amigo.
+@N *der Typ* = o tipo, o fulano. *groß* para pessoas quer dizer «alto»: *hoch* só se usa para coisas.
+@X
+ein alte Mann => ein alter Mann | *ein* não mostra o masculino: mostra-o o adjectivo.
+ein neue Auto => ein neues Auto | Neutro: *-es*.
+Er ist hoch. (pessoa) => Er ist groß. | Altura de pessoas: *groß*.
+@Q
+g|G|Das ist ein ___ Mann. (nett)|netter|*ein* sem marca → *-er* (como *der*).
+g|G|Wir haben ein ___ Haus. (klein)|kleines|Neutro: *-es* (como *das*).
+g|G|Ich habe einen ___ Computer. (neu)|neuen|*einen* já marca: *-en*.
+g|G|Sie hat eine ___ Brille. (schwarz)|schwarze|Feminino: *-e*.
+g|G|Er hat ___ Augen. (blau, plural sem artigo)|blaue|Sem artigo, como *die*: *-e*.
+g|G|Ich fahre mit einem ___ Fahrrad. (alt)|alten|Dativo: *-en*.
+g|G|___ Wochenende! (schön)|Schönes / Schoenes|*das Wochenende*, sem artigo: *-es*.
+g|G|Meine ___ Schuhe sind kaputt. (alt)|alten|Plural depois de possessivo: *-en*.
+m|G|Porque é «ein altes Haus» mas «das alte Haus»?|ein não mostra o neutro, por isso mostra-o o adjectivo;são sinónimos;ein pede plural|A marca *-s* aparece uma vez: ou no artigo ou no adjectivo.
+m|V|«Wie sieht er aus?» pergunta:|que aspecto tem;para onde olha;de onde vem|*aussehen* = ter aspecto de.
+m|V|«Er ist groß» sobre uma pessoa:|é alto;é gordo;é importante|*hoch* não se usa para pessoas.
+t|F|Ela tem um cão pequeno.|Sie hat einen kleinen Hund|Acusativo masculino: *einen kleinen*.
+t|F|É uma cidade bonita.|Das ist eine schöne Stadt / Es ist eine schöne Stadt / Das ist eine schoene Stadt|Feminino: *-e*.
+t|F|O meu carro novo é vermelho.|Mein neues Auto ist rot|Neutro depois de *mein*: *-es*; depois de *ist*, nada.
+@O
+Wie siehst du aus? | Que aspecto tens? | ich habe … haare … / ich bin … / ich habe … augen | Ich bin groß und habe braune Haare.
+Wie ist dein bester Freund? | Como é o teu melhor amigo? | mein bester freund ist … / er ist … / er heißt … | Er ist ein netter und lustiger Mann.
+@S
+- A marca de género/caso aparece uma vez: no artigo ou no adjectivo.
+- *ein alter Mann, ein altes Haus*: onde *ein* é «nu».
+- Sem artigo: terminação do artigo definido.
+%% 51 | No trabalho | Konjunktiv II
+> Falar da profissão e do dia de trabalho
+> Pedir e propor com muita educação
+> Usar würde, könnte e hätte
+== O modo da cortesia e da hipótese
+O português tem o condicional: «poderia», «gostaria». O alemão tem o *Konjunktiv II*. No A2 precisas de quatro formas:
+| Pronome | könnte (poderia) | hätte (teria) | würde (-ria) | wäre (seria)
+| *ich* | *könnte* | *hätte* | *würde* | *wäre*
+| *du* | *könntest* | *hättest* | *würdest* | *wärst*
+| *er / sie* | *könnte* | *hätte* | *würde* | *wäre*
+| *wir / sie / Sie* | *könnten* | *hätten* | *würden* | *wären*
+| *ihr* | *könntet* | *hättet* | *würdet* | *wärt*
+Olha de perto: é o passado com Umlaut. *hatte → h**ä**tte*, *war → w**ä**re*, *konnte → k**ö**nnte*. O Umlaut transforma o passado em hipótese.
+== Escala da cortesia
+| Frase | Tom
+| *Mach das Fenster zu!* | ordem
+| *Kannst du das Fenster zumachen?* | normal
+| *Könntest du bitte das Fenster zumachen?* | educado
+| *Würden Sie bitte das Fenster zumachen?* | muito educado
+No trabalho, usa *könnten Sie* com clientes, chefias e desconhecidos.
+== würde + infinitivo
+Serve para todos os outros verbos: *Ich **würde** gern in Berlin **arbeiten**.* Gostaria de trabalhar em Berlim. O infinitivo vai para o fim.
+== Conselhos e hipóteses
+- *An deiner Stelle **würde** ich fragen.* No teu lugar, perguntava.
+- *Das **wäre** super!* Seria óptimo!
+- *Wenn ich Zeit **hätte**, **würde** ich kommen.* Se tivesse tempo, ia. (Esta construção é de B1: por agora basta percebê-la.)
+== Falar do trabalho
+- *Was sind Sie von Beruf? — Ich bin Lagerist.* (Trabalho em armazém.)
+- *Ich arbeite **bei** Klein, **als** Assistent, **in** der Logistik.* *bei* + empresa, *als* + função (sem artigo), *in* + sector.
+@V
+der Beruf; die Berufe | a profissão | be-RUF
+die Stelle; die Stellen | o posto de trabalho / o lugar | XTÉ-le
+der Chef; die Chefs | o chefe | xéf
+die Besprechung; die Besprechungen | a reunião | be-XPRÉ-hhung
+der Kunde; die Kunden | o cliente | KUN-de
+das Lager; die Lager | o armazém | LA-ga
+die Lieferung; die Lieferungen | a entrega | LI-fe-rung
+verdienen | ganhar (dinheiro) | fea-DI-nen
+die Bewerbung; die Bewerbungen | a candidatura | be-VÉR-bung
+der Feierabend; die Feierabende | o fim do dia de trabalho | FAI-a-A-bent
+die Pause; die Pausen | o intervalo | PAU-ze
+schicken | enviar | XI-ken
+@E
+Könnten Sie mir bitte helfen? | Poderia ajudar-me, por favor?
+Ich würde gern in Berlin arbeiten. | Gostaria de trabalhar em Berlim.
+Was sind Sie von Beruf? | Qual é a sua profissão?
+Das wäre super! | Seria óptimo!
+Könntest du mir die Datei schicken? | Podias enviar-me o ficheiro?
+An deiner Stelle würde ich den Chef fragen. | No teu lugar, perguntava ao chefe.
+Ich arbeite als Assistent bei einer großen Firma. | Trabalho como assistente numa grande empresa.
+Schönen Feierabend! | Bom descanso! (ao sair do trabalho)
+@D No armazém
+Chef: Herr Sousa, könnten Sie bitte die Lieferung für München prüfen? | Senhor Sousa, poderia verificar a entrega para Munique?
+Herr Sousa: Ja, natürlich. Wann kommt der Fahrer? | Sim, claro. Quando vem o motorista?
+Chef: Um drei. Und der Kunde hätte gern eine Rechnung per E-Mail. | Às três. E o cliente queria uma factura por e-mail.
+Herr Sousa: Kein Problem, ich schicke sie sofort. | Sem problema, envio-a já.
+Chef: Super. Könnten wir morgen eine Besprechung machen? | Óptimo. Podíamos fazer uma reunião amanhã?
+Herr Sousa: Gern. Neun Uhr wäre gut. | Com certeza. Às nove seria bom.
+Chef: Perfekt. Dann schönen Feierabend! | Perfeito. Então bom descanso!
+@N *prüfen* = verificar; *der Fahrer* = motorista. *Feierabend* («noite de festa») é o momento em que se larga o trabalho. Respeita-se a sério.
+@X
+Ich würde gern gehe. => Ich würde gern gehen. | *würde* + infinitivo.
+Konnten Sie mir helfen? (pedido) => Könnten Sie mir helfen? | Sem Umlaut é «conseguiu ajudar-me?».
+Ich arbeite als ein Assistent. => Ich arbeite als Assistent. | Função sem artigo.
+@Q
+g|C|___ Sie mir bitte helfen? (können, educado)|Könnten / Koennten|Com Umlaut: poderia.
+g|C|Ich ___ gern in Wien wohnen. (gostaria)|würde / wuerde|*würde gern* + infinitivo.
+g|C|Das ___ toll! (seria)|wäre / waere|*war* → *wäre*.
+g|C|Der Kunde ___ gern eine Rechnung. (queria)|hätte / haette|*hätte gern*.
+g|C|___ du mir das Buch geben? (können, educado)|Könntest / Koenntest|*du* → *-test*.
+g|G|Ich arbeite ___ einer großen Firma.|bei / in|*bei* + empresa é o mais usado para dizer onde trabalhas; *in einer Firma* também está certo.
+g|G|Sie arbeitet ___ Ärztin.|als|Função: *als*, sem artigo.
+m|G|Qual é o pedido mais educado a um cliente?|Könnten Sie das bitte unterschreiben?;Unterschreib das!;Sie müssen unterschreiben!|*könnten Sie … bitte*. *unterschreiben* = assinar.
+m|G|«konnte» e «könnte»:|conseguia / poderia;poderia / conseguia;são iguais|O Umlaut marca a hipótese.
+m|V|«Schönen Feierabend!» diz-se:|ao sair do trabalho;no aniversário;ao chegar à festa|*Feierabend* = fim do dia de trabalho.
+m|V|«Was sind Sie von Beruf?» pergunta pela:|profissão;nacionalidade;idade|*der Beruf* = profissão.
+t|F|Poderia repetir isso, por favor? (formal)|Könnten Sie das bitte wiederholen / Koennten Sie das bitte wiederholen / Könnten Sie das wiederholen, bitte / Würden Sie das bitte wiederholen|Cortesia com *könnten*.
+t|F|Gostaria de trabalhar aqui.|Ich würde gern hier arbeiten / Ich würde hier gern arbeiten / Ich möchte hier arbeiten|*würde gern* + infinitivo no fim.
+@O
+Was sind Sie von Beruf? | Qual é a sua profissão? | ich bin … / ich arbeite als … / ich bin … von beruf / ich arbeite … | Ich arbeite als Assistent in der Logistik.
+Was würdest du gern machen? | O que gostarias de fazer? | ich würde gern … | Ich würde gern in Deutschland arbeiten.
+@S
+- *könnte, hätte, würde, wäre*: passado + Umlaut.
+- Pedidos: *Könnten Sie bitte…?*
+- *würde* + infinitivo no fim = «-ria».
+- *bei* + empresa, *als* + função.
+%% 52 | Tive de, pude, disse | Präteritum útil
+> Usar os modais no passado
+> Reconhecer o Präteritum em textos
+> Contar o que podias e tinhas de fazer
+== Quem usa o Präteritum
+Na conversa, o Perfekt domina. Mas o Präteritum usa-se:
+- **sempre** com *sein, haben* e os **modais**, até na fala;
+- em **textos escritos**: notícias, contos, relatos.
+== Os modais no passado
+Receita: raiz **sem Umlaut** + *-te*.
+| Pronome | können | müssen | wollen | dürfen | sollen
+| *ich / er* | *konnte* | *musste* | *wollte* | *durfte* | *sollte*
+| *du* | *konntest* | *musstest* | *wolltest* | *durftest* | *solltest*
+| *wir / sie / Sie* | *konnten* | *mussten* | *wollten* | *durften* | *sollten*
+| *ihr* | *konntet* | *musstet* | *wolltet* | *durftet* | *solltet*
+Mais uma vez, **ich = er**. O infinitivo continua no fim:
+- *Ich **musste** gestern lange **arbeiten**.* Tive de trabalhar até tarde.
+- *Wir **konnten** nicht **kommen**.* Não pudemos ir.
+- *Als Kind **durfte** ich nicht fernsehen.* Em criança não me deixavam ver televisão.
+*mögen → mochte*: *Als Kind mochte ich keinen Fisch.*
+== Verbos regulares: -te
+*machen → machte, sagen → sagte, wohnen → wohnte*. Em *-t/-d*: *arbeitete*.
+== Verbos fortes: a vogal muda, sem terminação em ich/er (nível B1: só reconhecer)
+| Infinitivo | Präteritum | Português
+| *kommen* | *kam* | veio
+| *gehen* | *ging* | foi
+| *sehen* | *sah* | viu
+| *geben* | *gab* | deu
+| *finden* | *fand* | encontrou
+| *fahren* | *fuhr* | foi (de veículo)
+| *sprechen* | *sprach* | falou
+Não precisas de os produzir já. Basta **reconhecê-los** quando lês. Excepção muito útil: *es gab* = houve, havia.
+== Ler uma história
+Contos começam por *Es war einmal…* (Era uma vez…). Num texto, procura primeiro o verbo na posição 2: ele diz-te o tempo.
+@V
+die Kindheit | a infância | KINT-hait
+damals | naquela altura | DA-malss
+die Geschichte; die Geschichten | a história | gue-XIHH-te
+es gab | houve / havia | éss gap
+draußen | lá fora | DRAU-ssen
+erlauben | permitir | êa-LAU-ben
+streng | severo | xtréng
+der Lehrer; die Lehrer | o professor | LÊ-ra
+der Schüler; die Schüler | o aluno | XÜ-la
+Angst haben | ter medo | ankst HA-ben
+aufhören | parar / deixar de | AUF-hö-ren
+schaffen | conseguir | XA-fen
+@E
+Ich musste gestern lange arbeiten. | Tive de trabalhar até tarde ontem.
+Wir konnten den Bahnhof nicht finden. | Não conseguimos encontrar a estação.
+Als Kind durfte ich nicht allein ausgehen. | Em criança não podia sair sozinho.
+Sie wollte Ärztin werden. | Ela queria ser médica.
+Früher gab es hier keinen Supermarkt. | Antigamente não havia aqui supermercado.
+Er kam um acht und ging um neun. | Ele veio às oito e foi-se embora às nove.
+Ich wollte dich anrufen, aber ich hatte keine Zeit. | Queria ligar-te, mas não tive tempo.
+@D Quando éramos pequenos
+Mia: Durftest du als Kind viel fernsehen? | Em criança deixavam-te ver muita televisão?
+Ben: Nein, nur am Sonntag. Und du? | Não, só ao domingo. E a ti?
+Mia: Ich durfte, aber ich wollte nicht. Ich wollte immer draußen spielen. | Deixavam, mas eu não queria. Queria sempre brincar lá fora.
+Ben: Meine Eltern waren streng. Ich musste um acht ins Bett! | Os meus pais eram severos. Tinha de ir para a cama às oito!
+Mia: Und konntest du schlafen? | E conseguias dormir?
+Ben: Nein. Ich habe heimlich gelesen. | Não. Lia às escondidas.
+@N *draußen* = lá fora. *heimlich* = às escondidas. O último verbo está em Perfekt: na fala, só os modais e *sein/haben* preferem o Präteritum.
+@X
+Ich müsste gestern arbeiten. => Ich musste gestern arbeiten. | Com Umlaut seria «teria de».
+Er konntet kommen. => Er konnte kommen. | *er = ich*, sem *-t*.
+Ich habe arbeiten gemusst. => Ich musste arbeiten. | Na prática usa-se o Präteritum.
+@Q
+g|C|Ich ___ gestern arbeiten. (müssen, passado)|musste|Sem Umlaut: *musste*.
+g|C|Er ___ nicht kommen. (können, passado)|konnte|*er = ich*.
+g|C|Wir ___ ins Kino gehen. (wollen, passado)|wollten|*wir* → *-ten*.
+g|C|___ du als Kind lange fernsehen? (dürfen, passado)|Durftest|*du* → *-test*.
+g|C|Früher ___ es hier einen Park. (geben, passado)|gab|*es gab* = havia.
+g|C|Als Kind ___ ich keinen Fisch. (mögen, passado)|mochte|*mögen → mochte*.
+m|G|Como se passa um modal para o passado?|tira-se o Umlaut e junta-se -te;junta-se ge-;não muda|*können → konnte*.
+m|K|«Er ging nach Hause.» Infinitivo de «ging»:|gehen;geben;gewinnen|*gehen – ging – gegangen*.
+m|K|«Sie sah einen Hund.»|Ela viu um cão.;Ela disse a um cão.;Ela teve um cão.|*sehen – sah – gesehen*.
+m|K|«Es war einmal ein König…» é o começo de:|um conto;uma receita;um contrato|= Era uma vez um rei…
+m|G|Na conversa normal, que verbos preferem o Präteritum?|sein, haben e os modais;todos;só os regulares|Os outros vão para Perfekt.
+t|F|Tive de esperar.|Ich musste warten|Modal na 2, infinitivo no fim.
+t|F|Não conseguimos dormir.|Wir konnten nicht schlafen|*konnten*, sem Umlaut.
+t|F|Queria telefonar-te. (passado)|Ich wollte dich anrufen|*wollte* = queria (intenção passada).
+@O
+Was musstest du gestern machen? | O que tiveste de fazer ontem? | ich musste … / gestern musste ich … | Ich musste gestern arbeiten und einkaufen.
+Was durftest du als Kind nicht machen? | O que não podias fazer em criança? | als kind durfte ich nicht … / ich durfte nicht … / ich durfte … nicht … | Als Kind durfte ich nicht allein ausgehen.
+@S
+- Modais no passado: sem Umlaut + *-te*; *ich = er*.
+- *es gab* = havia, houve.
+- Verbos fortes: reconhece *kam, ging, sah, gab, fand, fuhr, sprach*.
+%% 53 | Dá-me o livro | Dois complementos
+> Construir frases com dativo e acusativo
+> Ordenar dois complementos
+> Oferecer, enviar e emprestar
+== Alguém dá algo a alguém
+Certos verbos pedem **duas** coisas: o que se dá (acusativo) e a quem (dativo).
+*Ich* (nom.) *gebe* ***dem Kind*** (dat., a quem) ***den Apfel*** (acus., o quê).
+| Verbo | Exemplo
+| *geben* (dar) | *Gib mir das Salz!*
+| *schenken* (oferecer) | *Ich schenke ihr ein Buch.*
+| *zeigen* (mostrar) | *Zeigst du mir die Fotos?*
+| *schicken* (enviar) | *Er schickt dem Kunden die Rechnung.*
+| *bringen* (trazer) | *Bringen Sie uns bitte die Karte!*
+| *leihen* (emprestar) | *Kannst du mir 10 Euro leihen?*
+| *erklären* (explicar) | *Erklär mir das!*
+| *empfehlen* (recomendar) | *Können Sie uns ein Restaurant empfehlen?*
+O português faz «dou **-lhe** / **à criança**», o inglês «I give **the child** the apple». A ordem alemã é igual à inglesa.
+== Ordem dos dois complementos
+- **Dois nomes**: pessoa antes de coisa: *Ich gebe **dem Kind den Apfel**.*
+- **Um pronome e um nome**: o pronome primeiro: *Ich gebe **ihm** den Apfel. Ich gebe **ihn** dem Kind.*
+- **Dois pronomes**: troca! acusativo antes de dativo: *Ich gebe **ihn ihm**.* (dou-lho)
+Resumo: **o mais curto primeiro**; se empatam em nomes, pessoa-coisa; se empatam em pronomes, coisa-pessoa.
+== Perguntar pelos dois
+- ***Wem** gibst du das Buch?* A quem? (dativo)
+- ***Was** gibst du ihm?* O quê? (acusativo)
+*wer – wen – wem* segue *der – den – dem*.
+== Oferecer presentes
+*Was schenkst du deiner Mutter **zum** Geburtstag? — Ich schenke ihr Blumen.*
+*zum Geburtstag, zu Weihnachten* (no Natal), *zu Ostern* (na Páscoa).
+Felicitar: *Alles Gute zum Geburtstag! Herzlichen Glückwunsch! Frohe Weihnachten!* Nunca antes do dia: na Alemanha, dar os parabéns adiantados dá azar.
+@V
+schenken | oferecer (presente) | XÉN-ken
+zeigen | mostrar | TSAI-guen
+leihen | emprestar | LAI-en
+erklären | explicar | êa-KLÊ-ren
+empfehlen | recomendar | emp-FÊ-len
+wem | a quem | vêm
+die Blume; die Blumen | a flor | BLU-me
+der Geburtstag; die Geburtstage | o aniversário | gue-BURTS-tak
+Weihnachten | Natal | VAI-narr-ten
+das Restaurant; die Restaurants | o restaurante | réss-to-RAN
+der Schmuck | as jóias | xmuk
+Alles Gute | tudo de bom / parabéns | A-less GU-te
+@E
+Ich schenke meiner Mutter Blumen. | Ofereço flores à minha mãe.
+Kannst du mir das erklären? | Podes explicar-me isso?
+Er zeigt den Kindern die Fotos. | Ele mostra as fotografias às crianças.
+Können Sie uns ein Restaurant empfehlen? | Pode recomendar-nos um restaurante?
+Wem gehört diese Tasche? | De quem é esta mala?
+Bringen Sie mir bitte die Rechnung. | Traga-me a conta, por favor.
+Alles Gute zum Geburtstag! | Parabéns pelo teu aniversário!
+Ich gebe es dir morgen. | Dou-to amanhã.
+@D O que oferecer?
+Anna: Was schenkst du deinem Vater zu Weihnachten? | O que ofereces ao teu pai no Natal?
+Rui: Ich weiß es noch nicht. Was schenkst du deinen Eltern? | Ainda não sei. O que ofereces aos teus pais?
+Anna: Meiner Mutter schenke ich Schmuck und meinem Vater ein Buch. | À minha mãe ofereço jóias e ao meu pai um livro.
+Rui: Kannst du mir etwas empfehlen? Er mag Motorräder. | Podes recomendar-me alguma coisa? Ele gosta de motas.
+Anna: Dann schenk ihm warme Handschuhe! | Então oferece-lhe umas luvas quentes!
+Rui: Gute Idee! Zeigst du mir das Geschäft? | Boa ideia! Mostras-me a loja?
+@N *das Geschäft* = loja. *Handschuhe* são, à letra, «sapatos das mãos»: é assim que o alemão inventa palavras.
+@X
+Ich gebe das Buch dir. => Ich gebe dir das Buch. | Pronome antes do nome.
+Ich gebe dir es. => Ich gebe es dir. | Dois pronomes: acusativo primeiro.
+Ich schenke meine Mutter Blumen. => Ich schenke meiner Mutter Blumen. | A quem = dativo.
+@Q
+g|G|Ich gebe ___ Kind den Apfel. (das Kind)|dem|A quem: dativo neutro *dem*.
+g|G|Er schenkt ___ Freundin Blumen. (seiner / seine / seinen)|seiner|A quem: dativo feminino.
+g|G|Kannst du ___ das erklären? (a mim)|mir|*erklären* + dativo da pessoa.
+g|G|Wir zeigen ___ Gästen die Stadt. (die Gäste)|den|Dativo plural: *den Gäste**n***.
+g|G|___ gibst du das Buch? (a quem)|Wem|*wem* = a quem.
+g|G|Das Buch? Ich gebe ___ dir morgen. (pronome)|es|Dois pronomes: acusativo (*es*) primeiro.
+g|G|Was schenkst du ihr ___ Geburtstag?|zum|*zu + dem Geburtstag*.
+m|F|«Dou o livro à mulher.»|Ich gebe der Frau das Buch.;Ich gebe die Frau das Buch.;Ich gebe das Buch die Frau.|Pessoa (dativo) antes da coisa (acusativo).
+m|F|«Dou-lho.» (der Apfel, a ele)|Ich gebe ihn ihm.;Ich gebe ihm ihn.;Ich ihm ihn gebe.|Dois pronomes: acusativo antes do dativo.
+m|V|Na Alemanha, dar os parabéns antes do dia:|dá azar;é simpático;é obrigatório|Espera pela data certa.
+m|V|«leihen» é:|emprestar;alugar;oferecer|*Kannst du mir … leihen?*
+t|F|Podes mostrar-me as fotografias?|Kannst du mir die Fotos zeigen|Pronome antes do nome; infinitivo no fim.
+t|F|Ofereço um livro ao meu irmão.|Ich schenke meinem Bruder ein Buch|Dativo + acusativo.
+t|F|Pode recomendar-me um hotel? (formal)|Können Sie mir ein Hotel empfehlen / Könnten Sie mir ein Hotel empfehlen|Pronome em dativo primeiro.
+@O
+Was schenkst du deiner Mutter zum Geburtstag? | O que ofereces à tua mãe nos anos? | ich schenke ihr … / ich schenke meiner mutter … | Ich schenke ihr Blumen.
+Können Sie mir ein Restaurant empfehlen? | Pode recomendar-me um restaurante? | ja … / ich empfehle … / ja ich kann ihnen … empfehlen / leider nicht … | Ja, ich empfehle Ihnen das Restaurant am Bahnhof.
+@S
+- A quem → dativo; o quê → acusativo.
+- Nomes: pessoa-coisa. Um pronome: pronome primeiro. Dois pronomes: acusativo-dativo.
+- *wer / wen / wem* = *der / den / dem*.
+%% 54 | Revisão: pessoas e trabalho | Revisão do módulo 9 | R
+> Descrever pessoas, objectos e situações com pormenor
+> Comunicar com cortesia no trabalho
+> Avaliar o módulo 9
+== As terminações do adjectivo numa só regra
+Pergunta: **o artigo mostra o género e o caso?**
+- **Sim** (*der, die, das, dem, den, einen, einem, eine…*) → adjectivo com *-e* ou *-en*.
+- **Não** (*ein* «nu» ou nenhum artigo) → adjectivo com a letra do artigo definido: *-er, -es, -e*.
+| Com der | Com ein | Sem artigo
+| *der gute Wein* | *ein guter Wein* | *guter Wein*
+| *das kalte Bier* | *ein kaltes Bier* | *kaltes Bier*
+| *die warme Suppe* | *eine warme Suppe* | *warme Suppe*
+== Passado ou hipótese? O Umlaut decide
+| Passado | Hipótese
+| *konnte* (pude) | *könnte* (poderia)
+| *hatte* (tinha) | *hätte* (teria)
+| *war* (era) | *wäre* (seria)
+| *musste* (tive de) | *müsste* (teria de)
+== Um e-mail de trabalho
+| Parte | Modelo
+| assunto | *Lieferung vom 12. Mai*
+| saudação | *Sehr geehrte Frau Weber,*
+| motivo | *ich schreibe Ihnen, weil…*
+| pedido | *Könnten Sie mir bitte … schicken?*
+| fecho | *Vielen Dank im Voraus.* + *Mit freundlichen Grüßen*
+Nota: *Sehr geehrter Herr Klein* (homem), *Sehr geehrte Damen und Herren* (não sabes quem lê).
+@V
+der Anhang; die Anhänge | o anexo | AN-hang
+die Frage; die Fragen | a pergunta | FRA-gue
+die Antwort; die Antworten | a resposta | ANT-vórt
+die Lösung; die Lösungen | a solução | LÖ-zung
+unterschreiben | assinar | un-ta-XRAI-ben
+dringend | urgente | DRIN-guent
+im Voraus | antecipadamente | im FÓ-rauss
+@E
+Vielen Dank im Voraus! | Obrigado desde já!
+Ich habe eine dringende Frage. | Tenho uma pergunta urgente.
+Könnten Sie mir den Vertrag schicken? | Poderia enviar-me o contrato?
+Wir haben eine gute Lösung gefunden. | Encontrámos uma boa solução.
+Die neue Kollegin ist sehr freundlich. | A nova colega é muito amável.
+Ich konnte die Datei leider nicht öffnen. | Infelizmente não consegui abrir o ficheiro.
+@D Uma encomenda errada
+Herr Sousa: Guten Tag, hier spricht Sousa. Ich hätte eine Frage zu unserer Lieferung. | Boa tarde, daqui fala Sousa. Tinha uma pergunta sobre a nossa entrega.
+Frau Weber: Gern, was ist das Problem? | Com certeza, qual é o problema?
+Herr Sousa: Wir haben zehn schwarze Stühle bestellt, aber zehn weiße bekommen. | Encomendámos dez cadeiras pretas, mas recebemos dez brancas.
+Frau Weber: Oh, das tut mir leid! Könnten Sie mir ein Foto schicken? | Oh, lamento! Poderia enviar-me uma fotografia?
+Herr Sousa: Natürlich. Wann könnten wir die richtigen Stühle bekommen? | Claro. Quando poderíamos receber as cadeiras certas?
+Frau Weber: Ich schicke Ihnen morgen eine neue Lieferung. | Envio-lhe amanhã uma nova entrega.
+@N *Ich hätte eine Frage* é a maneira cortês de dizer «tenho uma pergunta».
+@X
+ein gutes Wein => ein guter Wein | *der Wein*: *-er*.
+Sehr geehrte Herr Klein => Sehr geehrter Herr Klein | Homem: *-er*.
+@Q
+g|G|Das ist ein ___ Wein. (gut)|guter|*der Wein*, *ein* nu: *-er*.
+g|G|Ich möchte ein ___ Bier. (kalt)|kaltes|*das Bier*: *-es*.
+g|G|Der ___ Kollege kommt aus Wien. (neu)|neue|Depois de *der*: *-e*.
+g|G|Sehr ___ Herr Klein, (geehrt)|geehrter|Homem, sem artigo: *-er*.
+g|C|___ Sie mir das bitte erklären? (können, educado)|Könnten / Koennten|Cortesia: Umlaut.
+g|C|Gestern ___ ich nicht kommen. (können, passado)|konnte|Passado: sem Umlaut.
+g|G|Ich schicke ___ Kunden die Rechnung. (der Kunde)|dem|Dativo masculino.
+m|G|«Ich hätte Zeit» e «Ich hatte Zeit»:|teria tempo / tinha tempo;tinha tempo / teria tempo;é o mesmo|Umlaut = hipótese.
+m|V|Não sabes o nome de quem lê o e-mail:|Sehr geehrte Damen und Herren,;Lieber Freund,;Hallo Sie,|Fórmula formal neutra.
+m|F|«Enviei-lhe a factura ontem.» (formal)|Ich habe Ihnen gestern die Rechnung geschickt.;Ich habe geschickt Ihnen gestern die Rechnung.;Ich habe die Rechnung Sie gestern geschickt.|Pronome primeiro, particípio no fim, dativo *Ihnen*.
+t|F|Tenho uma boa ideia.|Ich habe eine gute Idee|Feminino: *-e*.
+t|F|Poderia enviar-me uma resposta? (formal)|Könnten Sie mir eine Antwort schicken / Könnten Sie mir bitte eine Antwort schicken|Cortesia + dativo + acusativo.
+t|F|Não consegui dormir.|Ich konnte nicht schlafen|*konnte* = passado de *können*.
+@O
+Beschreiben Sie bitte Ihre Arbeit. | Descreva o seu trabalho, por favor. | ich arbeite … / ich bin … / meine arbeit ist … | Ich arbeite in einem großen Lager und schreibe viele E-Mails.
+Könnten Sie mir bitte helfen? | Poderia ajudar-me? | ja natürlich … / ja gern … / ja … / leider … nicht … / natürlich | Ja, natürlich. Was ist das Problem?
+@R Um e-mail da empresa
+Sehr geehrter Herr Sousa, vielen Dank für Ihre Nachricht. Es tut uns leid, dass Sie die falschen Stühle bekommen haben. Unser neuer Kollege hat leider einen Fehler gemacht. Wir schicken Ihnen am Donnerstag zehn schwarze Stühle. Könnten Sie dem Fahrer bitte die weißen Stühle mitgeben? Sie müssen nichts bezahlen. Wenn Sie noch Fragen haben, rufen Sie mich bitte an. Mit freundlichen Grüßen, Petra Weber
+? Warum hat Herr Sousa die falschen Stühle bekommen? | Ein Kollege hat einen Fehler gemacht.;Der Fahrer war krank.;Er hat falsch bestellt. | *Unser neuer Kollege hat leider einen Fehler gemacht.*
+? O que deve fazer o senhor Sousa na quinta-feira? | entregar as cadeiras brancas ao motorista;pagar as cadeiras;telefonar | *Könnten Sie dem Fahrer bitte die weißen Stühle mitgeben?*
+? Quanto tem de pagar? | nada;o transporte;dez cadeiras | *Sie müssen nichts bezahlen.*
+@S
+- Adjectivo: o artigo já marca? *-e/-en*. Não marca? *-er/-es/-e*.
+- Umlaut separa passado de hipótese.
+- E-mail formal: *Sehr geehrte…*, *Könnten Sie…*, *Mit freundlichen Grüßen*.

@@ -1,0 +1,547 @@
+%% 25 | O terceiro caso | Dativo e preposições
+> Perceber o que é o dativo
+> Usar as preposições que pedem sempre dativo
+> Dizer com quem, de onde e para onde
+== O que é o dativo
+Já tens o nominativo (quem faz) e o acusativo (o que recebe a acção). O **dativo** é, na origem, o caso do **destinatário**: «dou o livro **à Ana**». Em português marcamo-lo com «a» ou com «lhe». Em alemão marca-se no artigo.
+Mas o uso mais frequente, e por onde vamos começar, é **depois de certas preposições**.
+== As formas
+| | masculino | feminino | neutro | plural
+| Nominativo | *der* | *die* | *das* | *die*
+| Acusativo | *den* | *die* | *das* | *die*
+| **Dativo** | ***dem*** | ***der*** | ***dem*** | ***den** + n*
+| Dativo (ein) | *einem* | *einer* | *einem* | —
+| Dativo (mein) | *meinem* | *meiner* | *meinem* | *meinen + n*
+Memoriza a música: **-m, -r, -m, -n**. Serve para *der, ein, kein, mein*: todos acabam na mesma letra.
+Duas surpresas: o feminino *die* passa a ***der*** (parece masculino, mas não é!), e no plural o próprio nome ganha um *-n*: *die Kinder → mit den Kinder**n***. Se já acaba em *-n* ou *-s*, não muda: *mit den Autos*.
+== As preposições de dativo: as sete essenciais
+Depois destas é **sempre** dativo, sem pensar. (Há mais algumas, como *gegenüber* e *außer*, mas estas sete chegam para começar.)
+| Preposição | Sentido | Exemplo
+| *aus* | de dentro de, origem | *aus der Schweiz*
+| *bei* | em casa de, junto de | *bei meinem Bruder*
+| *mit* | com, de (transporte) | *mit dem Auto*
+| *nach* | depois de; para (cidades, países) | *nach der Arbeit; nach Berlin*
+| *seit* | desde, há | *seit einem Jahr*
+| *von* | de | *von meiner Mutter*
+| *zu* | para (pessoas, sítios) | *zu dem Arzt*
+Os alunos alemães cantam-nas por esta ordem: *aus, bei, mit, nach, seit, von, zu*. Diz a lista em voz alta dez vezes: compensa.
+== Contracções
+*zu + dem = **zum***, *zu + der = **zur***, *bei + dem = **beim***, *von + dem = **vom***.
+Por isso se diz *zum Arzt, zur Arbeit, vom Supermarkt*. É igual ao nosso «a + o = ao».
+== «Para» em alemão: nach ou zu?
+- *nach* + cidade ou país sem artigo: *nach Lissabon, nach Portugal*.
+- *zu* + pessoa, empresa, edifício: *zur Post, zum Arzt, zu Anna*.
+- Casa é especial: *nach Hause*.
+== seit pede presente
+«Moro aqui **há** dois anos» = *Ich wohne **seit** zwei Jahr**en** hier.* Verbo no presente, como em português.
+@V
+bei | em casa de / junto de | bai
+nach | depois de / para | narr
+seit | desde / há | zait
+von | de | fón
+zu | para / a | tsu
+der Arzt; die Ärzte | o médico | artst
+die Post | os correios | póst
+die Schule; die Schulen | a escola | XU-le
+die Firma; die Firmen | a empresa | FIR-ma
+der Kollege; die Kollegen | o colega de trabalho | ko-LÊ-gue
+der Monat; die Monate | o mês | MO-nat
+leben | viver | LÊ-ben
+besuchen | visitar | be-ZU-rren
+@E
+Ich fahre mit dem Auto zur Arbeit. | Vou de carro para o trabalho.
+Nach der Arbeit gehe ich einkaufen. | Depois do trabalho vou às compras.
+Sie wohnt bei ihrer Mutter. | Ela mora em casa da mãe.
+Ich lerne seit einem Monat Deutsch. | Estudo alemão há um mês.
+Er kommt aus der Schweiz. | Ele é da Suíça.
+Morgen muss ich zum Arzt. | Amanhã tenho de ir ao médico.
+Wir spielen mit den Kindern. | Brincamos com as crianças.
+Das Buch ist von meinem Bruder. | O livro é do meu irmão.
+@D Conversa ao almoço
+Kollegin: Seit wann wohnst du in Köln? | Desde quando moras em Colónia?
+Rui: Seit drei Monaten. Ich wohne bei einem Freund. | Há três meses. Moro em casa de um amigo.
+Kollegin: Und wie kommst du zur Firma? | E como vens para a empresa?
+Rui: Mit dem Bus. Und du? | De autocarro. E tu?
+Kollegin: Mit dem Fahrrad. Kommst du nach der Arbeit mit? Wir gehen zu Anna. | De bicicleta. Vens connosco depois do trabalho? Vamos a casa da Anna.
+Rui: Ich kann nicht. Ich muss zum Arzt. | Não posso. Tenho de ir ao médico.
+@N *zu Anna* = a casa da Anna (vais para lá). *bei Anna* = em casa da Anna (já lá estás).
+@X
+mit die Mutter => mit der Mutter | Feminino em dativo: *der*.
+Ich gehe zu Hause. => Ich gehe nach Hause. | Excepção fixa.
+mit den Kinder => mit den Kindern | Dativo plural: *-n* no nome.
+@Q
+g|G|Ich fahre mit ___ Bus. (der Bus)|dem|*mit* + dativo; masculino: *dem*.
+g|G|Sie kommt aus ___ Schweiz. (die Schweiz)|der|*aus* + dativo; feminino: *der*.
+g|G|Nach ___ Arbeit schlafe ich. (die Arbeit)|der|*nach* + dativo; feminino: *der*.
+g|G|Er wohnt bei ___ Bruder. (seinem / seiner / seinen)|seinem|Masculino em dativo: *-em*.
+g|G|Ich gehe ___ Arzt. (zu + dem)|zum|*zu + dem = zum*.
+g|G|Wir gehen ___ Schule. (zu + der)|zur|*zu + der = zur*.
+g|G|Ich spreche mit den ___. (die Kinder)|Kindern|Dativo plural junta *-n* ao nome.
+g|G|Ich lerne ___ einem Jahr Deutsch.|seit|«Há» com algo que continua: *seit* + dativo.
+m|G|Qual destas preposições NÃO pede dativo?|für;mit;von|*für* pede acusativo. As de dativo: *aus, bei, mit, nach, seit, von, zu*.
+m|G|«Vou para Berlim.»|Ich fahre nach Berlin.;Ich fahre zu Berlin.;Ich fahre zur Berlin.|Cidades e países sem artigo: *nach*.
+m|G|«Estou em casa da Anna.»|Ich bin bei Anna.;Ich bin zu Anna.;Ich bin nach Anna.|Estar junto de alguém: *bei*.
+t|F|Vou de carro.|Ich fahre mit dem Auto|O meio de transporte vem com *mit* + dativo.
+t|F|Depois do trabalho vou para casa.|Nach der Arbeit gehe ich nach Hause / Nach der Arbeit fahre ich nach Hause / Ich gehe nach der Arbeit nach Hause / Ich fahre nach der Arbeit nach Hause|Inversão, *nach der Arbeit* (tempo) antes de *nach Hause* (lugar).
+@O
+Wie kommst du zur Arbeit? | Como vais para o trabalho? | ich fahre mit … / mit … / ich gehe zu fuß / ich komme mit … | Ich fahre mit dem Auto.
+Seit wann lernst du Deutsch? | Desde quando estudas alemão? | ich lerne seit … deutsch / seit … | Ich lerne seit einem Monat Deutsch.
+@S
+- Dativo: *dem, der, dem, den + n* (música: m–r–m–n).
+- *aus, bei, mit, nach, seit, von, zu*: sempre dativo.
+- *zum, zur, beim, vom* são contracções.
+- *nach* + cidade/país; *zu* + pessoa/sítio.
+%% 26 | De comboio pela cidade | Transportes
+> Comprar bilhetes e perceber anúncios
+> Dizer que transporte usas
+> Resolver atrasos e mudanças
+== mit + dativo para todos os transportes
+| Transporte | De…
+| *der Bus* | *mit dem Bus*
+| *der Zug* (comboio) | *mit dem Zug*
+| *die U-Bahn* (metro) | *mit der U-Bahn*
+| *die Straßenbahn* (eléctrico) | *mit der Straßenbahn*
+| *das Fahrrad* (bicicleta) | *mit dem Fahrrad*
+| *das Flugzeug* (avião) | *mit dem Flugzeug*
+A única excepção é *zu Fuß* (a pé).
+== gehen, fahren, fliegen
+O português usa «ir» para tudo. O alemão escolhe pelo modo:
+- *gehen*: a pé. *Ich gehe zur Schule.*
+- *fahren*: em veículo com rodas ou carris. *Ich fahre nach Porto.*
+- *fliegen*: de avião. *Ich fliege nach Berlin.*
+*Ich gehe nach Berlin* quer dizer que vais a pé até lá!
+== O bilhete
+*Eine Fahrkarte nach Köln, bitte.*
+- *einfach* = só ida; *hin und zurück* = ida e volta.
+Na maior parte das cidades alemãs não há cancelas no metro, mas há fiscais: viajar sem bilhete, *schwarzfahren* («andar no preto»), dá multa. Alguns bilhetes têm de ser validados (*entwerten*) antes de entrar.
+== As palavras da estação
+| Alemão | Português
+| *der Bahnhof* | a estação
+| *das Gleis* | a linha, o cais
+| *die Haltestelle* | a paragem
+| *die Abfahrt / die Ankunft* | a partida / a chegada
+| *die Verspätung* | o atraso
+| *umsteigen* | mudar de transporte
+| *einsteigen / aussteigen* | entrar / sair
+== Um anúncio típico
+*Der Zug nach Köln hat zehn Minuten Verspätung.* O comboio para Colónia tem dez minutos de atraso.
+*Heute von Gleis 7.* Hoje parte da linha 7.
+Ao ouvir, procura três coisas: **destino, número, minutos**. O resto podes perder.
+== wie lange e wie oft
+*Wie lange dauert die Fahrt?* (Quanto demora a viagem?) — *Zwei Stunden.*
+*Wie oft fährt der Bus?* (De quanto em quanto tempo passa?) — *Alle zehn Minuten.* (De dez em dez minutos.)
+@V
+der Zug; die Züge | o comboio | tsuk
+der Bus; die Busse | o autocarro | buss
+die U-Bahn; die U-Bahnen | o metro | U-ban
+das Fahrrad; die Fahrräder | a bicicleta | FA-rat
+das Flugzeug; die Flugzeuge | o avião | FLUK-tsoik
+der Bahnhof; die Bahnhöfe | a estação | BAN-hof
+die Fahrkarte; die Fahrkarten | o bilhete (de transporte) | FA-kar-te
+das Gleis; die Gleise | a linha / o cais | glaiss
+die Haltestelle; die Haltestellen | a paragem | HAL-te-xté-le
+die Verspätung; die Verspätungen | o atraso | fea-XPÉ-tung
+umsteigen | mudar (de transporte) | UM-xtai-guen
+aussteigen | sair (do transporte) | AUSS-xtai-guen
+dauern | demorar | DAU-ern
+fliegen | voar / ir de avião | FLI-guen
+hin und zurück | ida e volta | hin unt tsu-RÜK
+@E
+Ich fahre mit dem Zug nach Köln. | Vou de comboio para Colónia.
+Eine Fahrkarte nach Berlin, bitte. | Um bilhete para Berlim, por favor.
+Einfach oder hin und zurück? | Só ida ou ida e volta?
+Der Zug hat zehn Minuten Verspätung. | O comboio tem dez minutos de atraso.
+Wo muss ich umsteigen? | Onde tenho de mudar?
+Wie lange dauert die Fahrt? | Quanto tempo demora a viagem?
+Der Bus fährt alle zehn Minuten. | O autocarro passa de dez em dez minutos.
+Wir fliegen morgen nach Lissabon. | Amanhã vamos de avião para Lisboa.
+@D Na bilheteira
+Inês: Guten Tag. Eine Fahrkarte nach Hamburg, bitte. | Boa tarde. Um bilhete para Hamburgo, por favor.
+Mitarbeiter: Einfach oder hin und zurück? | Só ida ou ida e volta?
+Inês: Hin und zurück. Wann fährt der Zug? | Ida e volta. A que horas parte o comboio?
+Mitarbeiter: Um 14 Uhr 20 von Gleis 5. Sie müssen in Hannover umsteigen. | Às 14h20 da linha 5. Tem de mudar em Hannover.
+Inês: Und wie lange dauert die Fahrt? | E quanto demora a viagem?
+Mitarbeiter: Drei Stunden. Aber der Zug hat heute Verspätung. | Três horas. Mas o comboio hoje está atrasado.
+Inês: Wie viel? | Quanto?
+Mitarbeiter: Vierzig Minuten. | Quarenta minutos.
+@N A fama da pontualidade alemã não se aplica aos comboios de longo curso. *Der Zug hat Verspätung* é uma frase que vais mesmo usar.
+@X
+Ich gehe nach Berlin. (de avião) => Ich fliege nach Berlin. | *gehen* é a pé.
+mit den Bus => mit dem Bus | *mit* pede dativo: *dem*.
+Ich umsteige in Köln. => Ich steige in Köln um. | O prefixo separa-se e vai para o fim.
+@Q
+g|G|Wir fahren mit ___ U-Bahn. (die U-Bahn)|der|Feminino em dativo: *der*.
+g|G|Er fährt mit ___ Fahrrad. (das Fahrrad)|dem|Neutro em dativo: *dem*.
+g|C|Sie müssen in Köln ___. (mudar de comboio)|umsteigen|No infinitivo, o prefixo fica junto.
+g|G|Wo steige ich ___? (sair)|aus|*aussteigen*: prefixo no fim.
+g|C|Der Zug ___ um neun Uhr. (fahren)|fährt / faehrt|*a → ä*.
+g|G|Ich gehe zu ___. (a pé)|Fuß / Fuss|Expressão fixa: *zu Fuß*.
+m|V|Vais de avião. Dizes:|Ich fliege nach Wien.;Ich gehe nach Wien.;Ich fahre nach Wien.|*fliegen* = ir de avião.
+m|V|«Heute von Gleis 7»: de onde parte?|da linha 7;às 7 horas;da carruagem 7|*das Gleis* = linha, cais.
+m|V|«hin und zurück» é:|ida e volta;só ida;com mudança|Só ida é *einfach*.
+m|V|«Alle zehn Minuten» quer dizer:|de dez em dez minutos;ao fim de dez minutos;todos às dez|*alle* + intervalo = frequência.
+t|F|O comboio está atrasado.|Der Zug hat Verspätung / Der Zug hat Verspaetung / Der Zug ist verspätet / Der Zug kommt zu spät|À letra: «tem atraso».
+t|F|Um bilhete para Colónia, por favor.|Eine Fahrkarte nach Köln, bitte / Eine Fahrkarte nach Koeln bitte / Ein Ticket nach Köln, bitte|*die Fahrkarte* → *eine*; cidade → *nach*.
+t|F|Quanto tempo demora a viagem?|Wie lange dauert die Fahrt / Wie lange dauert die Reise|*wie lange* = quanto tempo.
+@O
+Wie fährst du nach Lissabon? | Como vais para Lisboa? | ich fahre mit … / mit … / ich fahre mit … nach lissabon | Ich fahre mit dem Bus nach Lissabon.
+Einfach oder hin und zurück? | Só ida ou ida e volta? | hin und zurück bitte / hin und zurück / einfach bitte / einfach | Hin und zurück, bitte.
+@S
+- *mit dem / mit der* + transporte; *zu Fuß*.
+- *gehen* a pé, *fahren* em veículo, *fliegen* de avião.
+- *umsteigen, einsteigen, aussteigen* separam-se.
+- Num anúncio: destino, linha, minutos.
+%% 27 | Eu, me, mim | Pronomes em três casos
+> Usar mich e mir correctamente
+> Usar verbos que pedem dativo
+> Dizer que algo te agrada
+== A tabela completa
+| Nominativo | Acusativo | Dativo
+| *ich* | *mich* | *mir*
+| *du* | *dich* | *dir*
+| *er* | *ihn* | *ihm*
+| *sie* | *sie* | *ihr*
+| *es* | *es* | *ihm*
+| *wir* | *uns* | *uns*
+| *ihr* | *euch* | *euch*
+| *sie / Sie* | *sie / Sie* | *ihnen / Ihnen*
+O português também distingue: «vejo-**o**» (acusativo, *ihn*) e «dou-**lhe**» (dativo, *ihm*). Se em português dirias «lhe», é quase sempre dativo.
+Repara nas letras finais: *ih**n**, ih**m**, ih**r*** são as mesmas de *de**n**, de**m**, de**r***.
+== Quando uso cada um
+- **Complemento directo** → acusativo: *Ich sehe **dich**. Er ruft **mich** an.*
+- Depois de *für, ohne, durch, gegen, um* → acusativo: *für **mich**, ohne **dich***.
+- Depois de *aus, bei, mit, nach, seit, von, zu* → dativo: *mit **mir**, von **ihr**, zu **uns***.
+- Com verbos de dativo → dativo.
+== Os verbos que pedem dativo
+São poucos e muito usados. Decora-os:
+| Verbo | Exemplo | À letra
+| *helfen* (ajudar) | *Ich helfe **dir**.* | «ajudo a ti»
+| *danken* (agradecer) | *Ich danke **Ihnen**.* | agradeço-lhe
+| *gehören* (pertencer) | *Das gehört **mir**.* | pertence-me
+| *gefallen* (agradar) | *Das gefällt **mir**.* | agrada-me
+| *schmecken* (saber bem) | *Schmeckt es **dir**?* | sabe-te bem?
+| *antworten* (responder) | *Antworte **mir**!* | responde-me
+A maioria coincide com o nosso «lhe». O que engana é *helfen*: dizemos «ajudo-**o**», mas em alemão é *ihm*.
+== gefallen: a coisa é o sujeito
+*Die Stadt gefällt mir.* A cidade agrada-me. O verbo concorda com a **coisa**:
+- *Der Film gefällt mir.* (um) — *Die Filme gefallen mir.* (vários)
+*gefallen* é gostar do que se vê ou experimenta. *mögen* é gostar em geral. *schmecken* é só para comida.
+== Agora percebes o «Wie geht es dir?»
+«Como vai **a ti**?» Era dativo desde a aula 2.
+@V
+mich | me / mim (acus.) | mihh
+mir | me / mim (dat.) | mia
+ihm | lhe (a ele) | im
+gefallen | agradar / gostar | gue-FA-len
+gehören | pertencer | gue-HÖ-ren
+schmecken | saber bem (comida) | XMÉ-ken
+danken | agradecer | DAN-ken
+das Geschenk; die Geschenke | o presente | gue-XÉNK
+die Farbe; die Farben | a cor | FAR-be
+rot | vermelho | rot
+blau | azul | blau
+grün | verde | grün
+schwarz | preto | xvarts
+weiß | branco | vaiss
+@E
+Kannst du mir helfen? | Podes ajudar-me?
+Die Stadt gefällt mir. | Gosto da cidade.
+Gehört das Handy dir? | O telemóvel é teu?
+Schmeckt es Ihnen? | Está a gostar da comida?
+Ich danke Ihnen. | Agradeço-lhe.
+Kommst du mit uns? | Vens connosco?
+Das Geschenk ist für dich. | O presente é para ti.
+Ich rufe ihn morgen an. | Telefono-lhe amanhã.
+@D O presente de anos
+Lea: Tom hat morgen Geburtstag. Kannst du mir helfen? | O Tom faz anos amanhã. Podes ajudar-me?
+Ben: Klar! Was gefällt ihm? | Claro! De que é que ele gosta?
+Lea: Er mag Musik und die Farbe Blau. | Gosta de música e da cor azul.
+Ben: Dann kaufen wir ihm Kopfhörer. Blau! | Então compramos-lhe uns auscultadores. Azuis!
+Lea: Super Idee. Kommst du mit mir in die Stadt? | Óptima ideia. Vens comigo ao centro?
+Ben: Gern. Gehört das Auto hier dir? | Com gosto. Este carro é teu?
+Lea: Nein, es gehört meiner Mutter. | Não, é da minha mãe.
+@N *Geburtstag haben* = fazer anos. *in die Stadt* = ao centro. *klar* = claro, na fala do dia-a-dia.
+@X
+Ich helfe dich. => Ich helfe dir. | *helfen* pede dativo.
+Die Filme gefällt mir. => Die Filme gefallen mir. | O verbo concorda com os filmes.
+für mir => für mich | *für* pede acusativo.
+@Q
+g|G|Kannst du ___ helfen? (a mim)|mir|*helfen* + dativo.
+g|G|Ich sehe ___ morgen. (a ti)|dich|Complemento directo: acusativo.
+g|G|Das Geschenk ist für ___. (ele)|ihn|*für* + acusativo.
+g|G|Wir fahren mit ___. (ela)|ihr|*mit* + dativo: *ihr*.
+g|G|Ich danke ___, Frau Weber.|Ihnen|*danken* + dativo, formal com maiúscula.
+g|G|Das Auto gehört ___. (a ele)|ihm|*gehören* + dativo.
+g|C|Die Bilder ___ mir. (gefallen)|gefallen|Sujeito plural: *die Bilder gefallen*.
+g|C|Die Farbe ___ mir. (gefallen)|gefällt / gefaellt|Singular, com *a → ä*.
+m|G|Que verbo pede dativo?|helfen;sehen;kaufen|*helfen, danken, gehören, gefallen, schmecken, antworten*.
+m|G|A comida está óptima. Dizes:|Das schmeckt mir!;Das gehört mir!;Das hilft mir!|*schmecken* é o verbo da comida.
+m|G|«Vem comigo!» = Komm mit…|mir;mich;ich|*mit* + dativo.
+t|F|Gosto da cidade. (gefallen)|Die Stadt gefällt mir / Mir gefällt die Stadt|A cidade é o sujeito; eu estou em dativo.
+t|F|O telemóvel pertence-me.|Das Handy gehört mir|*gehören* + dativo.
+@O
+Gefällt dir Portugal? | Gostas de Portugal? | ja portugal gefällt mir / ja es gefällt mir … / nein … / ja sehr / ja | Ja, Portugal gefällt mir sehr.
+Kannst du mir helfen? | Podes ajudar-me? | ja ich kann dir helfen / ja ich helfe dir / ja klar / ja gern / leider nicht / nein ich kann dir nicht helfen | Ja, ich kann dir helfen.
+@S
+- Acusativo: *mich, dich, ihn, sie, es, uns, euch, sie/Sie*.
+- Dativo: *mir, dir, ihm, ihr, ihm, uns, euch, ihnen/Ihnen*.
+- Dativo com *helfen, danken, gehören, gefallen, schmecken, antworten*.
+- Em *gefallen*, a coisa é o sujeito.
+%% 28 | Vire à esquerda! | Imperativo e direcções
+> Dar ordens, conselhos e instruções
+> Pedir e perceber direcções
+> Suavizar um pedido
+== As três formas do imperativo
+| Para | Como se faz | Exemplo (kommen)
+| *du* | forma de *du* sem *du* e sem *-st* (ou só *-t*: *du liest → Lies!*) | *Komm!*
+| *ihr* | forma de *ihr* sem *ihr* | *Kommt!*
+| *Sie* | infinitivo + *Sie* | *Kommen Sie!*
+O verbo está sempre na **posição 1**. Só na forma formal se diz o pronome.
+== Pormenores da forma du
+- Mudança *e → i* mantém-se: *du nimmst → **Nimm!***, *du sprichst → **Sprich!***, *du liest → **Lies!***
+- Mudança *a → ä* desaparece: *du fährst → **Fahr!***
+- Raiz em *-t* ou *-d*: junta-se *-e*: *Warte!*
+- *sein* é irregular: ***Sei** leise! **Seid** leise! **Seien Sie** leise!*
+Verbos separáveis: prefixo no fim: *Steh **auf**! Rufen Sie mich **an**!*
+== Tornar simpático
+O imperativo alemão não é rude por si, mas *bitte* e *mal* fazem milagres:
+- *Komm mal her!* Anda cá.
+- *Warten Sie **bitte** einen Moment.*
+*mal* não se traduz: transforma uma ordem num pedido casual.
+== Pedir o caminho
+- *Entschuldigung, wie komme ich zum Bahnhof?* Como vou para a estação? (*zu* + dativo)
+- *Wo ist die nächste Haltestelle?* Onde é a paragem mais próxima?
+- *Ist das weit von hier?* É longe daqui?
+== Perceber o caminho
+| Alemão | Português
+| *geradeaus* | em frente
+| *links / rechts* | à esquerda / à direita
+| *die erste Straße links* | a primeira à esquerda
+| *an der Ampel* | no semáforo
+| *an der Ecke* | na esquina
+| *bis zur Kreuzung* | até ao cruzamento
+| *gegenüber* | em frente (do outro lado)
+| *neben dem Hotel* | ao lado do hotel
+Não confundas *rechts* (à direita) com *recht* (certo): *Du hast recht* = tens razão.
+Estratégia: repete em voz alta o que ouviste: *Also zuerst links, dann geradeaus?* O outro corrige-te se falhares.
+@V
+links | à esquerda | links
+rechts | à direita | réhhts
+geradeaus | em frente | gue-RA-de-auss
+die Ampel; die Ampeln | o semáforo | AM-pel
+die Kreuzung; die Kreuzungen | o cruzamento | KRÓI-tsung
+die Ecke; die Ecken | a esquina / o canto | É-ke
+der Weg; die Wege | o caminho | vêk
+nah | perto | na
+weit | longe | vait
+gegenüber | em frente de | guê-guen-Ü-ba
+die Apotheke; die Apotheken | a farmácia | a-po-TÊ-ke
+die Bank; die Banken | o banco (dinheiro) | bank
+das Krankenhaus; die Krankenhäuser | o hospital | KRAN-ken-hauss
+der Moment; die Momente | o momento | mo-MÉNT
+@E
+Entschuldigung, wie komme ich zum Bahnhof? | Desculpe, como vou para a estação?
+Gehen Sie geradeaus und dann links. | Vá em frente e depois à esquerda.
+Nehmen Sie die erste Straße rechts. | Vire na primeira rua à direita.
+Ist das weit von hier? | É longe daqui?
+Warte bitte einen Moment! | Espera um momento, por favor!
+Sei leise, das Kind schläft! | Faz pouco barulho, a criança está a dormir!
+Die Bank ist gegenüber der Post. | O banco fica em frente aos correios.
+Ruf mich morgen an! | Telefona-me amanhã!
+@D Perdido em Munique
+Rui: Entschuldigung! Wie komme ich zur Apotheke? | Desculpe! Como vou para a farmácia?
+Passantin: Gehen Sie geradeaus bis zur Ampel. | Vá em frente até ao semáforo.
+Rui: Bis zur Ampel, gut. | Até ao semáforo, está bem.
+Passantin: Dann nehmen Sie die zweite Straße links. Die Apotheke ist neben der Bank. | Depois vire na segunda rua à esquerda. A farmácia fica ao lado do banco.
+Rui: Also geradeaus, dann links. Ist es weit? | Portanto em frente, depois à esquerda. É longe?
+Passantin: Nein, nur fünf Minuten zu Fuß. | Não, só cinco minutos a pé.
+Rui: Vielen Dank! | Muito obrigado!
+@N *Vielen Dank* é um agradecimento mais cheio do que *Danke*. *also* significa «portanto»; não é o «also» inglês.
+@X
+Du komm! => Komm! | Sem pronome no informal.
+Nehm die Straße! => Nimm die Straße! | *e → i* mantém-se.
+Gehen geradeaus! => Gehen Sie geradeaus! | No formal o *Sie* é obrigatório.
+@Q
+g|C|___ Sie bitte langsam! (sprechen)|Sprechen|Formal: infinitivo + *Sie*.
+g|C|___ mir das Buch! (geben, du)|Gib|*du gibst* → *Gib!*
+g|C|___ leise, Kinder! (sein, ihr)|Seid|*ihr seid* → *Seid!*
+g|C|___ einen Moment! (warten, du)|Warte|Raiz em *-t*: junta *-e*.
+g|C|___ nicht so schnell! (fahren, du)|Fahr / Fahre|O Umlaut de *fährst* desaparece.
+g|G|Steh jetzt ___! (aufstehen)|auf|Prefixo no fim, também no imperativo.
+g|G|Wie komme ich ___ Post?|zur|*zu + der Post = zur Post*.
+g|G|Gehen Sie bis ___ Bahnhof. (até à)|zum|*bis zum* + masculino.
+m|V|«geradeaus» é:|em frente;à direita;para trás|Segue-se sempre em frente, sem virar.
+m|V|«Du hast recht.» quer dizer:|Tens razão.;Vais pela direita.;Tens direito.|*rechts*, com *-s*, é que é direita.
+m|K|«Nehmen Sie die zweite Straße rechts.»|a segunda à direita;a segunda à esquerda;duas ruas em frente|*zweite* = segunda; *rechts* = à direita.
+t|F|Vá em frente. (formal)|Gehen Sie geradeaus / Fahren Sie geradeaus|Formal, com *Sie*.
+t|F|Como vou para o hospital?|Wie komme ich zum Krankenhaus|*das Krankenhaus* → *zum*.
+@O
+Entschuldigung, wo ist die Bank? | Desculpe, onde é o banco? | gehen sie … / die bank ist … / hier links / hier rechts / geradeaus … | Gehen Sie geradeaus und dann links.
+Ist das weit? | É longe? | nein es ist nicht weit / ja es ist weit / nein nur … minuten / nein / ja | Nein, nur fünf Minuten zu Fuß.
+@S
+- *Komm! Kommt! Kommen Sie!*
+- *e → i* fica (*Nimm!*), *a → ä* desaparece (*Fahr!*).
+- *Wie komme ich zum/zur…?*
+- *links, rechts, geradeaus, bis zu, neben, gegenüber*.
+%% 29 | Onde está? | Lugar com dativo
+> Localizar pessoas e objectos
+> Usar in, an, auf e outras com dativo
+> Descrever um quarto
+== Nove preposições de lugar
+| Preposição | Sentido | Exemplo
+| *in* | dentro de | *in der Tasche*
+| *an* | encostado a, junto a (vertical) | *an der Wand*
+| *auf* | em cima de (com contacto) | *auf dem Tisch*
+| *über* | por cima de (sem contacto) | *über dem Bett*
+| *unter* | debaixo de | *unter dem Stuhl*
+| *vor* | à frente de | *vor dem Haus*
+| *hinter* | atrás de | *hinter der Tür*
+| *neben* | ao lado de | *neben dem Fenster*
+| *zwischen* | entre | *zwischen dem Bett und dem Tisch*
+== Estão paradas? Dativo
+Estas nove são especiais: aceitam dois casos. Hoje aprendes metade: quando respondes à pergunta ***wo?*** (onde está?), usa-se **dativo**:
+- *Wo ist das Buch? — Auf **dem** Tisch.*
+- *Wo bist du? — In **der** Küche.*
+A outra metade (*wohin?*, para onde?) chega na aula 31.
+== in, an ou auf? O «em» português divide-se em três
+- **in**: espaços que te rodeiam: *im Zimmer, in der Stadt, im Bus*.
+- **an**: superfícies verticais, bordas, água: *an der Wand* (na parede), *am Fenster*, *am Meer* (à beira-mar).
+- **auf**: superfícies horizontais: *auf dem Tisch, auf der Straße*.
+«O quadro está **na** parede» = ***an** der Wand*. «O livro está **na** mesa» = ***auf** dem Tisch*. «O livro está **na** mala» = ***in** der Tasche*.
+Contracções: *in dem = **im***, *an dem = **am***.
+== stehen, liegen, hängen: a posição importa
+Onde dizemos «está», o alemão prefere descrever a posição:
+- *stehen*: de pé, em posição vertical ou sobre pés: *Der Stuhl **steht** am Fenster.*
+- *liegen*: deitado: *Das Buch **liegt** auf dem Tisch.*
+- *hängen*: pendurado: *Das Bild **hängt** an der Wand.*
+Também podes usar *ist*, mas soa menos natural. Uma garrafa *steht*; uma folha *liegt*; cidades *liegen*: *Leiria liegt in Portugal.*
+@V
+auf | em cima de | auf
+unter | debaixo de | UN-ta
+über | por cima de | Ü-ba
+vor | à frente de | fóa
+hinter | atrás de | HIN-ta
+neben | ao lado de | NÊ-ben
+zwischen | entre | TSVI-xen
+die Wand; die Wände | a parede | vant
+der Boden; die Böden | o chão | BO-den
+das Bild; die Bilder | o quadro / a imagem | bilt
+die Küche; die Küchen | a cozinha | KÜ-hhe
+stehen | estar (de pé) | XTÊ-en
+liegen | estar (deitado) / ficar situado | LI-guen
+hängen | estar pendurado | HÉNG-en
+@E
+Das Buch liegt auf dem Tisch. | O livro está em cima da mesa.
+Der Schlüssel ist in der Tasche. | A chave está na mala.
+Das Bild hängt an der Wand. | O quadro está na parede.
+Die Katze schläft unter dem Bett. | O gato dorme debaixo da cama.
+Das Auto steht vor dem Haus. | O carro está em frente à casa.
+Mein Zimmer ist neben der Küche. | O meu quarto é ao lado da cozinha.
+Leiria liegt zwischen Lissabon und Porto. | Leiria fica entre Lisboa e o Porto.
+Wir sind im Supermarkt. | Estamos no supermercado.
+@D Onde está o meu telemóvel?
+Ben: Wo ist mein Handy? | Onde está o meu telemóvel?
+Mia: Liegt es nicht auf dem Tisch? | Não está em cima da mesa?
+Ben: Nein. Und in der Tasche ist es auch nicht. | Não. E na mala também não está.
+Mia: Vielleicht liegt es unter dem Bett? | Talvez esteja debaixo da cama?
+Ben: Da ist nur die Katze. | Aí só está o gato.
+Mia: Warte… Ich rufe dich an. | Espera… Vou ligar-te.
+Ben: Oh! Es ist in der Küche, neben dem Kaffee! | Ah! Está na cozinha, ao lado do café!
+@N *da* = aí, ali. *Da ist…* é outra forma de dizer «ali está…».
+@X
+Das Bild hängt in der Wand. => Das Bild hängt an der Wand. | *in* seria dentro da parede.
+Das Buch ist auf den Tisch. => Das Buch ist auf dem Tisch. | Parado (*wo?*) → dativo.
+in dem Zimmer => im Zimmer | *in dem* contrai-se quase sempre.
+@Q
+g|G|Das Buch liegt auf ___ Tisch. (der Tisch)|dem|*wo?* → dativo, masculino: *dem*.
+g|G|Die Katze ist unter ___ Lampe. (die Lampe)|der|Dativo feminino: *der*.
+g|G|Wir sind ___ Zimmer. (in + dem)|im|*in + dem = im*.
+g|G|Er steht ___ Fenster. (an + dem)|am|*an + dem = am*.
+g|G|Das Auto steht ___ dem Haus. (à frente de)|vor|*vor* = à frente de.
+g|G|Das Bild hängt ___ der Wand.|an|Superfície vertical: *an*.
+g|V|Das Buch ___ auf dem Boden. (está deitado)|liegt|Objecto deitado: *liegen*.
+g|V|Der Tisch ___ in der Küche. (está de pé)|steht|Móveis com pés: *stehen*.
+m|G|«na mesa» (em cima)|auf dem Tisch;an dem Tisch;in dem Tisch|Superfície horizontal: *auf*.
+m|V|«zwischen» significa:|entre;atrás de;por cima de|Está entre dois elementos.
+m|G|Com que pergunta se usa dativo?|wo?;wohin?;wen?|Posição parada = *wo?* = dativo.
+t|F|O gato está debaixo da cadeira.|Die Katze ist unter dem Stuhl / Die Katze liegt unter dem Stuhl|*der Stuhl* → *dem*.
+t|F|A chave está na mala.|Der Schlüssel ist in der Tasche / Der Schlüssel liegt in der Tasche|*die Tasche* → *der*.
+@O
+Wo ist dein Handy? | Onde está o teu telemóvel? | mein handy ist … / es ist … / es liegt … / auf dem … / in der … / hier | Es liegt auf dem Tisch.
+Wo liegt Leiria? | Onde fica Leiria? | leiria liegt … / in portugal / leiria ist … | Leiria liegt in Portugal.
+@S
+- *wo?* → dativo: *auf dem Tisch, in der Küche*.
+- *in* (dentro), *an* (vertical, borda), *auf* (horizontal).
+- *im, am* são contracções.
+- *stehen, liegen, hängen* em vez de «estar».
+%% 30 | Revisão: a meio caminho | Revisão do módulo 5 | R
+> Orientar-te numa cidade alemã
+> Escolher entre nominativo, acusativo e dativo
+> Avaliar a primeira metade do curso
+== Os três casos na mesma frase
+*Der Mann* (nom.) *kauft* *den Kuchen* (acus.) *mit seiner Tochter* (dat.).
+| | masc. | fem. | neutro | plural
+| Nominativo | *der* | *die* | *das* | *die*
+| Acusativo | *den* | *die* | *das* | *die*
+| Dativo | *dem* | *der* | *dem* | *den … -n*
+== Decidir o caso em três passos
+- 1. Há **preposição** antes? Ela decide. *aus, bei, mit, nach, seit, von, zu* → dativo. *für, ohne, durch, gegen, um* → acusativo. *in, an, auf…* com *wo?* → dativo.
+- 2. Não há preposição? Vê o **verbo**: *helfen, danken, gehören, gefallen, schmecken* → dativo.
+- 3. Nenhum destes? **Sujeito** → nominativo; **complemento directo** → acusativo.
+== Balanço da metade do curso
+Já sabes conversar sobre ti, a família, o dia, comer, comprar e mover-te na cidade. É grande parte do A1. A segunda metade traz o passado e as frases compostas, que te levam em direcção ao A2.
+Se algum tema ainda falha, é normal. Os casos demoram meses a assentar. A aba de revisão mostra exactamente onde insistir.
+@V
+das Hotel; die Hotels | o hotel | ho-TÉL
+der Platz; die Plätze | a praça / o lugar | plats
+der Park; die Parks | o parque | park
+das Museum; die Museen | o museu | mu-ZÊ-um
+der Stadtplan; die Stadtpläne | o mapa da cidade | XTAT-plan
+der Tourist; die Touristen | o turista | tu-RIST
+durch | através de / por | durhh
+@E
+Das Museum ist neben dem Park. | O museu fica ao lado do parque.
+Wir gehen durch den Park. | Vamos pelo parque.
+Der Bus hält vor dem Hotel. | O autocarro pára em frente ao hotel.
+Nach dem Essen gehen wir ins Museum. | Depois de comer vamos ao museu.
+Der Stadtplan gehört der Touristin. | O mapa é da turista.
+Fahren Sie mit der U-Bahn bis zum Platz. | Vá de metro até à praça.
+@D No posto de turismo
+Touristin: Guten Tag! Haben Sie einen Stadtplan? | Boa tarde! Tem um mapa da cidade?
+Mitarbeiter: Ja, bitte schön. Was möchten Sie sehen? | Sim, aqui tem. O que deseja ver?
+Touristin: Das Museum. Ist es weit? | O museu. É longe?
+Mitarbeiter: Zu Fuß zwanzig Minuten. Oder Sie fahren mit dem Bus. | A pé vinte minutos. Ou vai de autocarro.
+Touristin: Wo ist die Haltestelle? | Onde é a paragem?
+Mitarbeiter: Vor dem Hotel, gegenüber dem Park. Steigen Sie am Marktplatz aus. | Em frente ao hotel, do outro lado do parque. Saia na praça do mercado.
+Touristin: Vielen Dank! Sie helfen mir sehr. | Muito obrigada! Está a ajudar-me muito.
+@N *Sie helfen mir*: dativo. *Steigen Sie … aus*: imperativo formal de verbo separável.
+@X
+durch dem Park => durch den Park | *durch* pede acusativo.
+Der Plan gehört die Frau. => Der Plan gehört der Frau. | *gehören* + dativo.
+@Q
+g|G|Wir gehen durch ___ Park. (der Park)|den|*durch* + acusativo.
+g|G|Das Hotel ist gegenüber ___ Bahnhof. (der Bahnhof)|dem|*gegenüber* + dativo.
+g|G|Ich helfe ___ Mutter. (minha)|meiner|*helfen* + dativo; feminino: *-er*.
+g|G|Ich besuche ___ Bruder. (meu)|meinen|*besuchen* leva complemento directo: acusativo.
+g|G|Er fährt mit ___ Freunden. (seus)|seinen|Dativo plural: *-en*, e *Freunden* já com *-n*.
+g|C|___ Sie am Marktplatz aus! (aussteigen)|Steigen|Imperativo formal; prefixo no fim.
+g|G|Ohne ___ komme ich nicht. (ti)|dich|*ohne* + acusativo.
+m|G|«Der Kuchen schmeckt ___.»|den Kindern;die Kinder;den Kinder|*schmecken* + dativo plural, com *-n*.
+m|G|Que grupo pede sempre acusativo?|für, ohne, durch, gegen, um;aus, bei, mit, nach, von, zu;in, an, auf|O segundo grupo pede dativo; o terceiro depende.
+m|K|«Den Tisch kauft mein Bruder.» Quem compra?|o meu irmão;a mesa;não se sabe|*den Tisch* é acusativo; o sujeito é *mein Bruder*.
+t|F|Vou com a minha irmã ao médico.|Ich gehe mit meiner Schwester zum Arzt|*mit* + dativo, *zu + dem = zum*.
+t|F|O hotel fica ao lado da estação.|Das Hotel ist neben dem Bahnhof / Das Hotel liegt neben dem Bahnhof|*wo?* → dativo.
+t|F|Isso não me agrada.|Das gefällt mir nicht|*gefallen* + dativo; *nicht* no fim.
+@O
+Wie komme ich zum Bahnhof? | Como vou para a estação? | gehen sie … / fahren sie … / geradeaus … / nehmen sie … | Gehen Sie geradeaus und dann rechts.
+Wo ist das Hotel? | Onde é o hotel? | das hotel ist … / es ist … / neben … / gegenüber … | Das Hotel ist neben dem Bahnhof.
+Mit wem wohnst du? | Com quem moras? | ich wohne mit … / mit … / ich wohne bei … / ich wohne allein | Ich wohne bei meinen Eltern.
+@R Um sábado em Colónia
+Am Samstag fährt Inês mit dem Zug nach Köln. Der Zug hat leider zwanzig Minuten Verspätung. In Köln trifft sie ihre Freundin Clara vor dem Bahnhof. Zuerst gehen sie zu Fuß zum Museum. Das Museum gefällt Inês sehr, aber Clara findet es nicht so gut. Danach essen sie einen Kuchen in einem Café neben dem Park. Um acht Uhr fährt Inês wieder nach Hause.
+? Wo treffen sich Inês und Clara? | vor dem Bahnhof;im Museum;im Café | *vor dem Bahnhof* = em frente à estação.
+? Quem gostou mais do museu? | Inês;Clara;as duas | *Das Museum gefällt Inês sehr, aber Clara findet es nicht so gut.*
+? Wie kommen sie zum Museum? | zu Fuß;mit dem Bus;mit dem Zug | *zu Fuß zum Museum*.
+@S
+- Preposição decide primeiro, verbo depois, papel na frase por fim.
+- Dativo: *m–r–m–n*.
+- Estás a meio: faz o teste de módulo e revê os erros antes de avançar.

@@ -1,0 +1,504 @@
+%% 13 | O verbo manda na frase | Ordem das palavras
+> Colocar o verbo na segunda posição
+> Fazer perguntas de sim ou não
+> Dizer quando fazes as coisas
+== A regra mais importante do alemão
+Numa frase normal, **o verbo conjugado está sempre na posição 2**. Não é a segunda *palavra*, é o segundo *bloco*.
+| Posição 1 | Posição 2 | Resto
+| *Ich* | *lerne* | *heute Deutsch.*
+| *Heute* | *lerne* | *ich Deutsch.*
+| *Mein Bruder Paul* | *wohnt* | *in Berlin.*
+«Mein Bruder Paul» são três palavras mas um só bloco: respondem todas a «quem?».
+== A inversão
+Em português: «Hoje **eu aprendo** alemão.» Em alemão, se começas por outra coisa que não o sujeito, o sujeito **salta para depois do verbo**: *Heute **lerne ich** Deutsch.*
+À letra, «Hoje aprendo eu alemão». Pensa assim: o verbo é um prego na posição 2 e tudo o resto roda à volta dele.
+Na posição 1 podes pôr quase qualquer bloco: tempo, lugar, sujeito, complemento. Põe-se lá aquilo de que se está a falar. O tempo é muito frequente.
+== Perguntas de sim ou não
+Aqui o verbo vai para a **posição 1**:
+- *Du lernst Deutsch.* → ***Lernst** du Deutsch?*
+- *Er wohnt hier.* → ***Wohnt** er hier?*
+Em português só mudamos a entoação; em alemão muda-se a ordem. Não existe auxiliar como o «do» inglês.
+== ja, nein e doch
+Se a pergunta é negativa e queres contrariá-la, não dizes *ja*, dizes **doch**:
+- *Kommst du nicht?* (Não vens?) → *Doch!* (Venho, sim!)
+== Várias informações: tempo antes de lugar
+Quando há tempo e lugar no meio da frase, o tempo vem primeiro:
+- *Ich arbeite **heute** **in Leiria**.*
+É o contrário do hábito inglês. Memoriza: **T** antes de **L**.
+== E depois de und?
+*und, oder* (ou), *aber* e *denn* (pois) ligam frases e **não contam** como posição: *Ich lerne Deutsch **und** mein Bruder **lernt** Englisch.*
+@V
+heute | hoje | HÓI-te
+morgen | amanhã | MÓR-guen
+heute Abend | hoje à noite | HÓI-te A-bent
+oder | ou | O-da
+doch | sim (contrariando) | dórr
+immer | sempre | I-ma
+oft | muitas vezes | óft
+manchmal | às vezes | MANHH-mal
+nie | nunca | ni
+spielen | jogar / tocar | XPI-len
+kochen | cozinhar | KÓ-rren
+hören | ouvir | HÖ-ren
+die Musik | a música | mu-ZIK
+das Wochenende; die Wochenenden | o fim-de-semana | VÓ-rren-én-de
+@E
+Heute lerne ich Deutsch. | Hoje aprendo alemão.
+Am Wochenende koche ich. | Ao fim-de-semana cozinho.
+Lernst du heute Abend? | Estudas hoje à noite?
+Ich höre oft Musik. | Ouço música muitas vezes.
+Morgen arbeitet sie in Berlin. | Amanhã ela trabalha em Berlim.
+Manchmal spielen wir Karten. | Às vezes jogamos às cartas.
+Kommst du nicht? Doch! | Não vens? Venho, sim!
+@D Planos para hoje
+Ben: Hallo Mia! Arbeitest du heute? | Olá Mia! Trabalhas hoje?
+Mia: Nein, heute arbeite ich nicht. Heute Abend koche ich. | Não, hoje não trabalho. Hoje à noite cozinho.
+Ben: Schön! Kochst du oft? | Que bom! Cozinhas muitas vezes?
+Mia: Manchmal. Und du? Kochst du nie? | Às vezes. E tu? Nunca cozinhas?
+Ben: Doch! Am Wochenende koche ich immer. | Cozinho, sim! Ao fim-de-semana cozinho sempre.
+Mia: Gut, dann kommst du morgen und kochst! | Bom, então vens amanhã e cozinhas!
+@N Repara nas inversões: *heute arbeite ich*, *heute Abend koche ich*, *dann kommst du*. *dann* = então, depois.
+@X
+Heute ich lerne Deutsch. => Heute lerne ich Deutsch. | O verbo tem de ficar na posição 2.
+Du lernst Deutsch? => Lernst du Deutsch? | Na pergunta o verbo abre a frase.
+Ich arbeite in Leiria heute. => Ich arbeite heute in Leiria. | Tempo antes de lugar.
+@Q
+m|F|«Hoje aprendo alemão.»|Heute lerne ich Deutsch.;Heute ich lerne Deutsch.;Heute ich Deutsch lerne.|*Heute* ocupa a posição 1, o verbo a 2 e o sujeito vem a seguir.
+m|F|Qual é a pergunta certa?|Wohnst du in Berlin?;Du in Berlin wohnst?;Wohnst in Berlin du?|Verbo na posição 1, sujeito logo a seguir.
+m|G|«Kommst du nicht?» — Queres dizer que vais:|Doch!;Ja!;Nein!|*doch* contraria uma pergunta negativa.
+m|F|Qual respeita «tempo antes de lugar»?|Ich arbeite morgen in Porto.;Ich arbeite in Porto morgen.;Ich morgen arbeite in Porto.|Primeiro *morgen* (tempo), depois *in Porto* (lugar).
+m|F|«Mein Bruder Paul ___ in Köln.» Quantos blocos há antes do verbo?|um;três;dois|As três palavras formam um único bloco: o sujeito.
+g|C|Morgen ___ wir Karten. (spielen)|spielen|Com inversão, a terminação continua a concordar com *wir*.
+g|C|Heute Abend ___ mein Vater. (kochen)|kocht|O sujeito é *mein Vater* (*er*): *-t*.
+g|V|Ich höre ___ Musik. (sempre)|immer|*immer* = sempre; vem depois do verbo.
+g|V|Er kocht ___. (nunca)|nie|*nie* já é negativo; não se junta *nicht*.
+t|F|Amanhã trabalho em Berlim.|Morgen arbeite ich in Berlin / Ich arbeite morgen in Berlin|Ambas estão certas: em qualquer delas o verbo é o segundo bloco.
+t|F|Cozinhas hoje à noite?|Kochst du heute Abend|Pergunta de sim/não: verbo primeiro.
+t|F|Às vezes ouço música.|Manchmal höre ich Musik / Ich höre manchmal Musik|Com *manchmal* no início há inversão.
+@O
+Was machst du heute Abend? | O que fazes hoje à noite? | heute abend … ich … / ich … heute abend … / ich … | Heute Abend lerne ich Deutsch.
+Kochst du oft? | Cozinhas muitas vezes? | ja ich koche oft / nein ich koche nie / nein ich koche nicht oft / manchmal / ja oft | Ja, ich koche oft.
+@S
+- Frase afirmativa: verbo na posição 2, sempre.
+- Outra coisa na posição 1? O sujeito passa para depois do verbo.
+- Pergunta sim/não: verbo na posição 1. Resposta de contraste: *doch*.
+- Tempo antes de lugar.
+%% 14 | Verbos que mudam de vogal | Presente irregular
+> Conjugar os verbos irregulares mais usados
+> Falar de gostos com gern
+> Reconhecer os três tipos de mudança
+== O que muda, e onde
+Alguns verbos muito frequentes mudam a vogal da raiz, mas **só em** *du* **e** *er/sie/es*. O resto é regular. As terminações são sempre as mesmas.
+| Pronome | fahren (ir de veículo) | sprechen (falar) | sehen (ver)
+| *ich* | *fahre* | *spreche* | *sehe*
+| *du* | ***fährst*** | ***sprichst*** | ***siehst***
+| *er / sie* | ***fährt*** | ***spricht*** | ***sieht***
+| *wir* | *fahren* | *sprechen* | *sehen*
+| *ihr* | *fahrt* | *sprecht* | *seht*
+| *sie / Sie* | *fahren* | *sprechen* | *sehen*
+Em português acontece algo parecido: «d**u**rmo, d**o**rmes», «p**e**ço, p**e**des».
+== Os três tipos
+| Mudança | Verbos | Exemplo
+| a → ä | *fahren, schlafen* (dormir), *laufen* (correr) | *er schläft, er läuft*
+| e → i | *sprechen, essen* (comer), *geben* (dar), *nehmen* (tomar), *treffen* (encontrar) | *er isst, er gibt*
+| e → ie | *sehen, lesen* (ler) | *er liest*
+O mais irregular é *nehmen*: *du nimmst, er nimmt* (duplica o *m* e perde o *h*).
+Nem todos os verbos com *a* ou *e* mudam: *kaufen, machen, leben* são regulares. Por isso, aprende o verbo com a 3.ª pessoa: **fahren, er fährt**.
+== Verbos com raiz em -s
+Em *lesen* e *essen*, o *du* fica igual ao *er*: *du liest / er liest*; *du isst / er isst*.
+== O verbo wissen (saber)
+Tem um singular especial: *ich weiß, du weißt, er weiß, wir wissen*. A frase mais útil: *Ich weiß nicht.* (Não sei.)
+== Gostar de fazer: gern
+O alemão não tem um verbo «gostar de + fazer». Junta a palavrinha *gern* ao verbo:
+- *Ich lese **gern**.* Gosto de ler.
+- *Ich koche **nicht gern**.* Não gosto de cozinhar.
+*gern* vem logo a seguir ao verbo (e ao sujeito, se houver inversão).
+@V
+fahren | ir (de veículo) / conduzir | FA-ren
+schlafen | dormir | XLA-fen
+essen | comer | É-ssen
+lesen | ler | LÊ-zen
+geben | dar | GUÊ-ben
+nehmen | tomar / apanhar / levar | NÊ-men
+treffen | encontrar-se com | TRÉ-fen
+trinken | beber | TRIN-ken
+wissen | saber | VI-ssen
+gern | com gosto (gostar de) | guérn
+der Film; die Filme | o filme | film
+der Kaffee | o café | KA-fê
+das Fleisch | a carne | flaix
+der Fisch; die Fische | o peixe | fix
+@E
+Du sprichst gut Deutsch. | Falas bem alemão.
+Er fährt morgen nach Köln. | Ele vai amanhã para Colónia.
+Sie liest ein Buch. | Ela está a ler um livro.
+Isst du gern Fisch? | Gostas de peixe?
+Mein Vater schläft immer gut. | O meu pai dorme sempre bem.
+Ich weiß nicht. | Não sei.
+Heute trifft Lea ihre Freundin. | Hoje a Lea encontra-se com a amiga.
+Er nimmt einen Kaffee. | Ele toma um café.
+@D O que gostas de fazer?
+Paul: Was machst du gern, Lea? | O que gostas de fazer, Lea?
+Lea: Ich lese gern. Und du? Liest du auch gern? | Gosto de ler. E tu? Também gostas de ler?
+Paul: Nein, nicht so gern. Ich sehe gern Filme. | Não muito. Gosto de ver filmes.
+Lea: Und was macht dein Bruder am Wochenende? | E o que faz o teu irmão ao fim-de-semana?
+Paul: Er schläft und er isst! | Dorme e come!
+Lea: Ha! Mein Bruder auch. | Ah! O meu irmão também.
+@N *fahren nach* + cidade ou país = ir para. Tratamos das preposições de lugar na aula 25.
+@X
+Er sprecht Deutsch. => Er spricht Deutsch. | *e → i* em *du* e *er*.
+Ihr fährt nach Berlin. => Ihr fahrt nach Berlin. | *ihr* nunca muda a vogal.
+Ich gern lese. => Ich lese gern. | O verbo mantém-se na posição 2.
+@Q
+g|C|Er ___ Deutsch und Englisch. (sprechen)|spricht|*e → i* na 3.ª pessoa.
+g|C|Du ___ nach Berlin. (fahren)|fährst / faehrst|*a → ä* em *du*.
+g|C|Sie ___ ein Buch. (ela, lesen)|liest|*e → ie*.
+g|C|Mein Bruder ___ gern Fisch. (essen)|isst|*e → i*, com *ss*.
+g|C|Ihr ___ gut. (schlafen)|schlaft|*ihr* não muda a vogal: *schlaft*, sem Umlaut.
+g|C|Er ___ einen Kaffee. (nehmen)|nimmt|Irregular: *nimmt*, com dois *m*.
+g|C|Ich ___ nicht. (wissen)|weiß / weiss|*ich weiß*: sem terminação.
+g|C|Wir ___ einen Film. (sehen)|sehen|*wir* é igual ao infinitivo.
+m|G|Em que pessoas muda a vogal?|du e er/sie/es;todas;só ich|É sempre assim no presente.
+m|G|«Gosto de cozinhar.»|Ich koche gern.;Ich gern koche.;Ich mache kochen gern.|Verbo + *gern*.
+t|F|Ele gosta de ler.|Er liest gern|*lesen → er liest*, seguido de *gern*.
+t|F|Não gosto de café. (beber)|Ich trinke nicht gern Kaffee / Ich trinke Kaffee nicht gern|«Não gosto de» = *nicht gern*, com o verbo da acção.
+t|F|Falas inglês?|Sprichst du Englisch|Verbo na posição 1 e mudança *e → i*.
+@O
+Was machst du gern? | O que gostas de fazer? | ich … gern / ich … gern … | Ich sehe gern Filme.
+Was isst du gern? | O que gostas de comer? | ich esse gern … | Ich esse gern Fisch.
+@S
+- *a→ä*, *e→i*, *e→ie*, só em *du* e *er/sie/es*.
+- Aprende o infinitivo com a 3.ª pessoa: *lesen, er liest*.
+- *gern* depois do verbo = gostar de.
+%% 15 | Quanto custa? | Números e preços
+> Contar até um milhão
+> Perceber e dizer preços
+> Dizer a idade
+== As dezenas
+Terminam em *-zig*, excepto trinta (*-ßig*):
+| | |
+| 20 *zwanzig* | 30 *dreißig* | 40 *vierzig*
+| 50 *fünfzig* | 60 *sechzig* | 70 *siebzig*
+| 80 *achtzig* | 90 *neunzig* | 100 *hundert*
+*sechzig* e *siebzig* encolhem como em *sechzehn* e *siebzehn*.
+== De 21 a 99: ao contrário
+O alemão diz **primeiro a unidade, depois a dezena**, ligadas por *und*, tudo numa só palavra:
+- 21 = *einundzwanzig* («um-e-vinte»)
+- 45 = *fünfundvierzig* («cinco-e-quarenta»)
+- 99 = *neunundneunzig*
+*eins* perde o *s*: *einundzwanzig*. Isto confunde toda a gente ao início. Truque: ao ouvir, escreve primeiro o algarismo da **direita**.
+== Centenas e milhares
+Voltam à ordem normal:
+- 100 = *hundert* ou *einhundert*; 200 = *zweihundert*
+- 345 = *dreihundertfünfundvierzig* (300 + 5 e 40)
+- 1000 = *tausend*; 2026 = *zweitausendsechsundzwanzig*
+- 1.000.000 = *eine Million*
+Os anos até 1999 dizem-se em centenas: 1997 = *neunzehnhundertsiebenundneunzig*.
+== Preços
+*Was kostet das?* (Quanto custa isto?) No plural, *Was kosten die Äpfel?*
+3,50 € diz-se *drei Euro fünfzig*. A palavra *Euro* não leva plural depois de um número. *Cent* pode omitir-se.
+Tal como em Portugal, usa-se vírgula para os cêntimos e ponto para os milhares.
+== A idade
+Com *sein*, não com *haben*: *Ich **bin** 29 Jahre alt.* À letra, «sou 29 anos velho», como o inglês «I am 29». Pergunta: *Wie alt bist du?*
+@V
+dreißig | trinta | DRAI-ssihh
+vierzig | quarenta | FIA-tsihh
+fünfzig | cinquenta | FÜNF-tsihh
+sechzig | sessenta | ZEHH-tsihh
+siebzig | setenta | ZIP-tsihh
+hundert | cem | HUN-dat
+tausend | mil | TAU-zent
+kosten | custar | KÓSS-ten
+der Euro; die Euro | o euro | ÓI-ro
+der Preis; die Preise | o preço | praiss
+das Jahr; die Jahre | o ano | iar
+bezahlen | pagar | be-TSA-len
+zusammen | juntos / ao todo | tsu-ZA-men
+nur | só / apenas | nua
+@E
+Was kostet das? | Quanto custa isto?
+Das kostet drei Euro fünfzig. | Custa três euros e cinquenta.
+Die Äpfel kosten zwei Euro. | As maçãs custam dois euros.
+Ich bin neunundzwanzig Jahre alt. | Tenho vinte e nove anos.
+Wie alt ist deine Schwester? | Que idade tem a tua irmã?
+Das macht zusammen zwölf Euro. | São doze euros ao todo.
+Die Tasche kostet nur zwanzig Euro. | A mala custa só vinte euros.
+@D Na loja
+Kundin: Entschuldigung, was kostet die Tasche? | Desculpe, quanto custa a mala?
+Verkäufer: Sie kostet fünfundvierzig Euro. | Custa quarenta e cinco euros.
+Kundin: Das ist teuer! Und das Buch? | É caro! E o livro?
+Verkäufer: Das Buch kostet nur neun Euro fünfzig. | O livro custa só nove euros e cinquenta.
+Kundin: Gut, ich nehme das Buch. | Está bem, levo o livro.
+Verkäufer: Bezahlen Sie mit Karte? | Paga com cartão?
+Kundin: Ja, bitte. | Sim, por favor.
+@N *Ich nehme…* (levo) é a forma natural de dizer o que escolheste. *mit* = com. Na Alemanha ainda convém ter dinheiro vivo em lojas pequenas.
+@X
+45 = vierzigfünf => fünfundvierzig | Unidade primeiro, com *und*.
+Ich habe 29 Jahre. => Ich bin 29 Jahre alt. | Idade com *sein*.
+drei Euros => drei Euro | Sem *-s* depois de número.
+@Q
+g|V|21 = ___ (por extenso)|einundzwanzig|*eins* perde o *s*; unidade primeiro.
+g|V|34 = ___ (por extenso)|vierunddreißig / vierunddreissig|*vier* + *und* + *dreißig*.
+g|V|67 = ___ (por extenso)|siebenundsechzig|A unidade é *sieben* completo; a dezena é *sechzig*.
+g|V|200 = ___ (por extenso)|zweihundert|Centenas: ordem normal, uma só palavra.
+m|V|«fünfundachtzig» é:|85;58;805|Cinco-e-oitenta: 85.
+m|V|«dreiundsiebzig» é:|73;37;703|Três-e-setenta: 73.
+m|V|«siebenundneunzig» é:|97;79;907|Sete-e-noventa: 97.
+g|C|Was ___ die Äpfel? (kosten)|kosten|Sujeito plural: *kosten*.
+g|C|Wie alt ___ du? (sein)|bist|A idade usa *sein*.
+m|G|«Tenho 30 anos.»|Ich bin dreißig Jahre alt.;Ich habe dreißig Jahre.;Ich bin dreißig Jahre.|*sein* + número + *Jahre alt*. Também se diz só *Ich bin dreißig*.
+m|V|«4,80 €» lê-se:|vier Euro achtzig;vier achtzig Euros;vierundachtzig Euro|Euros, a palavra *Euro* e depois os cêntimos.
+t|F|Quanto custa o livro?|Was kostet das Buch / Wie viel kostet das Buch|*was* é o mais usado; *wie viel* também está certo.
+t|F|Só custa dez euros.|Das kostet nur zehn Euro / Es kostet nur zehn Euro|*nur* vem antes do que limita.
+@O
+Wie alt bist du? | Que idade tens? | ich bin … jahre alt / ich bin … | Ich bin neunundzwanzig Jahre alt.
+Was kostet das Buch? | Quanto custa o livro? | das buch kostet … euro … / es kostet … euro … / … euro … | Das Buch kostet zehn Euro.
+@S
+- 21–99: unidade + *und* + dezena.
+- *Was kostet…? / Was kosten…?*
+- Idade com *sein*: *Ich bin … Jahre alt.*
+%% 16 | Que horas são? | Horas e dias
+> Dizer e perceber as horas
+> Usar um, am e im
+> Marcar um encontro
+== Perguntar as horas
+*Wie spät ist es?* («quão tarde é?») ou *Wie viel Uhr ist es?* As duas são iguais. A resposta começa por *Es ist…*: sempre singular, mesmo que sejam três horas.
+== O sistema oficial: comboios, serviços, reuniões
+Hora + *Uhr* + minutos, em 24 horas:
+- 14:30 = *vierzehn Uhr dreißig*
+- 8:05 = *acht Uhr fünf*
+*Uhr* é «hora do relógio». Não leva plural.
+== O sistema falado: 12 horas
+| Hora | Diz-se | À letra
+| 3:00 | *drei (Uhr)* | três
+| 3:10 | *zehn nach drei* | dez depois das três
+| 3:15 | *Viertel nach drei* | um quarto depois
+| 3:30 | ***halb vier*** | **meia para as quatro**
+| 3:45 | *Viertel vor vier* | um quarto antes das quatro
+| 3:50 | *zehn vor vier* | dez antes das quatro
+== A armadilha do halb
+*halb vier* **não** é 4:30. É **3:30**: metade do caminho até às quatro. Um inglês que diz «half four» quer dizer 4:30, e é assim que se perdem comboios. Regra: *halb X* = X menos meia hora.
+== As três preposições de tempo
+| Preposição | Para | Exemplo
+| *um* | hora exacta | *um acht Uhr*
+| *am* | dias e partes do dia | *am Montag, am Abend*
+| *im* | meses e estações | *im Juli, im Sommer*
+Excepção: *in der Nacht* (à noite, de madrugada).
+Para intervalos: *von neun bis fünf* (das nove às cinco).
+== Os dias da semana
+*Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag*. Todos masculinos. *Mittwoch* é «meio da semana». Com *-s* e minúscula indicam hábito: *montags* = às segundas.
+@V
+die Uhr; die Uhren | o relógio / as horas | ua
+spät | tarde | xpét
+halb | meia (menos 30 min) | halp
+das Viertel; die Viertel | o quarto (de hora) | FIR-tel
+der Montag; die Montage | a segunda-feira | MON-tak
+der Dienstag; die Dienstage | a terça-feira | DINS-tak
+der Mittwoch; die Mittwoche | a quarta-feira | MIT-vórr
+der Donnerstag; die Donnerstage | a quinta-feira | DÓ-nas-tak
+der Freitag; die Freitage | a sexta-feira | FRAI-tak
+der Samstag; die Samstage | o sábado | ZAMS-tak
+der Sonntag; die Sonntage | o domingo | ZÓN-tak
+wann | quando | van
+der Abend; die Abende | a noite / o fim do dia | A-bent
+beginnen | começar | be-GUI-nen
+@E
+Wie spät ist es? | Que horas são?
+Es ist halb vier. | São três e meia.
+Es ist Viertel vor acht. | São um quarto para as oito.
+Der Film beginnt um neun Uhr. | O filme começa às nove horas.
+Am Montag arbeite ich von neun bis fünf. | Na segunda-feira trabalho das nove às cinco.
+Wann hast du Zeit? | Quando tens tempo?
+Am Samstag schlafe ich lange. | Ao sábado durmo até tarde.
+@D Vamos ao cinema?
+Tom: Hast du am Freitag Zeit? | Tens tempo na sexta-feira?
+Lea: Am Freitag arbeite ich leider bis acht. | Na sexta infelizmente trabalho até às oito.
+Tom: Und am Samstag? Der Film beginnt um halb neun. | E no sábado? O filme começa às oito e meia.
+Lea: Samstag ist gut! Wann treffen wir uns? | Sábado está bem! Quando nos encontramos?
+Tom: Um acht? | Às oito?
+Lea: Perfekt. Bis Samstag! | Perfeito. Até sábado!
+@N *halb neun* = 8:30. *Wann treffen wir uns?* aprende-se como bloco; o *uns* («nos») explica-se na aula 46.
+@X
+halb vier = 4:30 => halb vier = 3:30 | Falta meia hora **para** as quatro.
+in Montag => am Montag | Dias com *am*.
+Es sind drei Uhr. => Es ist drei Uhr. | As horas são sempre singular.
+@Q
+m|V|«halb acht» são:|7:30;8:30;8:00|Meia hora antes das oito.
+m|V|«Viertel nach zwei» são:|2:15;1:45;2:45|*nach* = depois; 15 minutos depois das duas.
+m|V|«zehn vor sechs» são:|5:50;6:10;10:06|*vor* = antes; dez minutos antes das seis.
+m|V|São 9:30. Na conversa dizes:|halb zehn;halb neun;Viertel nach neun|Metade do caminho para as dez.
+g|G|Der Film beginnt ___ acht Uhr. (às)|um|Hora exacta: *um*.
+g|G|___ Montag habe ich einen Termin. (na)|Am|Dias da semana: *am*.
+g|G|Ich arbeite ___ neun bis fünf.|von|*von … bis …* = de … a ….
+g|G|___ Sommer fahren wir nach Portugal.|Im|Estações e meses: *im*.
+g|V|Wie ___ ist es? (Que horas são?)|spät / spaet|À letra, «quão tarde é?».
+m|V|«Mittwoch» é:|quarta-feira;segunda-feira;domingo|*Mitte* (meio) + *Woche* (semana).
+g|C|Wann ___ der Kurs? (beginnen)|beginnt|3.ª pessoa: *beginn-t*.
+t|F|São três e meia.|Es ist halb vier / Es ist drei Uhr dreißig / Es ist drei Uhr dreissig|Na fala: *halb vier*. No registo oficial: *drei Uhr dreißig*.
+t|F|Na sexta-feira não tenho tempo.|Am Freitag habe ich keine Zeit / Ich habe am Freitag keine Zeit|*am* + dia e inversão depois do bloco de tempo.
+@O
+Wie spät ist es? | Que horas são? | es ist … uhr … / es ist … | Es ist halb vier.
+Wann arbeitest du? | Quando trabalhas? | ich arbeite von … bis … / ich arbeite am … / von … bis … | Ich arbeite von neun bis sechs.
+@S
+- *halb vier* = 3:30. *nach* = depois, *vor* = antes.
+- *um* + hora, *am* + dia, *im* + mês/estação, *von … bis*.
+- *Es ist…* sempre no singular.
+%% 17 | O meu dia | Verbos separáveis
+> Usar verbos com prefixo separável
+> Descrever a rotina diária
+> Ligar acções no tempo
+== Um verbo que se parte em dois
+Muitos verbos alemães têm um prefixo que lhes muda o sentido, como o inglês «get **up**». Na frase, o prefixo separa-se e vai para o **fim**:
+- *aufstehen* (levantar-se): *Ich **stehe** um sieben **auf**.*
+- *einkaufen* (fazer compras): *Er **kauft** heute **ein**.*
+- *anrufen* (telefonar): *Ich **rufe** dich morgen **an**.*
+O verbo fica na posição 2 e o prefixo fecha a frase. Tudo o resto fica no meio. Os alemães chamam a isto *Satzklammer*, «parêntesis da frase», e vais encontrá-lo muitas vezes.
+| Posição 2 | Meio | Fim
+| *Ich stehe* | *am Montag um sieben* | *auf.*
+| *Wann rufst* | *du mich* | *an?*
+Por isso, em alemão tens de ouvir **até ao fim**: só aí sabes se a pessoa *kauft* (compra) ou *kauft … ein* (faz compras).
+== Que prefixos se separam
+| Prefixo | Ideia | Exemplo
+| *auf-* | para cima, abrir | *aufstehen, aufmachen* (abrir)
+| *an-* | ligação, início | *anrufen, ankommen* (chegar), *anfangen* (começar)
+| *ein-* | para dentro | *einkaufen, einladen* (convidar)
+| *aus-* | para fora | *ausgehen* (sair à noite)
+| *mit-* | com | *mitkommen* (vir também)
+| *fern-, zurück-* | longe; de volta | *fernsehen* (ver TV), *zurückkommen*
+**Nunca** se separam: *be-, ge-, er-, ver-, zer-, ent-, emp-, miss-*. Por exemplo *beginnen, verstehen, bezahlen, besuchen*.
+Como ouvir a diferença: nos separáveis a sílaba forte é o prefixo (**AUF**stehen); nos outros é a raiz (ver**STE**hen).
+== Mudança de vogal também aqui
+Se o verbo base muda, continua a mudar: *fernsehen → er **sieht** fern*; *anfangen → es **fängt** an*; *einladen → er **lädt** ein*.
+== Contar o dia por ordem
+*zuerst* (primeiro), *dann* (depois), *danach* (a seguir), *zuletzt* (por fim). Ocupam a posição 1, logo provocam inversão: *Dann **frühstücke ich**.*
+@V
+aufstehen | levantar-se | AUF-xtê-en
+frühstücken | tomar o pequeno-almoço | FRÜ-xtü-ken
+anrufen | telefonar a | AN-ru-fen
+einkaufen | fazer compras | AIN-kau-fen
+fernsehen | ver televisão | FÉRN-zê-en
+ankommen | chegar | AN-kó-men
+anfangen | começar | AN-fang-en
+mitkommen | vir também | MIT-kó-men
+ausgehen | sair (à noite) | AUSS-guê-en
+gehen | ir (a pé) | GUÊ-en
+zuerst | primeiro | tsu-ÊAST
+dann | depois / então | dan
+der Morgen; die Morgen | a manhã | MÓR-guen
+früh | cedo | frü
+@E
+Ich stehe um sieben Uhr auf. | Levanto-me às sete horas.
+Zuerst frühstücke ich. | Primeiro tomo o pequeno-almoço.
+Dann gehe ich zur Arbeit. | Depois vou para o trabalho.
+Rufst du mich morgen an? | Telefonas-me amanhã?
+Der Zug kommt um acht an. | O comboio chega às oito.
+Abends sehen wir fern. | À noite vemos televisão.
+Kommst du mit? | Vens também?
+Am Samstag kauft er ein. | No sábado ele faz as compras.
+@D Uma semana normal
+Anna: Wann stehst du auf? | A que horas te levantas?
+Rui: Um sechs. Ich fange um acht an. | Às seis. Começo às oito.
+Anna: So früh! Und was machst du nach der Arbeit? | Tão cedo! E o que fazes depois do trabalho?
+Rui: Zuerst kaufe ich ein, dann lerne ich Deutsch. | Primeiro faço compras, depois estudo alemão.
+Anna: Am Freitag gehen wir aus. Kommst du mit? | Na sexta vamos sair. Vens também?
+Rui: Gern! Ruf mich an! | Com todo o gosto! Telefona-me!
+@N *zur Arbeit* e *nach der Arbeit* são blocos por agora (dativo, aula 25). *Ruf mich an!* é uma ordem: imperativo, aula 28.
+@X
+Ich aufstehe um sieben. => Ich stehe um sieben auf. | O prefixo vai para o fim.
+Er fernseht. => Er sieht fern. | Separa-se e a vogal muda.
+Ich stehe nicht ver. => Ich verstehe nicht. | *ver-* nunca se separa.
+@Q
+g|G|Ich stehe um sieben Uhr ___. (aufstehen)|auf|O prefixo separável fecha a frase.
+g|G|Rufst du mich ___? (anrufen)|an|Também nas perguntas o prefixo fica no fim.
+g|C|Er ___ am Samstag ein. (einkaufen)|kauft|Verbo na posição 2: *kauft … ein*.
+g|C|Sie ___ abends fern. (ela, fernsehen)|sieht|*sehen* muda: *er/sie sieht … fern*.
+g|C|Der Film ___ um neun an. (anfangen)|fängt / faengt|*a → ä*: *fängt … an*.
+m|G|Qual destes verbos NÃO se separa?|verstehen;aufstehen;anrufen|*ver-* é um prefixo inseparável, sem acento.
+m|G|Que frase está certa?|Ich komme heute mit.;Ich mitkomme heute.;Ich komme mit heute.|O prefixo é a última palavra.
+m|F|«Depois tomo o pequeno-almoço.»|Dann frühstücke ich.;Dann ich frühstücke.;Dann ich stücke früh.|*dann* na posição 1 provoca inversão. *frühstücken* não se separa.
+m|V|«einkaufen» difere de «kaufen» porque significa:|fazer (as) compras;vender;pagar|*kaufen* precisa de um objecto; *einkaufen* é a actividade.
+m|P|Em «aufstehen», a sílaba forte é:|auf;steh;en|Os prefixos separáveis são tónicos.
+t|F|Levanto-me às seis.|Ich stehe um sechs auf / Ich stehe um sechs Uhr auf|Em alemão não é reflexivo.
+t|F|O comboio chega às oito.|Der Zug kommt um acht an / Der Zug kommt um acht Uhr an|*ankommen*: *kommt … an*.
+t|F|À noite vejo televisão.|Abends sehe ich fern / Ich sehe abends fern / Am Abend sehe ich fern / Ich sehe am Abend fern|*abends* indica hábito.
+@O
+Wann stehst du auf? | A que horas te levantas? | ich stehe um … auf / um … | Ich stehe um sieben Uhr auf.
+Was machst du am Abend? | O que fazes à noite? | am abend … ich … / ich … am abend … / ich … | Am Abend sehe ich fern.
+@S
+- Verbo na posição 2, prefixo no fim: *Ich rufe dich an.*
+- Separáveis: *auf, an, ein, aus, mit, fern, zurück…* (tónicos).
+- Inseparáveis: *be, ge, er, ver, zer, ent, emp, miss*.
+- *zuerst, dann, danach* provocam inversão.
+%% 18 | Revisão: a minha semana | Revisão do módulo 3 | R
+> Descrever um dia e uma semana completos
+> Combinar horas, inversão e verbos separáveis
+> Avaliar o módulo 3
+== A planta da frase
+Junta tudo o que aprendeste numa só imagem:
+| 1 | 2 (verbo) | Meio | Fim
+| *Ich* | *stehe* | *montags um sechs* | *auf.*
+| *Am Freitag* | *gehen* | *wir* | *aus.*
+| *Wann* | *fängt* | *der Kurs* | *an?*
+| — | *Kommst* | *du heute* | *mit?*
+A última linha é a pergunta de sim ou não: a posição 1 fica vazia.
+== Lista de verificação antes de falar
+- O verbo está no segundo bloco?
+- O sujeito está colado ao verbo (antes ou logo depois)?
+- *du* e *er* mudam a vogal?
+- Há prefixo? Então vai para o fim.
+- Tempo antes de lugar?
+== Dizer a frequência
+Do mais ao menos: *immer* (100%) — *meistens* (quase sempre) — *oft* — *manchmal* — *selten* (raramente) — *nie* (0%).
+Ficam normalmente a seguir ao verbo: *Ich esse **selten** Fleisch.*
+@V
+die Woche; die Wochen | a semana | VÓ-rre
+der Tag; die Tage | o dia | tak
+meistens | quase sempre | MAIS-tens
+selten | raramente | ZÉL-ten
+die Arbeit; die Arbeiten | o trabalho | AR-bait
+der Sport | o desporto | xport
+nach Hause | para casa | narr HAU-ze
+zu Hause | em casa | tsu HAU-ze
+@E
+Meistens stehe ich früh auf. | Normalmente levanto-me cedo.
+Er kommt um sechs nach Hause. | Ele vem para casa às seis.
+Am Sonntag bin ich zu Hause. | No domingo estou em casa.
+Meine Freundin macht oft Sport. | A minha namorada faz desporto muitas vezes.
+Wir essen selten Fleisch. | Raramente comemos carne.
+Wie viele Tage hat eine Woche? | Quantos dias tem uma semana?
+@D Entrevista de rua
+Reporterin: Entschuldigung! Haben Sie ein bisschen Zeit? | Desculpe! Tem um bocadinho de tempo?
+Herr Braun: Ja, aber nur fünf Minuten. | Sim, mas só cinco minutos.
+Reporterin: Wie ist Ihr Tag? Wann stehen Sie auf? | Como é o seu dia? A que horas se levanta?
+Herr Braun: Um halb sechs. Um sieben fange ich an. | Às cinco e meia. Às sete começo.
+Reporterin: Und wann kommen Sie nach Hause? | E a que horas chega a casa?
+Herr Braun: Meistens um vier. Dann schlafe ich eine Stunde! | Quase sempre às quatro. Depois durmo uma hora!
+@N *nach Hause* = movimento para casa; *zu Hause* = estar em casa. São expressões fixas, decora o par.
+@X
+Ich gehe zu Hause. => Ich gehe nach Hause. | Com movimento, *nach Hause*.
+Meistens ich stehe früh auf. => Meistens stehe ich früh auf. | *meistens* ocupa a posição 1.
+@Q
+g|G|Ich gehe jetzt ___ Hause.|nach|Movimento para casa: *nach Hause*.
+g|G|Am Sonntag bin ich ___ Hause.|zu|Estar em casa: *zu Hause*.
+g|C|Mein Freund ___ immer lange. (schlafen)|schläft / schlaeft|*a → ä* na 3.ª pessoa.
+g|C|Wann ___ der Zug an? (ankommen)|kommt|*kommt … an*.
+g|G|Um wie viel Uhr fängt der Film ___?|an|*anfangen*: prefixo no fim.
+g|V|58 = ___ (por extenso)|achtundfünfzig / achtundfuenfzig|Oito-e-cinquenta.
+m|V|«halb sechs» são:|5:30;6:30;6:00|Meia hora antes das seis.
+m|F|Qual está certa?|Am Montag kaufe ich ein.;Am Montag ich einkaufe.;Am Montag ich kaufe ein.|Verbo na 2, sujeito a seguir, prefixo no fim.
+m|V|Por ordem, do mais ao menos frequente:|oft, manchmal, selten;selten, oft, manchmal;manchmal, selten, oft|*oft* > *manchmal* > *selten*.
+t|F|Raramente vejo televisão.|Ich sehe selten fern / Selten sehe ich fern|*selten* no meio, *fern* no fim.
+t|F|Ao sábado levanto-me às dez.|Am Samstag stehe ich um zehn auf / Am Samstag stehe ich um zehn Uhr auf / Ich stehe am Samstag um zehn auf / Samstags stehe ich um zehn auf / Ich stehe samstags um zehn auf|Tempo na posição 1, verbo, sujeito, prefixo no fim.
+t|F|Ele vem para casa às cinco.|Er kommt um fünf nach Hause / Er kommt um fünf Uhr nach Hause|Tempo (*um fünf*) antes de lugar (*nach Hause*).
+@O
+Wann kommst du nach Hause? | A que horas chegas a casa? | ich komme um … nach hause / um … | Ich komme um sieben nach Hause.
+Was machst du am Wochenende? | O que fazes ao fim-de-semana? | am wochenende … ich … / ich … am wochenende … / ich … | Am Wochenende schlafe ich lange.
+@R O dia da Mia
+Mia ist Studentin und arbeitet auch. Sie steht um halb sieben auf und trinkt einen Kaffee. Um acht Uhr fängt der Kurs an. Von zwei bis sechs arbeitet sie. Dann kauft sie ein und fährt nach Hause. Am Abend kocht sie gern und liest ein Buch. Am Freitag geht sie immer aus. Am Samstag schläft sie bis elf!
+? Wann steht Mia auf? | 6:30;7:30;8:00 | *halb sieben* = seis e meia.
+? Was macht sie von zwei bis sechs? | Sie arbeitet.;Sie schläft.;Sie kocht. | *Von zwei bis sechs arbeitet sie.*
+? Quando é que ela sai à noite? | à sexta-feira;ao sábado;todos os dias | *Am Freitag geht sie immer aus.*
+@S
+- Posição 1 livre, verbo na 2, prefixo no fim.
+- *nach Hause* (ir) / *zu Hause* (estar).
+- *halb* conta para a hora seguinte.

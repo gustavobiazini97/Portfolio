@@ -1,0 +1,523 @@
+%% 55 | O homem que… | Orações relativas
+> Juntar informação a um nome
+> Escolher der, die, das, den ou dem como relativo
+> Definir coisas de que não sabes o nome
+== Para que serve
+Duas frases curtas: *Das ist der Mann. Er wohnt hier.* Uma melhor: *Das ist der Mann, **der** hier wohnt.* (…que mora aqui.)
+== O relativo é (quase) o artigo
+O português usa «que» para tudo. O alemão usa o artigo definido:
+| | masc. | fem. | neutro | plural
+| Nom. | *der* | *die* | *das* | *die*
+| Acus. | *den* | *die* | *das* | *die*
+| Dat. | *dem* | *der* | *dem* | *denen*
+Só *denen* é novo.
+== Duas perguntas para acertar
+- 1. **Género e número**: vêm do nome **a que se refere**.
+- 2. **Caso**: vem do papel **dentro** da relativa.
+| Exemplo | Papel | Forma
+| *Der Mann, **der** hier wohnt* | sujeito (ele mora) | nominativo
+| *Der Mann, **den** ich kenne* | complemento directo (conheço-o) | acusativo
+| *Der Mann, **dem** ich helfe* | dativo (*helfen*) | dativo
+| *Der Mann, **mit dem** ich arbeite* | depois de *mit* | dativo
+Truque: transforma a relativa numa frase normal com *er/ihn/ihm*. *Ich kenne **ihn*** → ***den***. A última letra coincide: *er–der, ihn–den, ihm–dem*.
+== Ordem e pontuação
+É uma subordinada: **verbo no fim** e **vírgulas dos dois lados**: *Die Frau, die dort steht, ist meine Chefin.*
+O relativo **nunca se omite**, ao contrário do inglês «the man I know».
+Se há preposição, vem antes: *die Firma, **bei der** ich arbeite*.
+== A ferramenta para quando te falta a palavra
+Não sabes dizer «abre-latas»? Descreve: *Wie heißt das Ding, **mit dem** man Dosen aufmacht?* (Como se chama a coisa com que se abrem latas?) É a melhor estratégia de sobrevivência do A2.
+@V
+das Ding; die Dinge | a coisa | ding
+der Nachname; die Nachnamen | o apelido | NARR-na-me
+kennenlernen | conhecer (pela primeira vez) | KÉ-nen-lér-nen
+der Mensch; die Menschen | a pessoa / o ser humano | ménx
+der Schriftsteller; die Schriftsteller | o escritor | XRIFT-xté-la
+berühmt | famoso | be-RÜMT
+der Schauspieler; die Schauspieler | o actor | XAU-xpi-la
+das Lied; die Lieder | a canção | lit
+beschreiben | descrever | be-XRAI-ben
+benutzen | utilizar | be-NU-tsen
+die Serie; die Serien | a série | ZÊ-ri-e
+der Besitzer; die Besitzer | o dono | be-ZI-tsa
+@E
+Das ist der Mann, der hier wohnt. | Este é o homem que mora aqui.
+Die Frau, die dort steht, ist meine Chefin. | A mulher que está ali é a minha chefe.
+Der Film, den ich gesehen habe, war toll. | O filme que vi era fantástico.
+Das Buch, das du liest, ist interessant. | O livro que estás a ler é interessante.
+Die Kollegin, mit der ich arbeite, ist nett. | A colega com quem trabalho é simpática.
+Ich habe Freunde, die in Wien wohnen. | Tenho amigos que moram em Viena.
+Wie heißt das Ding, mit dem man Dosen aufmacht? | Como se chama a coisa com que se abrem latas?
+@D Jogo de adivinhas
+Lea: Ich suche einen Beruf. Das ist ein Mensch, der kranken Leuten hilft. | Procuro uma profissão. É uma pessoa que ajuda pessoas doentes.
+Tom: Ein Arzt! Jetzt ich: Das ist ein Ding, das man braucht, wenn es regnet. | Um médico! Agora eu: é uma coisa de que se precisa quando chove.
+Lea: Ein Regenschirm! Und das ist ein Tier, das viel schläft und Milch mag. | Um guarda-chuva! E é um animal que dorme muito e gosta de leite.
+Tom: Mein Bruder? | O meu irmão?
+Lea: Nein! Die Katze! | Não! O gato!
+Tom: Okay. Und wie heißt der Film, den wir gestern gesehen haben? | Está bem. E como se chama o filme que vimos ontem?
+Lea: Das weiß ich auch nicht mehr. Ich habe geschlafen. | Também já não sei. Adormeci.
+@N Jogar às definições é o melhor treino de relativas. *das man braucht*: neutro porque *das Ding*, acusativo porque *brauchen* o pede.
+@X
+Der Mann, wer hier wohnt => Der Mann, der hier wohnt | *wer* é só para perguntas.
+Der Film, der ich sehe => Der Film, den ich sehe | Complemento directo: *den*.
+Die Frau, die wohnt hier => Die Frau, die hier wohnt | Verbo no fim.
+@Q
+g|G|Das ist der Mann, ___ hier wohnt.|der|Masculino, sujeito da relativa: *der*.
+g|G|Der Film, ___ ich gesehen habe, war gut.|den|Masculino, complemento directo: *den*.
+g|G|Die Frau, ___ dort steht, ist Ärztin.|die|Feminino, sujeito: *die*.
+g|G|Das Buch, ___ ich lese, ist lang.|das|Neutro: *das*.
+g|G|Der Kollege, mit ___ ich arbeite, heißt Paul.|dem|Depois de *mit*: dativo masculino *dem*.
+g|G|Die Leute, ___ hier arbeiten, sind nett.|die|Plural, sujeito: *die*.
+g|G|Die Firma, bei ___ ich arbeite, ist groß.|der|*bei* + dativo feminino: *der*.
+m|G|O género do relativo vem:|do nome a que se refere;do verbo da relativa;do sujeito principal|O **caso** é que vem do papel dentro da relativa.
+m|F|Qual está certa?|Das ist die Stadt, die ich mag.;Das ist die Stadt, die mag ich.;Das ist die Stadt, ich mag.|Relativo obrigatório e verbo no fim.
+m|K|«der Mann, dem ich helfe» é:|o homem que eu ajudo;o homem que me ajuda;o homem ajudado por ele|*ich* é o sujeito; *helfen* pede dativo.
+t|F|O livro que leio é bom.|Das Buch, das ich lese, ist gut|Vírgula dos dois lados.
+t|F|Tenho um amigo que mora em Berlim.|Ich habe einen Freund, der in Berlin wohnt|*der*: sujeito da relativa, mesmo que *Freund* esteja em acusativo.
+t|F|A mulher que conheço chama-se Ana.|Die Frau, die ich kenne, heißt Ana / Die Frau, die ich kenne, heisst Ana|Feminino acusativo: *die*.
+@O
+Was ist ein Arzt? | O que é um médico? | ein arzt ist … der … / das ist … der … | Ein Arzt ist ein Mensch, der kranken Leuten hilft.
+Was ist ein Regenschirm? | O que é um guarda-chuva? | ein regenschirm ist … / das ist ein ding … / das ist … | Das ist ein Ding, das man braucht, wenn es regnet.
+@S
+- Relativo = artigo definido (excepto *denen*).
+- Género: do nome anterior. Caso: do papel na relativa.
+- Verbo no fim, vírgulas dos dois lados, nunca se omite.
+%% 56 | Pensar em, esperar por | Verbos com preposição
+> Aprender os verbos com preposição fixa mais úteis
+> Perguntar com worauf e auf wen
+> Usar darauf, damit e semelhantes
+== A preposição faz parte do verbo
+Em português «penso **em**», «gosto **de**», «espero **por**». O alemão também tem pares fixos, mas **não traduzíveis**: aprende o conjunto verbo + preposição + caso.
+| Verbo | Português | Exemplo
+| *warten **auf** + acus.* | esperar por | *Ich warte auf den Bus.*
+| *denken **an** + acus.* | pensar em | *Ich denke an dich.*
+| *sich freuen **auf** + acus.* | estar ansioso por (futuro) | *Ich freue mich auf den Urlaub.*
+| *sich freuen **über** + acus.* | ficar contente com (já aconteceu) | *Ich freue mich über das Geschenk.*
+| *sich interessieren **für** + acus.* | interessar-se por | *Er interessiert sich für Musik.*
+| *sprechen **über** + acus.* | falar sobre | *Wir sprechen über den Film.*
+| *sprechen **mit** + dat.* | falar com | *Ich spreche mit dem Chef.*
+| *Angst haben **vor** + dat.* | ter medo de | *Sie hat Angst vor Hunden.*
+| *teilnehmen **an** + dat.* | participar em | *Ich nehme an dem Kurs teil.*
+| *träumen **von** + dat.* | sonhar com | *Er träumt von einem Haus.*
+| *sich ärgern **über** + acus.* | irritar-se com | *Ich ärgere mich über den Chef.*
+Com sentido abstracto, *auf* e *über* levam quase sempre **acusativo**. Com *an* depende do verbo: *denken an* + acusativo, *teilnehmen an* + dativo. *Angst vor* leva dativo.
+== Perguntar: pessoa ou coisa?
+- **Coisa** → *wo(r)-* + preposição: ***Worauf** wartest du? — Auf den Bus.* ***Woran** denkst du? **Wofür** interessierst du dich?*
+- **Pessoa** → preposição + *wen/wem*: ***Auf wen** wartest du? — Auf Anna. **Mit wem** sprichst du?*
+O *-r-* só entra se a preposição começa por vogal.
+== Retomar: da(r)- + preposição
+Para coisas já referidas: *Der Urlaub? Ich freue mich **darauf**.* (Estou ansioso por **isso**.) *Das Problem? Wir sprechen **darüber**.*
+Para pessoas mantém-se o pronome: *Ich warte auf **ihn**.*
+O português antigo «daí, disso, nisso» tem o mesmo espírito.
+== auf ou über com freuen?
+*auf* olha para a frente; *über* olha para o que já tens: *Ich freue mich **auf** Weihnachten* (em Novembro). *Ich freue mich **über** das Geschenk* (já o abri).
+@V
+warten auf | esperar por | VAR-ten auf
+denken an | pensar em | DÉN-ken an
+sich freuen auf | estar ansioso por | zihh FRÓI-en auf
+sich freuen über | ficar contente com | zihh FRÓI-en Ü-ba
+sprechen über | falar sobre | XPRÉ-hhen Ü-ba
+träumen von | sonhar com | TRÓI-men fón
+Angst haben vor | ter medo de | ankst HA-ben fóa
+sich ärgern über | irritar-se com | zihh ÉR-guern Ü-ba
+worauf | por que coisa / em quê | vo-RAUF
+darauf | por isso / nisso | da-RAUF
+die Zukunft | o futuro | TSU-kunft
+der Traum; die Träume | o sonho | traum
+@E
+Ich warte auf den Bus. | Estou à espera do autocarro.
+Denkst du oft an deine Familie? | Pensas muitas vezes na tua família?
+Wir freuen uns auf den Urlaub. | Estamos ansiosos pelas férias.
+Ich freue mich über dein Geschenk. | Fiquei contente com o teu presente.
+Worauf wartest du? | De que estás à espera?
+Er hat Angst vor Hunden. | Ele tem medo de cães.
+Wir müssen darüber sprechen. | Temos de falar sobre isso.
+Ich träume von einem Haus am Meer. | Sonho com uma casa à beira-mar.
+@D Na paragem
+Paul: Hallo Lena! Worauf wartest du? | Olá Lena! De que estás à espera?
+Lena: Auf den Bus. Und auf wen wartest du? | Do autocarro. E tu, de quem estás à espera?
+Paul: Auf meine Freundin. Wir fliegen morgen nach Portugal! | Da minha namorada. Amanhã vamos de avião para Portugal!
+Lena: Toll! Freust du dich darauf? | Fantástico! Estás ansioso?
+Paul: Sehr! Aber ich habe Angst vor dem Fliegen. | Muito! Mas tenho medo de andar de avião.
+Lena: Denk nicht daran. Denk an den Strand! | Não penses nisso. Pensa na praia!
+Paul: Du hast recht. Ich träume schon vom Fisch. | Tens razão. Já sonho com o peixe.
+@N *das Fliegen*: verbo usado como nome, sempre neutro. *vom* = *von dem*.
+@X
+Ich warte für den Bus. => Ich warte auf den Bus. | Não traduzas «por» nem o «for» inglês.
+Ich denke in dich. => Ich denke an dich. | *denken an* + acusativo.
+Ich warte darauf. (uma pessoa) => Ich warte auf ihn. | *da(r)-* só para coisas.
+@Q
+g|G|Ich warte ___ den Bus.|auf|*warten auf*.
+g|G|Sie denkt oft ___ ihre Mutter.|an|*denken an*.
+g|G|Er interessiert sich ___ Musik.|für / fuer|*sich interessieren für*.
+g|G|Ich habe Angst ___ Hunden.|vor|*Angst vor* + dativo.
+g|G|Weihnachten kommt bald. Ich freue mich ___!|darauf|*sich freuen auf* + coisa já dita → *darauf*.
+g|G|___ wartest du? — Auf den Zug.|Worauf|Coisa: *wo-r-auf*.
+g|G|Mit ___ sprichst du? — Mit Tom.|wem|Pessoa + *mit*: *wem*.
+m|G|Já recebeste o presente. Dizes:|Ich freue mich über das Geschenk.;Ich freue mich auf das Geschenk.;Ich freue mich für das Geschenk.|*über* = com algo que já tens.
+m|G|«Auf wen wartest du?» espera como resposta:|uma pessoa;um autocarro;uma hora|*wen* = pessoa. Para coisas: *worauf*.
+m|G|«Falamos sobre isso.»|Wir sprechen darüber.;Wir sprechen über das ihm.;Wir sprechen darauf.|*sprechen über* → *darüber*.
+t|F|Estou a pensar em ti.|Ich denke an dich|*an* + acusativo.
+t|F|Estou à espera da minha irmã.|Ich warte auf meine Schwester|*auf* + acusativo.
+t|F|Estamos ansiosos pelo fim-de-semana.|Wir freuen uns auf das Wochenende / Wir freuen uns aufs Wochenende|Futuro: *auf*.
+@O
+Worauf freust du dich? | Por que estás ansioso? | ich freue mich auf … / auf … | Ich freue mich auf den Urlaub.
+Wovor hast du Angst? | De que tens medo? | ich habe angst vor … / vor … / ich habe keine angst | Ich habe Angst vor Hunden.
+Wovon träumst du? | Com que sonhas? | ich träume von … / von … | Ich träume von einem Haus am Meer.
+@S
+- Aprende verbo + preposição + caso como um bloco.
+- Coisa: *worauf? – darauf*. Pessoa: *auf wen? – auf ihn*.
+- *sich freuen auf* (futuro) / *über* (já aconteceu).
+%% 57 | O que vai ser e o que é feito | Futuro e passiva
+> Falar do futuro com o presente e reconhecer o Futur I
+> Reconhecer e formar a passiva no presente
+> Distinguir os três usos de werden
+== O futuro que já sabes
+O modo normal de falar do futuro é o **presente** + tempo: *Morgen **fahre** ich nach Porto.* Se há *morgen, bald, nächste Woche*, não precisas de mais nada.
+== Futur I: werden + infinitivo (nível B1: só reconhecer)
+Usa-se para previsões, promessas e suposições:
+- *Es **wird** morgen **regnen**.* Vai chover.
+- *Ich **werde** dich nie **vergessen**.* Nunca te esquecerei.
+- *Er **wird** wohl krank **sein**.* Deve estar doente.
+*werden* na posição 2, infinitivo no fim.
+== A voz passiva: importa a acção
+Compara:
+- Activa: *Der Mechaniker **repariert** das Auto.*
+- Passiva: *Das Auto **wird repariert**.* O carro está a ser reparado.
+Construção: ***werden* + particípio**. O autor, se for preciso, leva *von* + dativo: *Das Auto wird **von** einem Mechaniker repariert.*
+Encontra-se em placas, instruções, notícias e no trabalho:
+- *Hier **wird** Deutsch **gesprochen**.* Fala-se alemão.
+- *Die Ware **wird** am Montag **geliefert**.* A mercadoria é entregue na segunda.
+- *Hier **wird** nicht **geraucht**!* Aqui não se fuma!
+O português usa muito o «se» passivo («vende-se»): é a melhor tradução.
+== Passiva no passado (nível B1: só reconhecer)
+Basta reconhecer: *Das Haus **wurde** 1920 **gebaut**.* Foi construída em 1920. *wurde* = foi (passado de *werden*).
+== Os três werden
+| Uso | Estrutura | Exemplo
+| tornar-se | *werden* + adjectivo ou nome | *Es wird kalt.*
+| futuro | *werden* + **infinitivo** | *Es wird regnen.*
+| passiva | *werden* + **particípio** | *Es wird gemacht.*
+Olha para o fim da frase: a última palavra diz-te qual é.
+@V
+nächste Woche | na próxima semana | NÉKS-te VÓ-rre
+bald | em breve | balt
+bauen | construir | BAU-en
+liefern | entregar | LI-fern
+prüfen | verificar | PRÜ-fen
+die Ware; die Waren | a mercadoria | VA-re
+herstellen | fabricar | HÊA-xté-len
+wurde | foi (passiva) | VUR-de
+wohl | provavelmente / bem | vol
+die Maschine; die Maschinen | a máquina | ma-XI-ne
+das Schild; die Schilder | a placa | xilt
+der Mechaniker; die Mechaniker | o mecânico | me-HHA-ni-ka
+@E
+Nächste Woche fahre ich nach Porto. | Na próxima semana vou ao Porto.
+Es wird morgen regnen. | Amanhã vai chover.
+Das Auto wird heute repariert. | O carro é reparado hoje.
+Hier wird Deutsch gesprochen. | Aqui fala-se alemão.
+Die Ware wird am Montag geliefert. | A mercadoria é entregue na segunda-feira.
+Das Haus wurde 1920 gebaut. | A casa foi construída em 1920.
+Er wird wohl zu Hause sein. | Ele deve estar em casa.
+@D A encomenda para segunda
+Kundin: Guten Tag, wann wird meine Ware geliefert? | Boa tarde, quando é entregue a minha mercadoria?
+Mitarbeiter: Einen Moment. Sie wird gerade geprüft. | Um momento. Está a ser verificada agora.
+Kundin: Und wird sie noch heute geschickt? | E ainda é enviada hoje?
+Mitarbeiter: Ja, um vier. Sie werden sie am Montag bekommen. | Sim, às quatro. Vai recebê-la na segunda.
+Kundin: Sehr gut. Wo werden die Stühle hergestellt? | Muito bem. Onde são fabricadas as cadeiras?
+Mitarbeiter: In Portugal, von einer kleinen Firma. | Em Portugal, por uma pequena empresa.
+Kundin: Interessant! | Interessante!
+@N *Sie werden sie … bekommen* é futuro (infinitivo no fim); *sie wird geprüft* é passiva (particípio no fim). Na mesma conversa!
+@X
+Das Auto ist repariert morgen. => Das Auto wird morgen repariert. | Passiva: *werden*. Com *ist* seria «está (já) reparado».
+Ich will morgen nach Porto fahren. (futuro) => Ich fahre morgen nach Porto. | *will* = quero.
+Es wird geregnet morgen. => Es wird morgen regnen. | Futuro: infinitivo no fim.
+@Q
+g|C|Morgen ___ es regnen. (futuro)|wird|*werden* + infinitivo.
+g|C|Das Auto wird heute ___. (reparieren)|repariert|Passiva: particípio, sem *ge-*.
+g|C|Hier ___ Deutsch gesprochen. (presente)|wird|Passiva: *werden* + particípio.
+g|C|Die Pakete ___ am Montag geliefert. (werden)|werden|Sujeito plural.
+g|C|Das Haus ___ 1950 gebaut. (passiva, passado)|wurde|*wurde* = foi.
+g|G|Das Bild wird ___ einem Kind gemalt. (por)|von|O autor leva *von* + dativo.
+m|G|«Es wird kalt.»|Está a ficar frio.;Vai fazer-se frio à força.;É feito frio.|*werden* + adjectivo = tornar-se.
+m|G|«Es wird gemacht.» é:|passiva;futuro;tornar-se|Particípio no fim → passiva.
+m|G|«Ich werde kommen.» é:|futuro;passiva;passado|Infinitivo no fim → futuro.
+m|K|Placa: «Hier wird nicht geraucht.»|Não se fuma aqui.;Ninguém fumou aqui.;Vai fumar-se aqui.|Passiva com valor de proibição.
+m|G|Forma mais natural de «Amanhã trabalho.»|Morgen arbeite ich.;Morgen will ich arbeiten.;Morgen werde ich gearbeitet.|Presente + expressão de tempo.
+t|F|Aqui fala-se português.|Hier wird Portugiesisch gesprochen / Hier spricht man Portugiesisch|Passiva ou *man*.
+t|F|A mercadoria é verificada.|Die Ware wird geprüft / Die Ware wird geprueft|*prüfen → geprüft*.
+t|F|Em breve vou de férias. (in Urlaub fahren)|Bald fahre ich in Urlaub / Ich fahre bald in Urlaub / Bald fahre ich in den Urlaub / Ich fahre bald in den Urlaub|Presente com sentido futuro.
+@O
+Was wirst du nächste Woche machen? | O que vais fazer na próxima semana? | nächste woche … ich … / ich werde … / ich … nächste woche … | Nächste Woche werde ich viel lernen.
+Welche Sprachen werden in der Schweiz gesprochen? | Que línguas se falam na Suíça? | in der schweiz werden … gesprochen / … deutsch … / man spricht … | In der Schweiz werden Deutsch, Französisch und Italienisch gesprochen.
+@S
+- Futuro: normalmente presente + tempo; *werden* + infinitivo para previsões.
+- Passiva: *werden* + particípio; autor com *von*.
+- A última palavra revela qual dos três *werden* é.
+%% 58 | Para aprender, é preciso tentar | Infinitivo com zu
+> Usar zu + infinitivo
+> Reconhecer um … zu e usar damit
+> Resolver burocracias
+== Quando aparece o zu
+Em português ligamos verbos com «de, a»: «gosto **de** ler», «começo **a** ler». O alemão usa *zu* antes do infinitivo, no fim da frase:
+- *Ich versuche, pünktlich **zu kommen**.* Tento chegar a horas.
+- *Es ist wichtig, viel **zu üben**.* É importante praticar muito.
+- *Hast du Lust, ins Kino **zu gehen**?* Apetece-te ir ao cinema?
+Aparece depois de:
+| Grupo | Exemplos
+| certos verbos | *versuchen* (tentar), *anfangen, aufhören, vergessen, hoffen, planen*
+| *es ist* + adjectivo | *es ist wichtig, schwer, schön, möglich*
+| nome + *haben* | *Lust haben, Zeit haben, Angst haben*
+== Quando NÃO aparece
+- Depois dos **modais**: *Ich muss arbeiten* (nunca *zu arbeiten*).
+- Depois de *gehen, sehen, hören, lassen, bleiben*: *Ich gehe schwimmen.*
+- Depois de *möchte* e *würde*.
+Igual ao inglês: «I must work», mas «I try **to** work».
+== Com verbos separáveis
+O *zu* mete-se no meio, numa só palavra: *auf**zu**stehen, ein**zu**kaufen, an**zu**rufen*. É o mesmo lugar do *ge-*.
+*Ich habe vergessen, dich an**zu**rufen.*
+== um … zu: para (nível B1: só reconhecer)
+Finalidade, com o **mesmo sujeito**:
+- *Ich lerne Deutsch, **um** in Berlin **zu arbeiten**.* …para trabalhar em Berlim.
+Se o sujeito muda, usa-se *damit* (para que), com verbo no fim: *Ich spreche langsam, **damit** du mich **verstehst**.*
+Também existem *ohne … zu* (sem) e *statt … zu* (em vez de).
+== Na repartição
+Ao mudar para a Alemanha é preciso registar a morada: *sich anmelden*, no *Bürgeramt*. Frases úteis:
+- *Ich möchte mich anmelden.* Queria registar-me.
+- *Welche Unterlagen brauche ich?* De que documentos preciso?
+- *Muss ich dieses Formular ausfüllen?* Tenho de preencher este formulário?
+- *Wo muss ich unterschreiben?* Onde tenho de assinar?
+@V
+versuchen | tentar | fea-ZU-rren
+um … zu | para (finalidade) | um tsu
+damit | para que | da-MIT
+planen | planear | PLA-nen
+sich anmelden | registar-se / inscrever-se | zihh AN-mél-den
+das Formular; die Formulare | o formulário | fór-mu-LAR
+ausfüllen | preencher | AUSS-fü-len
+die Unterlagen | os documentos | UN-ta-la-guen
+der Ausweis; die Ausweise | o documento de identificação | AUSS-vaiss
+der Pass; die Pässe | o passaporte | pass
+das Amt; die Ämter | a repartição | amt
+das Konto; die Konten | a conta bancária | KÓN-to
+sparen | poupar | XPA-ren
+@E
+Ich versuche, jeden Tag zu üben. | Tento praticar todos os dias.
+Es ist wichtig, pünktlich zu sein. | É importante ser pontual.
+Ich habe vergessen, dich anzurufen. | Esqueci-me de te telefonar.
+Er spart, um ein Auto zu kaufen. | Ele poupa para comprar um carro.
+Hast du Lust, ins Kino zu gehen? | Apetece-te ir ao cinema?
+Ich spreche langsam, damit du mich verstehst. | Falo devagar para que me percebas.
+Sie müssen dieses Formular ausfüllen. | Tem de preencher este formulário.
+@D No Bürgeramt
+Beamtin: Guten Tag. Was kann ich für Sie tun? | Boa tarde. Em que posso ajudar?
+Inês: Guten Tag. Ich bin umgezogen und möchte mich anmelden. | Boa tarde. Mudei de casa e queria registar-me.
+Beamtin: Haben Sie Ihren Ausweis und den Mietvertrag? | Tem o documento de identificação e o contrato de arrendamento?
+Inês: Ja, hier. Ist es nötig, noch etwas mitzubringen? | Sim, aqui estão. É preciso trazer mais alguma coisa?
+Beamtin: Sie brauchen auch ein Formular vom Vermieter. | Precisa também de um formulário do senhorio.
+Inês: Oh, das habe ich vergessen. Ist es möglich, es per E-Mail zu schicken? | Oh, esqueci-me. É possível enviá-lo por e-mail?
+Beamtin: Ja, das geht. Bitte hier unterschreiben. | Sim, pode ser. Assine aqui, por favor.
+@N O formulário do senhorio chama-se *Wohnungsgeberbestätigung*. Decompõe-no: *Wohnung* (casa) + *Geber* (quem dá) + *Bestätigung* (confirmação). As palavras compridas são comboios de palavras curtas. As regras e prazos variam: confirma sempre no site da cidade.
+@X
+Ich muss zu arbeiten. => Ich muss arbeiten. | Modal sem *zu*.
+Ich lerne, für in Berlin zu arbeiten. => Ich lerne, um in Berlin zu arbeiten. | Finalidade = *um … zu*.
+zu aufstehen => aufzustehen | *zu* no meio do separável.
+@Q
+g|G|Ich versuche, pünktlich ___ kommen.|zu|*versuchen* + *zu*.
+g|G|Er spart, ___ ein Haus zu kaufen. (para)|um|*um … zu* = finalidade.
+g|G|Es ist schwer, früh ___. (aufstehen com zu)|aufzustehen|*zu* no meio.
+g|G|Ich spreche langsam, ___ du mich verstehst. (para que)|damit|Sujeitos diferentes: *damit*.
+g|G|Hast du Zeit, mir zu ___? (helfen)|helfen|*Zeit haben* + *zu* + infinitivo.
+g|C|Ich habe vergessen, dich ___. (anrufen com zu)|anzurufen|*an-zu-rufen*.
+m|G|Qual está certa?|Ich will schlafen.;Ich will zu schlafen.;Ich will um zu schlafen.|Depois de modal não há *zu*.
+m|G|«Aprendo alemão para viajar.»|Ich lerne Deutsch, um zu reisen.;Ich lerne Deutsch für reisen.;Ich lerne Deutsch, zu um reisen.|*um … zu* + infinitivo.
+m|V|Queres registar a tua morada. Dizes:|Ich möchte mich anmelden.;Ich möchte mich anziehen.;Ich möchte anrufen.|*sich anmelden* = registar-se.
+m|V|«Bitte ausfüllen!» num papel:|é para preencher;é para deitar fora;é para assinar|*ausfüllen* = preencher; assinar = *unterschreiben*.
+t|F|É importante dormir bem.|Es ist wichtig, gut zu schlafen|*zu* antes do infinitivo.
+t|F|Não me apetece cozinhar.|Ich habe keine Lust zu kochen / Ich habe keine Lust, zu kochen|*Lust* + *zu*.
+t|F|Tento aprender alemão.|Ich versuche, Deutsch zu lernen / Ich versuche Deutsch zu lernen|*versuchen* + *zu*.
+@O
+Warum sparst du Geld? | Porque poupas dinheiro? | ich spare um … zu … / um … zu … / ich spare … / weil ich … | Ich spare, um ein Haus zu kaufen.
+Was ist wichtig, um eine Sprache zu lernen? | O que é importante para aprender uma língua? | es ist wichtig … zu … / man muss … / es ist wichtig … | Es ist wichtig, jeden Tag zu üben.
+@S
+- *zu* + infinitivo depois de *versuchen, vergessen, es ist wichtig, Lust haben…*
+- Sem *zu* depois de modais, *gehen, möchte, würde*.
+- Separáveis: *aufzustehen*.
+- *um … zu* (mesmo sujeito), *damit* (sujeito diferente).
+%% 59 | Ler a sério | Genitivo e leitura
+> Reconhecer o genitivo
+> Decompor palavras longas
+> Ler um texto de A2 com estratégia
+== O quarto e último caso (nível B1: só reconhecer)
+O *Genitiv* indica posse ou pertença: «de». No A2 basta **reconhecê-lo** em textos.
+| | Genitivo | Exemplo
+| masc. | *des … -(e)s* | *das Auto **des** Mann**es***
+| fem. | *der* | *die Tasche **der** Frau*
+| neutro | *des … -(e)s* | *die Farbe **des** Haus**es***
+| plural | *der* | *die Namen **der** Kinder*
+Na fala usa-se muito *von* + dativo: *das Auto **von** dem Mann*. Com nomes próprios já o usas desde a aula 10: *Annas Bruder*.
+Algumas preposições formais pedem genitivo: *während der Woche* (durante a semana), *wegen des Wetters* (por causa do tempo), *trotz des Regens* (apesar da chuva).
+== Palavras-comboio
+O alemão cola substantivos. Lê-se **de trás para a frente**: a última palavra diz o que é e dá o género.
+| Palavra | Peças | Significado
+| *das Krankenhaus* | *krank* + *Haus* | casa de doentes: hospital
+| *der Handschuh* | *Hand* + *Schuh* | luva
+| *die Geschwindigkeitsbegrenzung* | velocidade + limitação | limite de velocidade
+| *der Kühlschrank* | *kühl* (fresco) + *Schrank* | frigorífico
+O *-s-* ou *-n-* no meio é só cola: *Arbeit**s**zeit, Straße**n**bahn*.
+== Prefixos e sufixos que te dão palavras grátis
+- *un-* nega: *möglich → **un**möglich*, *freundlich → **un**freundlich*.
+- *-los* = sem: *arbeit**slos*** (desempregado), *kosten**los*** (grátis).
+- *-bar* = «-ável»: *ess**bar*** (comestível), *mach**bar*** (fazível).
+- *-ung* transforma verbo em nome: *wohnen → Wohnung*.
+== Estratégia de leitura em quatro passos
+- 1. Título e imagem: de que trata?
+- 2. Lê uma vez **sem parar**. Não procures palavras.
+- 3. Encontra os verbos: posição 2 e fim das frases.
+- 4. Só agora procura as 3 ou 4 palavras que bloqueiam o sentido.
+Se percebes 70%, o texto é ideal para ti.
+@V
+während | durante / enquanto | VÊ-rent
+wegen | por causa de | VÊ-guen
+trotz | apesar de | tróts
+der Kühlschrank; die Kühlschränke | o frigorífico | KÜL-xrank
+kostenlos | grátis | KÓSS-ten-loss
+arbeitslos | desempregado | AR-baits-loss
+unmöglich | impossível | un-MÖK-lihh
+der Text; die Texte | o texto | tékst
+der Artikel; die Artikel | o artigo | ar-TI-kel
+bedeuten | significar | be-DÓI-ten
+übersetzen | traduzir | ü-ba-ZÉ-tsen
+der Satz; die Sätze | a frase | zats
+das Wort; die Wörter | a palavra | vórt
+@E
+Das ist das Auto meines Vaters. | Este é o carro do meu pai.
+Während der Woche habe ich wenig Zeit. | Durante a semana tenho pouco tempo.
+Wegen des Regens bleiben wir zu Hause. | Por causa da chuva ficamos em casa.
+Was bedeutet dieses Wort? | O que significa esta palavra?
+Der Eintritt ist kostenlos. | A entrada é grátis.
+Der Name der Straße ist sehr lang. | O nome da rua é muito comprido.
+Kannst du diesen Satz übersetzen? | Podes traduzir esta frase?
+@D Uma palavra impossível
+Rui: Clara, was bedeutet «Geschwindigkeitsbegrenzung»? | Clara, o que significa «Geschwindigkeitsbegrenzung»?
+Clara: Geschwindigkeit ist, wie schnell man fährt. | «Geschwindigkeit» é a rapidez com que se anda.
+Rui: Und Begrenzung? | E «Begrenzung»?
+Clara: Eine Grenze. Mehr darf man nicht. | Um limite. Mais não é permitido.
+Rui: Ah! Man darf nicht zu schnell fahren! | Ah! Não se pode ir depressa de mais!
+Clara: Genau! Lange Wörter sind nicht schwer, sie sind nur lang. | Exacto! As palavras longas não são difíceis, são só compridas.
+@N *die Grenze* = fronteira, limite. A frase da Clara é uma boa filosofia de estudo.
+@X
+wegen dem Regen (muito ouvido) => wegen des Regens | Na escrita cuidada: genitivo.
+das Auto der Mann => das Auto des Mannes | Masculino: *des … -es*.
+@Q
+g|G|das Auto ___ Mannes (do)|des|Genitivo masculino: *des*.
+g|G|die Tasche ___ Frau (da)|der|Genitivo feminino: *der*.
+g|G|___ der Woche arbeite ich viel. (durante)|Während / Waehrend|*während* + genitivo.
+g|V|Der Eintritt ist ___. (grátis)|kostenlos|*Kosten* + *-los* (sem).
+g|V|Das ist ___! (impossível)|unmöglich / unmoeglich|*un-* + *möglich*.
+g|G|Was ___ dieses Wort? (bedeuten)|bedeutet|*bedeuten* = significar.
+m|A|Género de «Kühlschrank»:|der (como der Schrank);das;die|Manda a última peça: *der Schrank*.
+m|V|«arbeitslos» significa:|desempregado;trabalhador;reformado|*-los* = sem.
+m|V|«essbar» significa:|comestível;restaurante;faminto|*-bar* = «-ável, -ível».
+m|K|Uma palavra composta lê-se a partir:|do fim;do início;do meio|A última peça diz o que a coisa é.
+m|K|Qual é o primeiro passo ao ler um texto?|perceber o tema pelo título;traduzir cada palavra;procurar os adjectivos|Primeiro o contexto, depois o pormenor.
+t|F|O que significa isso?|Was bedeutet das / Was heißt das|As duas são correntes.
+t|F|Por causa do tempo ficamos em casa.|Wegen des Wetters bleiben wir zu Hause / Wir bleiben wegen des Wetters zu Hause|*das Wetter* → *des Wetters*.
+@O
+Was bedeutet «kostenlos»? | O que significa «kostenlos»? | das bedeutet … / kostenlos bedeutet … / man muss nichts bezahlen / das kostet nichts | Das bedeutet, dass man nichts bezahlen muss.
+Was machst du während der Woche? | O que fazes durante a semana? | während der woche … ich … / ich … | Während der Woche arbeite und lerne ich.
+@R Viver em repúblicas
+In Deutschland wohnen viele junge Leute in einer Wohngemeinschaft, kurz WG. In einer WG hat jeder ein eigenes Zimmer, aber Küche und Bad werden zusammen benutzt. Das ist billiger als eine eigene Wohnung und man ist nicht allein. Es gibt aber auch Probleme: Wer putzt das Bad? Wer hat meinen Käse gegessen? Viele WGs haben deshalb einen Putzplan. Wer ein Zimmer sucht, muss oft zu einem «WG-Casting» gehen. Dort stellen die Bewohner viele Fragen, weil sie jemanden suchen, der zu ihnen passt.
+? O que é partilhado numa WG? | a cozinha e a casa de banho;os quartos;a comida | *Küche und Bad werden zusammen benutzt* (passiva).
+? Was ist ein Vorteil einer WG? | Sie ist billiger.;Man wohnt allein.;Es gibt keine Probleme. | *Das ist billiger als eine eigene Wohnung.*
+? Para que serve o «WG-Casting»? | escolher alguém que combine com o grupo;fazer um filme;limpar a casa | *weil sie jemanden suchen, der zu ihnen passt.*
+? Was ist ein «Putzplan»? | ein Plan, wer wann putzt;ein Plan der Stadt;ein Essensplan | *putzen* (limpar) + *Plan*.
+@S
+- Genitivo: *des … -(e)s, der, des … -(e)s, der*. Reconhecer basta.
+- Compostos: lê do fim para o início; a última peça dá o género.
+- *un-, -los, -bar, -ung* multiplicam o teu vocabulário.
+%% 60 | Prova final e o que vem a seguir | Revisão geral | R
+> Fazer o ponto da situação de todo o curso
+> Realizar a prova final
+> Traçar o caminho até ao B1
+== O que já consegues fazer
+Há 60 sessões não sabias ler *ich*. Hoje consegues:
+- apresentar-te, falar da família, do trabalho e dos teus gostos;
+- comprar, pedir, reservar, reclamar e marcar consultas;
+- orientar-te numa cidade e nos transportes;
+- contar o que fizeste e o que tinhas de fazer;
+- dar uma opinião com razões e condições.
+Isto cobre a gramática central do A1 e grande parte da do A2. Viste também alguns temas de B1, mas **só para os reconheceres**: Futur I, *um … zu*, genitivo, passado simples dos verbos fortes. Terminar o curso não certifica nenhum nível: isso só um exame oficial faz. Sê honesto contigo: **conhecer** a gramática não é o mesmo que **a usar sem pensar**. A fluência de A2 pede mais horas de ouvir e falar com pessoas.
+== O mapa da gramática
+| Tema | Aulas
+| artigos, plural, possessivos | 7–10
+| casos | 11, 25, 27, 29, 31, 53, 59
+| posição do verbo | 13, 17, 41, 43–45, 55
+| tempos | 4, 14, 35, 37–40, 52, 57
+| modais e cortesia | 20, 22, 23, 51
+| adjectivos e comparação | 47, 49, 50
+Usa-o para voltar atrás: na aba de estatísticas vês em que matérias falhas mais.
+== O plano para as próximas semanas
+- **Semana 1–2**: faz todos os dias a revisão de erros até a esvaziares.
+- **Todos os dias**: 10 minutos de escuta. A série *Nicos Weg*, da Deutsche Welle, é gratuita e vai do A1 ao B1.
+- **Duas vezes por semana**: escreve cinco frases sobre o teu dia, com *weil*, *dass* e *wenn*.
+- **Assim que puderes**: fala com alguém. Dez minutos de conversa valem uma hora de exercícios.
+== O que traz o B1
+Usar por ti o que aqui só reconheceste (genitivo, Futur I, *um … zu*), passado narrativo completo, *Konjunktiv II* de todos os verbos, conectores como *obwohl* (embora) e *je … desto* (quanto mais… mais). A base está feita: nada disto muda as três posições do verbo nem a lógica dos casos.
+@V
+das Ziel; die Ziele | o objectivo / o destino | tsil
+der Erfolg; die Erfolge | o sucesso | êa-FÓLK
+stolz | orgulhoso | xtólts
+weitermachen | continuar | VAI-ta-ma-rren
+das Gespräch; die Gespräche | a conversa | gue-XPRÊHH
+fließend | fluente | FLI-ssent
+der Anfang; die Anfänge | o começo | AN-fang
+@E
+Ich bin stolz auf dich! | Tenho orgulho em ti!
+Das ist erst der Anfang. | Isto é só o começo.
+Ich habe mein Ziel erreicht. | Atingi o meu objectivo.
+Wir machen morgen weiter. | Continuamos amanhã.
+Ich möchte fließend Deutsch sprechen. | Queria falar alemão fluentemente.
+Obwohl es schwer war, hat es Spaß gemacht. | Embora fosse difícil, foi divertido.
+@D Sessenta dias depois
+Clara: Rui! Dein Deutsch ist super geworden! | Rui! O teu alemão ficou óptimo!
+Rui: Danke! Ich habe zwei Monate lang jeden Tag gelernt. | Obrigado! Estudei todos os dias durante dois meses.
+Clara: Und was war am schwersten? | E o que foi mais difícil?
+Rui: Die Artikel. Und dass das Verb manchmal am Ende steht. | Os artigos. E o verbo estar às vezes no fim.
+Clara: Was machst du jetzt? | O que fazes agora?
+Rui: Ich mache weiter. Ich will nächstes Jahr die B1-Prüfung machen. | Continuo. Quero fazer o exame B1 no próximo ano.
+Clara: Das schaffst du! | Vais conseguir!
+Rui: Ich weiß. | Eu sei.
+@N *Das schaffst du!* é o encorajamento alemão por excelência. *Spaß machen* = ser divertido.
+@X
+Ich bin stolz von dir. => Ich bin stolz auf dich. | *stolz auf* + acusativo.
+@Q
+g|G|Ich lerne Deutsch, weil ich in Wien arbeiten ___. (möchte)|möchte / moechte|Modal no fim da subordinada.
+g|G|Das ist die Frau, mit ___ ich gesprochen habe.|der|*mit* + dativo feminino.
+g|G|Wir haben einen ___ Hund. (klein)|kleinen|Acusativo masculino.
+g|C|Als Kind ___ ich oft krank. (sein)|war|Passado de *sein*.
+g|C|Gestern bin ich um sechs ___. (aufstehen)|aufgestanden|*auf-ge-standen*, com *sein*.
+g|G|Ich gebe ___ Kollegin das Buch. (die Kollegin)|der|A quem: dativo feminino.
+g|G|Stell die Flasche auf ___ Tisch! (der Tisch)|den|*wohin?* → acusativo.
+g|G|Heute ist es ___ als gestern. (warm)|wärmer / waermer|Umlaut + *-er*.
+g|G|Ich freue mich ___ das Wochenende. (algo que ainda vem)|auf|Futuro: *sich freuen auf*.
+g|C|Das Paket ___ morgen geliefert. (passiva)|wird|*werden* + particípio.
+m|F|«Se tiver tempo, telefono-te.»|Wenn ich Zeit habe, rufe ich dich an.;Wenn ich habe Zeit, ich rufe dich an.;Wann ich Zeit habe, rufe ich dich an.|*wenn*, verbo no fim; depois verbo, vírgula, verbo.
+m|G|«Ich habe versucht, dich ___.»|anzurufen;zu anrufen;anrufen|*zu* no meio do separável.
+m|V|«Das schaffst du!»|Vais conseguir!;Isso é trabalho teu!;Pára com isso!|*schaffen* = conseguir.
+t|F|Acho que o alemão é mais fácil do que o chinês. (Chinesisch)|Ich glaube, dass Deutsch einfacher ist als Chinesisch / Ich finde, dass Deutsch einfacher ist als Chinesisch / Ich glaube, dass Deutsch einfacher als Chinesisch ist / Ich finde, dass Deutsch leichter ist als Chinesisch / Ich denke, dass Deutsch einfacher ist als Chinesisch|*dass*, comparativo e *als*.
+t|F|Ontem tive de trabalhar.|Gestern musste ich arbeiten / Ich musste gestern arbeiten|Modal no Präteritum.
+t|F|Poderia ajudar-me, por favor? (formal)|Könnten Sie mir bitte helfen / Koennten Sie mir bitte helfen / Könnten Sie mir helfen, bitte|Cortesia + dativo.
+@O
+Erzählen Sie etwas über sich. | Conte algo sobre si. | ich heiße … ich … / ich bin … / mein name ist … | Ich heiße Gustavo, ich komme aus Portugal und arbeite in der Logistik.
+Warum haben Sie Deutsch gelernt? | Porque aprendeu alemão? | ich habe deutsch gelernt weil … / weil ich … / ich lerne deutsch um … zu … | Ich habe Deutsch gelernt, weil ich die Sprache interessant finde.
+Was sind Ihre Pläne für die Zukunft? | Quais são os seus planos para o futuro? | ich möchte … / ich will … / ich würde gern … / ich werde … | Ich möchte die B1-Prüfung machen.
+@R Uma carta a mim próprio
+Lieber Rui, vor zwei Monaten konntest du nur «Hallo» sagen. Weißt du noch, wie schwer die ersten Tage waren? Du hast der, die und das verwechselt und wolltest fast aufhören. Aber du hast weitergemacht, weil du ein Ziel hattest. Heute hast du mit dem Nachbarn gesprochen, der immer so schnell redet, und du hast fast alles verstanden! Dein Deutsch ist nicht perfekt, aber es wird jeden Tag besser. Wenn du nächstes Jahr diesen Brief liest, wirst du lachen. Mach weiter! Dein Rui
+? Was konnte Rui vor zwei Monaten? | nur «Hallo» sagen;fließend sprechen;Briefe schreiben | *konntest du nur «Hallo» sagen*.
+? Porque é que não desistiu? | tinha um objectivo;o vizinho ajudou-o;era obrigatório | *weil du ein Ziel hattest*.
+? Mit wem hat er heute gesprochen? | mit dem Nachbarn;mit Clara;mit dem Lehrer | *mit dem Nachbarn gesprochen, der immer so schnell redet*.
+? O que acontecerá se ler a carta no próximo ano? | vai rir-se;vai chorar;não vai perceber | *wirst du lachen*: *werden* + infinitivo = futuro.
+@S
+- Tens a base completa: três posições do verbo, quatro casos, os tempos principais.
+- Esvazia a revisão de erros antes de avançar para o B1.
+- Ouve e fala todos os dias, nem que sejam dez minutos.

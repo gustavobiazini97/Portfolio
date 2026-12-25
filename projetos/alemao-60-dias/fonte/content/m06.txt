@@ -1,0 +1,532 @@
+%% 31 | Pôr a casa em ordem | Lugar com acusativo
+> Falar da casa e dos móveis
+> Distinguir wo? de wohin?
+> Usar stellen, legen e hängen
+== A outra metade das nove preposições
+Na aula 29 usaste *in, an, auf, über, unter, vor, hinter, neben, zwischen* com **dativo**, para dizer onde algo está. Com **movimento para um destino**, a pergunta é ***wohin?*** (para onde?) e o caso passa a **acusativo**:
+| Wo? parado → dativo | Wohin? destino → acusativo
+| *Das Buch liegt auf **dem** Tisch.* | *Ich lege das Buch auf **den** Tisch.*
+| *Ich bin in **der** Küche.* | *Ich gehe in **die** Küche.*
+| *Das Bild hängt an **der** Wand.* | *Ich hänge das Bild an **die** Wand.*
+| *Wir sind **im** Kino.* | *Wir gehen **ins** Kino.*
+O inglês faz algo semelhante com «in» e «into»: mesma ideia, outra ferramenta.
+Contracções do acusativo: *in das = **ins***, *an das = **ans***.
+== Atenção: movimento não chega
+Conta se há **mudança de lugar em direcção a um destino**:
+- *Ich gehe **in den** Park.* Entro no parque (destino) → acusativo.
+- *Ich laufe **im** Park.* Corro lá dentro (já lá estou) → dativo.
+E lembra-te: *zu, nach, aus, von* pedem sempre dativo, haja ou não movimento. Esta escolha só existe para as nove.
+== Pares de verbos
+| Pôr (acção) → acusativo | Estar (resultado) → dativo
+| *stellen* (pôr de pé) | *stehen*
+| *legen* (pôr deitado) | *liegen*
+| *hängen* (pendurar) | *hängen*
+Exemplo: *Ich **stelle** die Flasche auf den Tisch. Jetzt **steht** sie auf dem Tisch.*
+Os verbos da esquerda são regulares.
+== Falar da casa
+*Die Wohnung hat drei Zimmer, Küche, Bad.* Atenção: na Alemanha uma «3-Zimmer-Wohnung» conta a sala mas **não** a cozinha nem a casa de banho. Seria um T2.
+*Die Miete* é a renda: *Kaltmiete* sem despesas, *Warmmiete* com despesas. Pergunta sempre: *kalt oder warm?*
+@V
+das Bad; die Bäder | a casa de banho | bat
+das Wohnzimmer; die Wohnzimmer | a sala de estar | VON-tsi-ma
+das Schlafzimmer; die Schlafzimmer | o quarto de dormir | XLAF-tsi-ma
+der Schrank; die Schränke | o armário | xrank
+das Sofa; die Sofas | o sofá | ZO-fa
+das Regal; die Regale | a estante | re-GAL
+der Balkon; die Balkone | a varanda | bal-KÓN
+der Garten; die Gärten | o jardim | GAR-ten
+die Miete; die Mieten | a renda | MI-te
+stellen | pôr (de pé) | XTÉ-len
+legen | pôr (deitado) | LÊ-guen
+wohin | para onde | vo-HIN
+hell | claro / luminoso | hél
+dunkel | escuro | DUN-kel
+@E
+Ich stelle den Stuhl an das Fenster. | Ponho a cadeira junto à janela.
+Leg das Buch auf den Tisch! | Põe o livro em cima da mesa!
+Wir gehen heute ins Kino. | Vamos hoje ao cinema.
+Wohin hängen wir das Bild? | Onde penduramos o quadro?
+Die Wohnung ist hell und hat einen Balkon. | O apartamento é luminoso e tem varanda.
+Er geht in die Küche. | Ele vai para a cozinha.
+Das Sofa steht im Wohnzimmer. | O sofá está na sala.
+Wie hoch ist die Miete? | De quanto é a renda?
+@D Os móveis novos
+Anna: Wohin stellen wir das Sofa? | Onde pomos o sofá?
+Tom: Stell es an die Wand, neben das Regal. | Põe-no encostado à parede, ao lado da estante.
+Anna: Und den Tisch? | E a mesa?
+Tom: Den stellen wir in die Küche. | Essa pomos na cozinha.
+Anna: Die Lampe hänge ich über den Tisch. | O candeeiro penduro-o por cima da mesa.
+Tom: Super! Und wo ist die Katze? | Óptimo! E onde está a gata?
+Anna: Sie liegt schon auf dem Sofa. | Já está deitada no sofá.
+@N Compara as duas últimas ideias: *an **die** Wand* (levar para lá) e *auf **dem** Sofa* (já lá está). *schon* = já.
+@X
+Ich gehe in der Küche. (para lá) => Ich gehe in die Küche. | Destino → acusativo.
+Ich lege das Buch auf dem Tisch. => Ich lege das Buch auf den Tisch. | *legen* indica mudança de lugar.
+Das Buch legt auf dem Tisch. => Das Buch liegt auf dem Tisch. | *legen* = pôr; *liegen* = estar.
+@Q
+g|G|Ich stelle die Lampe auf ___ Tisch. (der Tisch)|den|*wohin?* → acusativo.
+g|G|Die Lampe steht auf ___ Tisch. (der Tisch)|dem|*wo?* → dativo.
+g|G|Wir gehen heute Abend ___ Kino. (in + das)|ins|*in das = ins*: destino.
+g|G|Sie ist schon ___ Kino. (in + dem)|im|Já lá está: *in dem = im*.
+g|G|Er hängt das Bild an ___ Wand. (die Wand)|die|Acção de pendurar → acusativo.
+g|V|Ich ___ das Buch auf den Boden. (pôr deitado)|lege|*legen* é regular: *ich lege*.
+g|V|Das Buch ___ auf dem Boden. (está)|liegt|Resultado: *liegen*.
+m|G|«Ich laufe im Park.» quer dizer:|Corro dentro do parque.;Corro para o parque.;Saio do parque.|*im* = dativo: já lá estou. Para lá seria *in den Park*.
+m|G|A pergunta de «Ich gehe in die Schule» é:|Wohin?;Wo?;Woher?|*wohin* = para onde.
+m|V|Uma «3-Zimmer-Wohnung» corresponde a um:|T2;T3;T4|Conta-se a sala; cozinha e casa de banho ficam de fora.
+m|V|«Kaltmiete» é:|renda sem despesas;casa sem aquecimento;renda atrasada|Com despesas é *Warmmiete*.
+t|F|Vou para a cozinha.|Ich gehe in die Küche / Ich gehe in die Kueche|Destino → *in die*.
+t|F|O armário está no quarto.|Der Schrank steht im Schlafzimmer / Der Schrank ist im Schlafzimmer|Parado → *im*. Móveis → *stehen*.
+@O
+Wie ist deine Wohnung? | Como é a tua casa? | meine wohnung ist … / sie ist … / meine wohnung hat … | Meine Wohnung ist klein, aber hell.
+Wohin gehst du heute Abend? | Onde vais hoje à noite? | ich gehe … / heute abend gehe ich … / ich fahre … / ins … / nach … | Ich gehe ins Kino.
+@S
+- *wo?* → dativo; *wohin?* → acusativo (só com as nove preposições).
+- *stellen/legen/hängen* (pôr) → acusativo; *stehen/liegen/hängen* (estar) → dativo.
+- *ins, ans* são contracções do acusativo.
+%% 32 | Uma noite no hotel | Hotel e datas
+> Fazer o check-in num hotel
+> Usar números ordinais e datas
+> Reclamar com educação
+== Os números ordinais
+Servem para andares e datas.
+- De 1 a 19: número + *-te*: *der zweite, der vierte, der zehnte*.
+- De 20 em diante: número + *-ste*: *der zwanzigste, der einunddreißigste*.
+- Irregulares: *der **erste*** (1.º), *der **dritte*** (3.º), *der **siebte*** (7.º), *der **achte*** (8.º).
+Escrevem-se com um ponto: *der 3. Mai*. O ponto faz a vez do nosso «.º».
+== Dizer a data
+| Pergunta | Resposta
+| *Der Wievielte ist heute?* | *Heute ist **der** dritt**e** Mai.*
+| *Wann kommen Sie?* | ***Am** dritt**en** Mai.*
+Com *am* junta-se *-n*: *am erst**en**, am zwanzigst**en***. Para intervalos: *vom fünften bis zum achten Juli*.
+Os meses são quase iguais aos nossos: *Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember*. Todos masculinos, com *im*: *im August*.
+== No balcão
+- *Ich habe ein Zimmer reserviert.* Reservei um quarto. (Aprende como bloco: é um passado, tema da aula 37.)
+- *Haben Sie noch ein Zimmer frei?* Ainda tem quarto livre?
+- *Ein Einzelzimmer / Doppelzimmer für zwei Nächte.* Individual / duplo, para duas noites.
+- *Ist das Frühstück inklusive?* O pequeno-almoço está incluído?
+== Os andares
+*Das Erdgeschoss* é o rés-do-chão. *Im ersten Stock* = no primeiro andar. Conta-se como em Portugal.
+== Reclamar sem ofender
+Três ingredientes: *Entschuldigung* + *leider* + facto:
+- *Entschuldigung, die Dusche funktioniert leider nicht.* O chuveiro não funciona.
+- *Das Zimmer ist zu laut. Haben Sie ein anderes?* É barulhento. Tem outro?
+- *Es fehlt ein Handtuch.* Falta uma toalha.
+Os alemães preferem uma reclamação objectiva e calma. Rodeios confundem-nos mais do que ajudam.
+@V
+das Einzelzimmer; die Einzelzimmer | o quarto individual | AIN-tsel-tsi-ma
+das Doppelzimmer; die Doppelzimmer | o quarto duplo | DÓ-pel-tsi-ma
+die Nacht; die Nächte | a noite | narrt
+das Frühstück; die Frühstücke | o pequeno-almoço | FRÜ-xtük
+die Dusche; die Duschen | o chuveiro / duche | DU-xe
+das Handtuch; die Handtücher | a toalha | HANT-turr
+der Stock | o andar | xtók
+der Aufzug; die Aufzüge | o elevador | AUF-tsuk
+das Gepäck | a bagagem | gue-PÉK
+der Koffer; die Koffer | a mala de viagem | KÓ-fa
+frei | livre | frai
+funktionieren | funcionar | funk-tsio-NI-ren
+fehlen | faltar | FÊ-len
+kaputt | avariado / estragado | ka-PUT
+@E
+Haben Sie noch ein Zimmer frei? | Ainda tem um quarto livre?
+Ich möchte ein Doppelzimmer für zwei Nächte. | Queria um quarto duplo para duas noites.
+Ihr Zimmer ist im dritten Stock. | O seu quarto é no terceiro andar.
+Ist das Frühstück inklusive? | O pequeno-almoço está incluído?
+Die Dusche funktioniert leider nicht. | O chuveiro infelizmente não funciona.
+Wir kommen am fünften Mai an. | Chegamos no dia cinco de Maio.
+Es fehlt ein Handtuch. | Falta uma toalha.
+Heute ist der erste Juli. | Hoje é dia um de Julho.
+@D Check-in
+Rezeptionistin: Guten Abend, willkommen! | Boa noite, bem-vindos!
+Herr Sousa: Guten Abend. Ich habe ein Zimmer reserviert. Mein Name ist Sousa. | Boa noite. Reservei um quarto. O meu nome é Sousa.
+Rezeptionistin: Ein Doppelzimmer vom zehnten bis zum zwölften August? | Um quarto duplo de dez a doze de Agosto?
+Herr Sousa: Ja, genau. Ist das Frühstück inklusive? | Sim, exacto. O pequeno-almoço está incluído?
+Rezeptionistin: Ja, von sieben bis zehn Uhr. Zimmer 304, im dritten Stock. | Sim, das sete às dez. Quarto 304, no terceiro andar.
+Herr Sousa: Gibt es einen Aufzug? | Há elevador?
+Rezeptionistin: Ja, aber er ist heute leider kaputt. | Há, mas hoje infelizmente está avariado.
+@N *genau* («exacto») é o tique de linguagem nacional: usa-o para concordar em qualquer conversa.
+@X
+am dritte Mai => am dritten Mai | Com *am*, o ordinal ganha *-n*.
+der einte / der dreite => der erste / der dritte | Formas irregulares.
+Ich komme im 5. Mai. => Ich komme am 5. Mai. | Dia → *am*; só o mês → *im*.
+@Q
+g|G|Heute ist der ___ Mai. (1.º)|erste|Irregular: *erste*.
+g|G|Wir kommen am ___ Juli. (3, por extenso)|dritten|*am* + *-n*: *dritten*.
+g|G|Am ___ August fahre ich nach Hause. (20, por extenso)|zwanzigsten|De 20 em diante: *-ste*, com *am* → *-sten*.
+g|G|Das Zimmer ist im ___ Stock. (2.º)|zweiten|*im* (dativo) → *-en*.
+g|G|___ August ist es warm. (em)|Im|Só o mês: *im*.
+g|V|Der Aufzug ist ___. (avariado)|kaputt|*kaputt* não muda depois de *sein*.
+g|C|Es ___ ein Handtuch. (fehlen)|fehlt|*es fehlt* = falta.
+m|V|Para duas pessoas pedes:|ein Doppelzimmer;ein Einzelzimmer;ein Wohnzimmer|*doppel-* = duplo.
+m|V|«das Erdgeschoss» é:|o rés-do-chão;a cave;o último andar|*Erde* = terra: o andar ao nível do chão.
+m|V|O chuveiro não trabalha. Dizes:|Entschuldigung, die Dusche funktioniert leider nicht.;Die Dusche arbeitet nicht, Hilfe!;Ich mag die Dusche nicht.|Desculpe + facto + *leider*. Máquinas *funktionieren*; pessoas *arbeiten*.
+m|G|«am siebten Juni» é:|a 7 de Junho;a 17 de Junho;a 6 de Julho|*siebte* = 7.º.
+t|F|Ainda tem um quarto livre?|Haben Sie noch ein Zimmer frei|*frei* fica no fim.
+t|F|O pequeno-almoço está incluído?|Ist das Frühstück inklusive / Ist das Fruehstueck inklusive|*das Frühstück*.
+@O
+Der Wievielte ist heute? | Que dia é hoje? | heute ist der … / es ist der … / der … | Heute ist der erste Mai.
+Was für ein Zimmer möchten Sie? | Que tipo de quarto deseja? | ich möchte ein … / ein einzelzimmer … / ein doppelzimmer … | Ich möchte ein Einzelzimmer für zwei Nächte.
+@S
+- Ordinais: *-te* até 19, *-ste* desde 20; *erste, dritte, siebte, achte*.
+- *der dritte Mai* (é), *am dritten Mai* (quando).
+- Reclamar: *Entschuldigung* + *leider* + facto.
+%% 33 | Dói-me a cabeça | Corpo e saúde
+> Nomear partes do corpo
+> Explicar sintomas a um médico
+> Perceber conselhos
+== «Dói-me» em alemão
+Tal como em português, a parte do corpo é o sujeito e a pessoa vai em **dativo**:
+- *Mir **tut** der Kopf **weh**.* Dói-me a cabeça.
+- *Mir **tun** die Beine **weh**.* Doem-me as pernas.
+O verbo é *wehtun* (separável). Singular *tut*, plural *tun*. Também se diz *Mein Kopf tut weh*.
+== Ter dores: haben + -schmerzen
+Mais simples ainda: junta-se *-schmerzen* (dores) à parte do corpo:
+- *Ich habe **Kopfschmerzen**.* Tenho dores de cabeça.
+- *Ich habe **Bauchschmerzen / Halsschmerzen / Rückenschmerzen**.*
+Sem artigo. Note-se como o alemão **cola substantivos**: a última palavra manda e decide o género (*der Kopf + die Schmerzen = die Kopfschmerzen*).
+== Outras queixas
+| Alemão | Português
+| *Ich habe Fieber.* | Tenho febre.
+| *Ich habe Husten / Schnupfen.* | Tenho tosse / o nariz a pingar.
+| *Ich bin erkältet.* | Estou constipado.
+| *Mir ist schlecht.* | Estou maldisposto.
+| *Ich bin allergisch gegen…* | Sou alérgico a… (+ acusativo)
+Cuidado: *Ich bin schlecht* significaria «sou mau»; *Mir ist schlecht* (dativo) é que é «estou enjoado». O mesmo com *Mir ist kalt* (tenho frio) e *Mir ist warm* (tenho calor).
+== Na consulta
+- *Was fehlt Ihnen?* O que tem? (à letra: «o que lhe falta?»)
+- *Seit wann haben Sie das?* Desde quando?
+- *Sie sollten zu Hause bleiben.* Devia ficar em casa.
+*sollten* é o conselho educado («devia»), mais suave do que *sollen*.
+- *Nehmen Sie die Tabletten dreimal am Tag.* Tome os comprimidos três vezes por dia.
+== Na prática
+Marca-se consulta por telefone: *Ich brauche einen Termin.* Há também *die Krankenkasse* (o seguro de saúde), que te pedem logo à entrada.
+**Emergência médica em toda a UE: 112.** *Ich brauche einen Arzt! Hilfe!*
+@V
+der Kopf; die Köpfe | a cabeça | kópf
+der Bauch; die Bäuche | a barriga | baurr
+der Hals; die Hälse | o pescoço / a garganta | halss
+der Rücken; die Rücken | as costas | RÜ-ken
+die Hand; die Hände | a mão | hant
+der Arm; die Arme | o braço | arm
+das Bein; die Beine | a perna | bain
+der Zahn; die Zähne | o dente | tsan
+das Fieber | a febre | FI-ba
+die Schmerzen | as dores | XMÉR-tsen
+krank | doente | krank
+gesund | saudável | gue-ZUNT
+die Tablette; die Tabletten | o comprimido | ta-BLÉ-te
+bleiben | ficar | BLAI-ben
+@E
+Ich habe Kopfschmerzen. | Tenho dores de cabeça.
+Mir tut der Rücken weh. | Doem-me as costas.
+Seit wann haben Sie Fieber? | Desde quando tem febre?
+Ich bin krank und bleibe zu Hause. | Estou doente e fico em casa.
+Nehmen Sie eine Tablette nach dem Essen. | Tome um comprimido depois de comer.
+Mir ist kalt. | Tenho frio.
+Sie sollten viel Wasser trinken. | Devia beber muita água.
+Gute Besserung! | As melhoras!
+@D No consultório
+Ärztin: Guten Tag, Herr Sousa. Was fehlt Ihnen? | Boa tarde, senhor Sousa. O que tem?
+Herr Sousa: Mir tut der Hals weh und ich habe Fieber. | Dói-me a garganta e tenho febre.
+Ärztin: Seit wann? | Desde quando?
+Herr Sousa: Seit drei Tagen. | Há três dias.
+Ärztin: Öffnen Sie bitte den Mund. Ja, der Hals ist sehr rot. | Abra a boca, por favor. Sim, a garganta está muito vermelha.
+Herr Sousa: Kann ich arbeiten? | Posso trabalhar?
+Ärztin: Nein, Sie sollten drei Tage zu Hause bleiben. | Não, devia ficar três dias em casa.
+Herr Sousa: Danke, Frau Doktor. | Obrigado, doutora.
+Ärztin: Gute Besserung! | As melhoras!
+@N *der Mund* = a boca. O papel da baixa chama-se *Krankschreibung*; o empregador é avisado logo no primeiro dia.
+@X
+Ich habe Kopfschmerz. => Ich habe Kopfschmerzen. | Usa-se quase sempre o plural.
+Mir tut die Beine weh. => Mir tun die Beine weh. | Plural: *tun*.
+Ich bin kalt. => Mir ist kalt. | A sensação pede dativo.
+@Q
+g|G|___ tut der Kopf weh. (a mim)|Mir|*wehtun* pede a pessoa em dativo.
+g|C|Mir ___ die Beine weh. (tun)|tun|Sujeito plural: *tun*.
+g|C|Mir ___ der Bauch weh. (tun)|tut|Sujeito singular: *tut*.
+g|V|Ich habe ___. (dores de costas, uma palavra)|Rückenschmerzen / Rueckenschmerzen|*der Rücken* + *Schmerzen*.
+g|G|___ ist kalt. (Tenho frio.)|Mir|Sensação: dativo + *ist*.
+g|V|Er ist ___ und bleibt zu Hause. (doente)|krank|*krank* ↔ *gesund*.
+m|V|«Was fehlt Ihnen?» significa, na consulta:|O que sente?;O que perdeu?;O que falta pagar?|Expressão fixa dos médicos.
+m|V|O número de emergência na UE é:|112;110;911|112 serve em toda a União. Na Alemanha, 110 é a polícia.
+m|G|«Mir ist schlecht.»|Estou maldisposto.;Sou má pessoa.;Estou triste.|Com dativo é uma sensação física. *Ich bin schlecht* seria «sou mau».
+m|V|Um colega está doente. Dizes:|Gute Besserung!;Guten Appetit!;Gute Reise!|«Boas melhoras». Os outros são «bom apetite» e «boa viagem».
+m|G|«Devia ficar em casa.»|Sie sollten zu Hause bleiben.;Sie sollten nach Hause bleiben.;Sie bleiben sollten zu Hause.|Conselho com *sollten*; ficar = *zu Hause*.
+t|F|Tenho febre há dois dias.|Ich habe seit zwei Tagen Fieber / Seit zwei Tagen habe ich Fieber / Ich habe Fieber seit zwei Tagen|*seit* + dativo plural: *Tagen*.
+t|F|Preciso de uma consulta.|Ich brauche einen Termin / Ich brauche einen Arzttermin|*der Termin* → *einen*.
+@O
+Was fehlt Ihnen? | O que tem? | ich habe … / mir tut … weh / mir tun … weh / ich bin … / mir ist … | Ich habe Kopfschmerzen.
+Seit wann haben Sie das? | Desde quando? | seit … / ich habe das seit … | Seit drei Tagen.
+@S
+- *Mir tut … weh* / *Mir tun … weh*.
+- *Ich habe Kopf-, Hals-, Bauchschmerzen.*
+- *Mir ist kalt / warm / schlecht*: dativo.
+- Conselho: *Sie sollten…* Emergência: 112.
+%% 34 | Que tempo faz? | Tempo e estações
+> Falar do tempo e das estações
+> Usar es impessoal
+> Combinar planos conforme o tempo
+== O es que não quer dizer nada
+Em português, «chove» não tem sujeito. Em alemão, **toda a frase precisa de um sujeito**, mesmo que inventado. Esse sujeito é *es*:
+- *Es regnet.* Chove.
+- *Es schneit.* Neva.
+- *Es ist kalt.* Está frio.
+- *Es sind zehn Grad.* Estão dez graus.
+É igual ao «it» de «it's raining».
+== O tempo que faz
+| Substantivo | Adjectivo ou verbo
+| *die Sonne* (sol) | *Die Sonne scheint. / Es ist sonnig.*
+| *der Regen* (chuva) | *Es regnet.*
+| *der Wind* (vento) | *Es ist windig.*
+| *die Wolke* (nuvem) | *Es ist bewölkt.*
+| *der Schnee* (neve) | *Es schneit.*
+| *das Gewitter* (trovoada) | *Es gibt ein Gewitter.*
+Pergunta: *Wie ist das Wetter?* ou *Wie wird das Wetter morgen?*
+Negativos: *minus fünf Grad* ou *fünf Grad unter null*.
+== As estações
+*der Frühling* (Primavera), *der Sommer*, *der Herbst* (Outono), *der Winter*. Todas masculinas e com *im*.
+== Duas palavras para «tempo»
+O português usa «tempo» para tudo. Em alemão:
+- *das Wetter* = o que está lá fora.
+- *die Zeit* = o que o relógio mede.
+== werden: tornar-se
+*werden* significa «tornar-se, ficar»:
+| Pronome | werden
+| *ich* | *werde*
+| *du* | *wirst*
+| *er / es* | *wird*
+| *wir / sie / Sie* | *werden*
+| *ihr* | *werdet*
+- *Es **wird** kalt.* Está a ficar frio.
+- *Morgen **wird** es schön.* Amanhã vai estar bom tempo.
+- *Ich werde müde.* Estou a ficar cansado.
+Guarda bem este verbo: mais tarde fará o futuro e a voz passiva.
+== Conversa de circunstância
+*Schönes Wetter heute, oder?* abre qualquer conversa. O *oder?* no fim equivale ao nosso «não é?».
+@V
+das Wetter | o tempo (meteorologia) | VÉ-ta
+die Sonne; die Sonnen | o sol | ZÓ-ne
+der Regen | a chuva | RÊ-guen
+der Schnee | a neve | xnê
+der Wind; die Winde | o vento | vint
+die Wolke; die Wolken | a nuvem | VÓL-ke
+der Frühling; die Frühlinge | a Primavera | FRÜ-ling
+der Sommer; die Sommer | o Verão | ZÓ-ma
+der Herbst; die Herbste | o Outono | hérpst
+der Winter; die Winter | o Inverno | VIN-ta
+scheinen | brilhar | XAI-nen
+regnen | chover | RÊK-nen
+werden | tornar-se / ficar | VÊA-den
+der Regenschirm; die Regenschirme | o guarda-chuva | RÊ-guen-xirm
+@E
+Wie ist das Wetter heute? | Como está o tempo hoje?
+Es regnet und es ist windig. | Está a chover e está vento.
+Die Sonne scheint. | O sol brilha.
+Im Winter ist es sehr kalt. | No Inverno está muito frio.
+Morgen wird es warm. | Amanhã vai ficar calor.
+Es sind nur drei Grad. | Estão só três graus.
+Nimm den Regenschirm mit! | Leva o guarda-chuva!
+Im Herbst wird es früh dunkel. | No Outono escurece cedo.
+@D Chamada de Berlim
+Mãe: Na, wie ist das Wetter in Berlin? | Então, como está o tempo em Berlim?
+Rui: Schlecht. Es regnet und es sind vier Grad. | Mau. Chove e estão quatro graus.
+Mãe: Oh! Hier in Leiria scheint die Sonne. | Oh! Aqui em Leiria está sol.
+Rui: Wie viel Grad habt ihr? | Quantos graus têm?
+Mãe: Achtzehn. Morgen wird es noch wärmer. | Dezoito. Amanhã vai ficar ainda mais quente.
+Rui: Achtzehn Grad ist hier Sommer! | Dezoito graus aqui é Verão!
+Mãe: Hast du einen Regenschirm? | Tens guarda-chuva?
+Rui: Ja, Mama. | Tenho, mãe.
+@N *Na,…* abre conversas entre pessoas próximas, como «Então,…». *noch wärmer* = ainda mais quente (comparação, aula 47).
+@X
+Ist kalt. => Es ist kalt. | O *es* é obrigatório.
+Das Zeit ist schlecht. => Das Wetter ist schlecht. | *Wetter* é a meteorologia.
+Es werdet warm. => Es wird warm. | *werden* é irregular: *es wird*.
+@Q
+g|G|___ regnet heute.|Es|O alemão exige sujeito: *es*.
+g|C|Morgen ___ es kalt. (werden)|wird|*es wird*.
+g|C|Du ___ müde. (werden)|wirst|*du wirst*.
+g|C|Die Sonne ___. (scheinen)|scheint|3.ª pessoa: *-t*.
+g|C|Es ___ zwanzig Grad. (sein)|sind|Com graus no plural usa-se *es sind*.
+g|G|___ Sommer fahren wir ans Meer.|Im|Estações: *im*.
+m|V|«das Wetter» e «die Zeit»:|meteorologia / relógio;relógio / meteorologia;são sinónimos|Dois «tempos» diferentes.
+m|V|«Es ist bewölkt.»|Está nublado.;Está vento.;Está a nevar.|*die Wolke* = nuvem.
+m|G|«Está a ficar frio.»|Es wird kalt.;Es ist kalt werden.;Es bekommt kalt.|*werden* = tornar-se. *bekommen* parece «become», mas é «receber».
+m|V|Quando é que «es schneit»?|quando neva;quando chove;quando há sol|*der Schnee* → *schneien*.
+t|F|Está a chover.|Es regnet|O presente cobre o «está a».
+t|F|No Verão está calor.|Im Sommer ist es warm / Im Sommer ist es heiß / Es ist im Sommer warm / Es ist im Sommer heiß|Inversão: verbo antes de *es*.
+t|F|Como está o tempo hoje?|Wie ist das Wetter heute / Wie ist heute das Wetter|*das Wetter*, não *die Zeit*.
+@O
+Wie ist das Wetter heute? | Como está o tempo hoje? | es ist … / es regnet / die sonne scheint / heute ist es … / das wetter ist … | Es ist kalt und es regnet.
+Wie ist der Sommer in Portugal? | Como é o Verão em Portugal? | der sommer ist … / der sommer in portugal ist … / es ist … / im sommer ist es … | Der Sommer in Portugal ist sehr warm.
+@S
+- *es* é o sujeito obrigatório do tempo: *es regnet, es ist kalt*.
+- *das Wetter* ≠ *die Zeit*.
+- *werden*: *werde, wirst, wird, werden, werdet, werden* = tornar-se.
+%% 35 | Ontem estive, antes tinha | war e hatte
+> Falar do passado com sein e haben
+> Usar expressões de tempo passado
+> Usar vor + dativo para «há»
+== O primeiro passado: só dois verbos
+O alemão tem dois passados usados na conversa. O mais comum (*Perfekt*) começa na aula 37. Mas *sein* e *haben* preferem o **Präteritum**, uma forma simples de uma só palavra:
+| Pronome | sein → war | haben → hatte
+| *ich* | *war* | *hatte*
+| *du* | *warst* | *hattest*
+| *er / sie / es* | *war* | *hatte*
+| *wir* | *waren* | *hatten*
+| *ihr* | *wart* | *hattet*
+| *sie / Sie* | *waren* | *hatten*
+Padrão já conhecido dos modais: ***ich = er***, sem *-t*. Inglês: *war* ≈ «was»; *hatte* ≈ «had».
+== Uma forma para muitos passados
+*Ich war* traduz «fui», «era», «estive» e «estava». *Ich hatte* traduz «tive» e «tinha». O alemão **não distingue** acção pontual de habitual. É uma dor de cabeça a menos.
+- *Ich **war** gestern krank.* Ontem estive doente.
+- *Als Kind **war** ich klein.* Em criança era pequeno.
+== «Ir» no passado com sein
+Para dizer que foste a um sítio, o natural é *war*: *Wo warst du? — Ich war im Kino.* (Fui ao cinema.) Como é «estive», usa-se dativo: *im*, não *ins*.
+== Quando foi?
+| Alemão | Português
+| *gestern* | ontem
+| *vorgestern* | anteontem
+| *letzte Woche* | na semana passada
+| *letztes Jahr* | no ano passado
+| *vor zwei Tagen* | **há** dois dias
+| *früher* | antigamente
+Atenção aos dois «há»:
+- Terminou → ***vor*** + dativo: *Ich war **vor** einem Jahr in Berlin.*
+- Ainda dura → ***seit*** + dativo: *Ich wohne **seit** einem Jahr in Berlin.*
+@V
+gestern | ontem | GUÉS-tern
+vorgestern | anteontem | FÓA-gués-tern
+letzte Woche | na semana passada | LÉTS-te VÓ-rre
+letztes Jahr | no ano passado | LÉTS-tes iar
+früher | antigamente / mais cedo | FRÜ-a
+der Urlaub; die Urlaube | as férias | UA-laup
+das Meer; die Meere | o mar | mêa
+der Strand; die Strände | a praia | xtrant
+das Konzert; die Konzerte | o concerto | kon-TSÉRT
+das Glück | a sorte / a felicidade | glük
+glücklich | feliz | GLÜK-lihh
+langweilig | aborrecido | LANG-vai-lihh
+toll | fantástico | tól
+@E
+Ich war gestern im Kino. | Ontem fui ao cinema.
+Wo warst du letzte Woche? | Onde estiveste na semana passada?
+Wir hatten viel Glück mit dem Wetter. | Tivemos muita sorte com o tempo.
+Das Konzert war toll. | O concerto foi fantástico.
+Früher hatte ich einen Hund. | Antigamente tinha um cão.
+Vor zwei Jahren waren wir in Wien. | Há dois anos estivemos em Viena.
+Hattest du keine Zeit? | Não tiveste tempo?
+Der Film war langweilig. | O filme foi aborrecido.
+@D De volta das férias
+Lena: Paul! Wo warst du? | Paul! Onde estiveste?
+Paul: Ich war im Urlaub, in Portugal! | Estive de férias, em Portugal!
+Lena: Schön! Wie war das Wetter? | Que bom! Como esteve o tempo?
+Paul: Super. Wir hatten jeden Tag Sonne. | Óptimo. Tivemos sol todos os dias.
+Lena: Und wie waren die Leute? | E como eram as pessoas?
+Paul: Sehr nett. Und das Essen war toll! Wie war es hier? | Muito simpáticas. E a comida era fantástica! E como foi por aqui?
+Lena: Langweilig. Und wir hatten viel Arbeit. | Aborrecido. E tivemos muito trabalho.
+@N *jeden Tag* = todos os dias (acusativo de tempo). *im Urlaub sein* = estar de férias.
+@X
+Ich wart krank. => Ich war krank. | *ich* e *er* não têm terminação.
+Ich war ins Kino. => Ich war im Kino. | «Estive» → dativo.
+Ich war seit einem Jahr in Berlin. (já acabou) => Ich war vor einem Jahr in Berlin. | «Há» de algo terminado = *vor*.
+@Q
+g|C|Ich ___ gestern krank. (sein, passado)|war|*ich war*.
+g|C|Wo ___ du gestern? (sein, passado)|warst|*du warst*.
+g|C|Wir ___ keine Zeit. (haben, passado)|hatten|*wir hatten*, com dois *t*.
+g|C|Das Essen ___ sehr gut. (sein, passado)|war|3.ª pessoa = *ich*: *war*.
+g|C|___ ihr Glück? (haben, passado)|Hattet|*ihr hattet*.
+g|G|___ einem Jahr war ich in Wien. (há)|Vor|Terminado: *vor* + dativo.
+g|G|Ich wohne ___ einem Jahr in Wien. (há)|seit|Ainda dura: *seit* + dativo.
+g|V|___ war ich im Kino. (ontem)|Gestern|*gestern* na posição 1 provoca inversão.
+m|G|«Ich war» pode traduzir-se por:|fui, era, estive, estava;só «era»;só «estive»|O alemão não distingue estes passados.
+m|G|«Fui ao cinema ontem.» (natural)|Ich war gestern im Kino.;Ich war gestern ins Kino.;Ich bin gestern im Kino.|*war* + dativo.
+m|V|«vorgestern» é:|anteontem;amanhã;na véspera de Natal|*vor* (antes) + *gestern*.
+t|F|O filme foi muito bom.|Der Film war sehr gut|*der Film* + *war*.
+t|F|Na semana passada tive muito trabalho.|Letzte Woche hatte ich viel Arbeit / Ich hatte letzte Woche viel Arbeit|Inversão se o tempo vier primeiro.
+@O
+Wo warst du gestern? | Onde estiveste ontem? | ich war … / gestern war ich … / zu hause | Ich war gestern zu Hause.
+Wie war dein Wochenende? | Como foi o teu fim-de-semana? | mein wochenende war … / es war … / das wochenende war … / sehr gut / gut / langweilig | Mein Wochenende war toll.
+@S
+- *war, warst, war, waren, wart, waren*; *hatte, hattest, hatte, hatten, hattet, hatten*.
+- «Fui ao…» = *Ich war im/in der…*
+- *vor* = há (terminado); *seit* = há (continua).
+%% 36 | Revisão: férias e imprevistos | Revisão do módulo 6 | R
+> Contar umas férias simples
+> Resolver problemas de alojamento e saúde
+> Avaliar o módulo 6
+== wo? e wohin? lado a lado
+| | Wo? (dativo) | Wohin? (acusativo)
+| *in* + *das* | *Ich bin **im** Hotel.* | *Ich gehe **ins** Hotel.*
+| *in* + *die* | *Ich bin **in der** Stadt.* | *Ich gehe **in die** Stadt.*
+| *an* + *der* | *Ich bin **am** Strand.* | *Ich gehe **an den** Strand.*
+| *auf* + *der* | *auf **dem** Balkon* | *auf **den** Balkon*
+Lembra-te: *war* responde sempre a *wo?*.
+== O dativo da pessoa que sente
+Reuniste já várias expressões com o mesmo esqueleto:
+- *Mir ist kalt.* — *Mir ist schlecht.*
+- *Mir tut der Kopf weh.*
+- *Es geht mir gut.*
+- *Das gefällt mir.* — *Das schmeckt mir.*
+Em todas, a pessoa não **faz** nada: a coisa acontece-lhe. Isso é dativo.
+== Contar um episódio
+Fórmula de quatro frases:
+- Quando e onde: *Letztes Jahr war ich in Hamburg.*
+- Como era: *Das Hotel war klein, aber schön.*
+- O problema: *Leider hatte ich Fieber.*
+- O fim: *Aber die Leute waren sehr nett.*
+@V
+die Reise; die Reisen | a viagem | RAI-ze
+der Ort; die Orte | o lugar / a localidade | órt
+ruhig | calmo / sossegado | RU-ihh
+furchtbar | horrível | FURHHT-bar
+endlich | finalmente | ÉNT-lihh
+plötzlich | de repente | PLÖTS-lihh
+schon | já | xôn
+@E
+Letztes Jahr waren wir am Meer. | No ano passado estivemos à beira-mar.
+Das Zimmer war ruhig und hell. | O quarto era sossegado e luminoso.
+Plötzlich hatte ich Zahnschmerzen. | De repente fiquei com dores de dentes.
+Wir gehen heute an den Strand. | Hoje vamos à praia.
+Das Wetter war furchtbar. | O tempo esteve horrível.
+Endlich scheint die Sonne! | Finalmente há sol!
+@D As férias que correram mal
+Clara: Wie war deine Reise nach Hamburg? | Como foi a tua viagem a Hamburgo?
+Rui: Na ja. Das Hotel war sehr laut. | Bem… O hotel era muito barulhento.
+Clara: Und das Wetter? | E o tempo?
+Rui: Furchtbar! Wir hatten nur Regen. | Horrível! Só tivemos chuva.
+Clara: Oh nein. Und dann? | Oh não. E depois?
+Rui: Am zweiten Tag hatte ich Fieber. | No segundo dia fiquei com febre.
+Clara: Das tut mir leid! | Lamento!
+Rui: Aber der Fisch war toll. | Mas o peixe era fantástico.
+@N *Das tut mir leid* = lamento, sinto muito. Mais um dativo de quem sente. Serve também para pedir desculpa a sério.
+@X
+Ich gehe am Strand. (para lá) => Ich gehe an den Strand. | Destino → acusativo.
+Ich bin leid. => Es tut mir leid. | Expressão fixa com dativo.
+@Q
+g|G|Wir waren gestern ___ Strand. (an + dem)|am|*war* → *wo?* → dativo: *am*.
+g|G|Wir gehen heute an ___ Strand. (der Strand)|den|*wohin?* → acusativo.
+g|G|Ich gehe in ___ Stadt. (die Stadt)|die|Destino, feminino: *die*.
+g|G|Der Koffer steht in ___ Ecke. (die Ecke)|der|Parado, feminino: *der*.
+g|C|Die Zimmer ___ sehr klein. (sein, passado)|waren|Sujeito plural.
+g|C|Plötzlich ___ er Kopfschmerzen. (haben, passado)|hatte|*er hatte*.
+g|G|Das tut ___ leid. (a mim)|mir|Expressão fixa com dativo.
+g|G|Am ___ Tag war ich krank. (2.º)|zweiten|*am* + ordinal com *-n*.
+m|G|«Há três anos estive em Berlim.»|Vor drei Jahren war ich in Berlin.;Seit drei Jahren war ich in Berlin.;Vor drei Jahre war ich in Berlin.|Terminado: *vor* + dativo plural *Jahren*.
+m|V|«Endlich!» diz-se quando:|algo muito esperado acontece;algo corre mal;alguém se despede|= Finalmente!
+t|F|O quarto era barulhento.|Das Zimmer war laut|*laut* = barulhento.
+t|F|Dói-me a barriga.|Mir tut der Bauch weh / Mein Bauch tut weh / Ich habe Bauchschmerzen|As três formas servem.
+t|F|Vamos ao mar em Agosto.|Im August fahren wir ans Meer / Wir fahren im August ans Meer / Im August gehen wir ans Meer|*ans Meer*: destino; tempo antes de lugar.
+@O
+Wo warst du im Urlaub? | Onde estiveste de férias? | ich war … / wir waren … / im urlaub war ich … | Ich war am Meer in Portugal.
+Wie war das Wetter? | Como esteve o tempo? | das wetter war … / es war … / wir hatten … | Das Wetter war toll.
+Wie war das Hotel? | Como era o hotel? | das hotel war … / es war … | Das Hotel war klein, aber ruhig.
+@R Um postal
+Liebe Marta, viele Grüße aus Wien! Wir sind seit Montag hier. Das Hotel liegt neben einem Park und ist sehr ruhig. Gestern waren wir im Museum. Das war toll, aber dann hatte Tom Kopfschmerzen. Heute geht es ihm wieder gut. Das Wetter ist leider nicht so schön: Es regnet oft. Am Samstag kommen wir nach Hause. Bis bald! Deine Anna
+? Seit wann ist Anna in Wien? | seit Montag;seit Samstag;seit gestern | *Wir sind seit Montag hier.*
+? Wie geht es Tom heute? | gut;schlecht;er hat Kopfschmerzen | *Heute geht es ihm wieder gut.* As dores foram ontem.
+? Wo ist das Hotel? | neben einem Park;im Museum;am Meer | *Das Hotel liegt neben einem Park.*
+@S
+- *war* → dativo; *gehen/fahren in/an* → acusativo.
+- O dativo marca quem sente: *mir ist…, mir tut… weh, tut mir leid*.
+- Conta histórias com: quando/onde, como era, problema, fim.

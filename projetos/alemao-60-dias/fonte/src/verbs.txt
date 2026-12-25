@@ -1,0 +1,54 @@
+sein|ser / estar|3|bin bist ist sind seid sind|gewesen|sein
+heißen|chamar-se|4|heiße heißt heißt heißen heißt heißen|geheißen|haben
+kommen|vir|4||gekommen|sein
+wohnen|morar|4||gewohnt|haben
+lernen|aprender|4||gelernt|haben
+arbeiten|trabalhar|4|arbeite arbeitest arbeitet arbeiten arbeitet arbeiten|gearbeitet|haben
+schreiben|escrever|5||geschrieben|haben
+verstehen|perceber|5||verstanden|haben
+machen|fazer|6||gemacht|haben
+haben|ter|11|habe hast hat haben habt haben|gehabt|haben
+brauchen|precisar de|11||gebraucht|haben
+suchen|procurar|11||gesucht|haben
+kaufen|comprar|11||gekauft|haben
+finden|achar / encontrar|12|finde findest findet finden findet finden|gefunden|haben
+spielen|jogar|13||gespielt|haben
+kochen|cozinhar|13||gekocht|haben
+hören|ouvir|13||gehört|haben
+sprechen|falar|14|spreche sprichst spricht sprechen sprecht sprechen|gesprochen|haben
+sehen|ver|14|sehe siehst sieht sehen seht sehen|gesehen|haben
+fahren|ir de veículo|14|fahre fährst fährt fahren fahrt fahren|gefahren|sein
+schlafen|dormir|14|schlafe schläfst schläft schlafen schlaft schlafen|geschlafen|haben
+essen|comer|14|esse isst isst essen esst essen|gegessen|haben
+lesen|ler|14|lese liest liest lesen lest lesen|gelesen|haben
+geben|dar|14|gebe gibst gibt geben gebt geben|gegeben|haben
+nehmen|tomar|14|nehme nimmst nimmt nehmen nehmt nehmen|genommen|haben
+treffen|encontrar|14|treffe triffst trifft treffen trefft treffen|getroffen|haben
+trinken|beber|14||getrunken|haben
+wissen|saber|14|weiß weißt weiß wissen wisst wissen|gewusst|haben
+gehen|ir a pé|17||gegangen|sein
+kennen|conhecer|19||gekannt|haben
+möchten|queria (cortesia)|20|möchte möchtest möchte möchten möchtet möchten||
+können|poder / saber fazer|22|kann kannst kann können könnt können||
+müssen|ter de|22|muss musst muss müssen müsst müssen||
+wollen|querer|22|will willst will wollen wollt wollen||
+helfen|ajudar|22|helfe hilfst hilft helfen helft helfen|geholfen|haben
+warten|esperar|22|warte wartest wartet warten wartet warten|gewartet|haben
+fragen|perguntar|22||gefragt|haben
+dürfen|ter licença para|23|darf darfst darf dürfen dürft dürfen||
+sollen|dever|23|soll sollst soll sollen sollt sollen||
+mögen|gostar de|23|mag magst mag mögen mögt mögen||
+leben|viver|25||gelebt|haben
+besuchen|visitar|25||besucht|haben
+fliegen|ir de avião|26||geflogen|sein
+danken|agradecer|27||gedankt|haben
+bleiben|ficar|33||geblieben|sein
+werden|tornar-se|34|werde wirst wird werden werdet werden|geworden|sein
+denken|pensar|38||gedacht|haben
+bringen|trazer|38||gebracht|haben
+laufen|correr|39|laufe läufst läuft laufen lauft laufen|gelaufen|sein
+reisen|viajar|39|reise reist reist reisen reist reisen|gereist|sein
+vergessen|esquecer|40|vergesse vergisst vergisst vergessen vergesst vergessen|vergessen|haben
+bekommen|receber|40||bekommen|haben
+tragen|usar (roupa)|49|trage trägst trägt tragen tragt tragen|getragen|haben
+empfehlen|recomendar|53|empfehle empfiehlst empfiehlt empfehlen empfehlt empfehlen|empfohlen|haben

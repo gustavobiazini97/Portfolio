@@ -1,0 +1,515 @@
+%% 43 | Porque… | Orações com weil
+> Explicar razões
+> Pôr o verbo no fim da oração subordinada
+> Responder a warum
+== Bem-vindo ao A2
+O A1 vive de frases curtas lado a lado. O A2 começa a encaixá-las umas nas outras. A chave é uma única regra nova, e vale para dezenas de palavras.
+== A oração subordinada
+Uma **oração principal** aguenta-se sozinha: *Ich lerne Deutsch.* Uma **subordinada** depende dela: *…weil ich in Berlin arbeite.*
+Na subordinada, **o verbo conjugado vai para o fim**:
+| Principal | Conector | Sujeito | Meio | Verbo no fim
+| *Ich bleibe zu Hause,* | *weil* | *ich* | *krank* | ***bin**.*
+| *Er lernt Deutsch,* | *weil* | *er* | *in Berlin* | ***arbeitet**.*
+Compara com *denn*, que já conheces:
+- *Ich bleibe zu Hause, denn ich **bin** krank.*
+- *Ich bleibe zu Hause, weil ich krank **bin**.*
+Significam o mesmo. *weil* é muito mais frequente na fala.
+== A vírgula é obrigatória
+Em alemão, há **sempre** vírgula entre principal e subordinada. Não é questão de estilo, como em português.
+== Quando há dois verbos
+O verbo **conjugado** é o último de todos:
+- Modal: *…weil ich heute arbeiten **muss**.*
+- Perfekt: *…weil ich gut geschlafen **habe**.*
+- Separável, reúne-se: *…weil ich früh **aufstehe**.*
+== Começar pela razão
+A subordinada pode vir primeiro. Então ela **inteira** é a posição 1, e o verbo da principal vem logo a seguir à vírgula:
+*Weil ich krank **bin**, **bleibe** ich zu Hause.*
+Verbo, vírgula, verbo: é a assinatura desta construção.
+== Responder a warum
+*Warum lernst du Deutsch?* — *Weil ich in Deutschland arbeiten möchte.* Na conversa, a subordinada pode ser a resposta completa.
+@V
+warum | porquê | va-RUM
+weil | porque | vail
+der Grund; die Gründe | a razão | grunt
+Deutschland | Alemanha | DÓITCH-lant
+die Sprache; die Sprachen | a língua | XPRA-rre
+interessant | interessante | in-te-re-SSANT
+wichtig sein | ser importante | VIHH-tihh zain
+umziehen | mudar de casa | UM-tsi-en
+der Umzug; die Umzüge | a mudança de casa | UM-tsuk
+traurig | triste | TRAU-rihh
+froh | contente | fro
+böse | zangado / mau | BÖ-ze
+@E
+Ich lerne Deutsch, weil ich in Berlin arbeite. | Aprendo alemão porque trabalho em Berlim.
+Sie bleibt zu Hause, weil sie krank ist. | Ela fica em casa porque está doente.
+Er ist müde, weil er schlecht geschlafen hat. | Ele está cansado porque dormiu mal.
+Weil es regnet, nehmen wir den Bus. | Como está a chover, vamos de autocarro.
+Ich kann nicht kommen, weil ich arbeiten muss. | Não posso ir porque tenho de trabalhar.
+Warum bist du so froh? | Porque estás tão contente?
+Wir ziehen um, weil die Wohnung zu klein ist. | Mudamos de casa porque o apartamento é pequeno de mais.
+@D Porquê alemão?
+Clara: Warum lernst du eigentlich Deutsch? | Porque é que aprendes alemão, afinal?
+Rui: Weil ich in Deutschland arbeiten möchte. | Porque quero trabalhar na Alemanha.
+Clara: Und warum gerade Deutschland? | E porquê logo a Alemanha?
+Rui: Weil meine Freundin hier wohnt! | Porque a minha namorada mora cá!
+Clara: Ah, das ist ein guter Grund. Findest du die Sprache schwer? | Ah, é uma boa razão. Achas a língua difícil?
+Rui: Ja, weil das Verb immer am Ende steht! | Sim, porque o verbo está sempre no fim!
+Clara: Nicht immer. Nur nach «weil»! | Nem sempre. Só depois de «weil»!
+@N *gerade Deutschland* = logo a Alemanha, precisamente. *am Ende* = no fim.
+@X
+…weil ich bin krank. => …weil ich krank bin. | Verbo no fim.
+…weil ich muss arbeiten. => …weil ich arbeiten muss. | O modal conjugado é o último.
+Weil ich krank bin, ich bleibe zu Hause. => Weil ich krank bin, bleibe ich zu Hause. | Verbo, vírgula, verbo.
+@Q
+g|G|Ich bleibe zu Hause, weil ich krank ___. (sein)|bin|Verbo conjugado no fim.
+g|G|Er kommt nicht, weil er arbeiten ___. (müssen)|muss|O modal vem depois do infinitivo.
+g|G|Sie ist müde, weil sie nicht geschlafen ___. (haben)|hat|O auxiliar vem depois do particípio.
+g|G|Ich gehe früh ins Bett, ___ ich früh aufstehe. (porque)|weil|O verbo no fim denuncia uma subordinada: *weil*, não *denn*.
+g|G|Ich gehe ins Bett, ___ ich bin müde. (pois)|denn|Aqui o verbo está na posição normal: *denn*.
+g|C|Weil es regnet, ___ wir zu Hause. (bleiben)|bleiben|Verbo da principal logo a seguir à vírgula.
+m|F|Qual está certa?|…, weil ich keine Zeit habe.;…, weil ich habe keine Zeit.;…, weil habe ich keine Zeit.|Conjugado no fim.
+m|F|E com verbo separável?|…, weil ich um sechs aufstehe.;…, weil ich stehe um sechs auf.;…, weil ich um sechs stehe auf.|No fim, o verbo separável reúne-se.
+m|O|Que vírgula está certa?|Er lernt, weil er eine Prüfung hat.;Er lernt weil, er eine Prüfung hat.;Er lernt weil er eine Prüfung hat.|Obrigatória, e **antes** de *weil*.
+m|F|«Porque estou cansado, vou para casa.»|Weil ich müde bin, gehe ich nach Hause.;Weil ich müde bin, ich gehe nach Hause.;Weil ich bin müde, gehe ich nach Hause.|Verbo, vírgula, verbo.
+t|F|Aprendo alemão porque é interessante.|Ich lerne Deutsch, weil es interessant ist / Ich lerne Deutsch, weil Deutsch interessant ist|*ist* no fim.
+t|F|Porque estás triste?|Warum bist du traurig|*warum* + verbo + sujeito.
+t|F|Ela não vem porque não tem tempo.|Sie kommt nicht, weil sie keine Zeit hat|*hat* no fim.
+@O
+Warum lernst du Deutsch? | Porque aprendes alemão? | weil ich … / ich lerne deutsch weil … | Weil ich in Deutschland arbeiten möchte.
+Warum bist du müde? | Porque estás cansado? | weil ich … / ich bin müde weil … / ich bin nicht müde | Weil ich schlecht geschlafen habe.
+@S
+- Subordinada: conector + sujeito + … + **verbo conjugado no fim**.
+- *weil* → verbo no fim; *denn* → ordem normal.
+- Subordinada primeiro: verbo, vírgula, verbo.
+%% 44 | Acho que… | Orações com dass e ob
+> Exprimir opinião
+> Relatar o que alguém disse
+> Fazer perguntas indirectas
+== dass = que
+Mesma mecânica de *weil*: vírgula, *dass*, verbo no fim.
+- *Ich glaube, **dass** er krank **ist**.* Acho que ele está doente.
+- *Sie sagt, **dass** sie keine Zeit **hat**.* Ela diz que não tem tempo.
+Não confundas *dass* (conjunção, dois *s*) com *das* (artigo). Teste: se em português é «que», escreve *dass*.
+== Verbos que costumam abrir a frase
+| Alemão | Português
+| *Ich glaube, dass…* | Acho que… (suponho)
+| *Ich denke, dass…* | Penso que…
+| *Ich finde, dass…* | Acho que… (opinião)
+| *Ich weiß, dass…* | Sei que…
+| *Ich hoffe, dass…* | Espero que…
+| *Es ist schön, dass…* | É bom que…
+Depois de *hoffen* **não há conjuntivo**: *Ich hoffe, dass du **kommst*** = espero que venhas. O alemão usa o presente normal.
+== Sem dass
+Com *glauben, denken, finden, sagen* podes omitir *dass*, e aí a ordem volta ao normal: *Ich glaube, er **ist** krank.* Muito usado na fala.
+== Perguntas indirectas
+Uma pergunta metida dentro de outra frase também manda o verbo para o fim. É a maneira educada de perguntar:
+| Directa | Indirecta
+| *Wo **ist** die Post?* | *Wissen Sie, wo die Post **ist**?*
+| *Wann **kommt** er?* | *Ich weiß nicht, wann er **kommt**.*
+| ***Kommt** er?* | *Ich weiß nicht, **ob** er **kommt**.*
+Pergunta com palavra W: mantém-se a palavra W. Pergunta de sim/não: entra ***ob*** («se»).
+== ob ou wenn?
+O nosso «se» divide-se em dois:
+- *ob* = «se sim ou não» (dúvida): *Ich weiß nicht, **ob** er kommt.*
+- *wenn* = «se, caso» (condição): *Ich gehe, **wenn** er kommt.*
+Teste: se podes acrescentar «ou não», é *ob*. O inglês «whether» corresponde a *ob*.
+@V
+dass | que | dass
+ob | se (sim ou não) | óp
+glauben | achar / acreditar | GLAU-ben
+hoffen | esperar (ter esperança) | HÓ-fen
+meinen | ser da opinião / querer dizer | MAI-nen
+die Meinung; die Meinungen | a opinião | MAI-nung
+stimmen | estar certo | XTI-men
+sicher | seguro / com certeza | ZI-hha
+möglich | possível | MÖK-lihh
+wahrscheinlich | provavelmente | var-XAIN-lihh
+einverstanden | de acordo | AIN-fea-xtan-den
+die Welt; die Welten | o mundo | vélt
+@E
+Ich glaube, dass er krank ist. | Acho que ele está doente.
+Sie sagt, dass sie keine Zeit hat. | Ela diz que não tem tempo.
+Ich hoffe, dass du kommst. | Espero que venhas.
+Wissen Sie, wo die Post ist? | Sabe onde são os correios?
+Ich weiß nicht, ob das stimmt. | Não sei se isso está certo.
+Meiner Meinung nach ist das zu teuer. | Na minha opinião isso é demasiado caro.
+Ich finde, dass Deutsch interessant ist. | Acho que o alemão é interessante.
+Bist du sicher, dass der Zug kommt? | Tens a certeza de que o comboio vem?
+@D Comprar ou não comprar?
+Mia: Ich finde, dass das Sofa sehr schön ist. | Acho que o sofá é muito bonito.
+Ben: Ja, aber glaubst du, dass es in das Zimmer passt? | Sim, mas achas que cabe na sala?
+Mia: Ich weiß nicht. Weißt du, wie groß das Zimmer ist? | Não sei. Sabes que tamanho tem a sala?
+Ben: Nein. Fragen wir, ob wir es zurückbringen können. | Não. Vamos perguntar se o podemos devolver.
+Mia: Gute Idee. Und was meinst du zum Preis? | Boa ideia. E o que achas do preço?
+Ben: Meiner Meinung nach ist es zu teuer. | Na minha opinião é demasiado caro.
+Mia: Ich hoffe, dass du das nicht ernst meinst! | Espero que não estejas a falar a sério!
+@N *Meiner Meinung nach* ocupa a posição 1, logo há inversão. *ernst* = sério.
+@X
+Ich glaube, das er kommt. => Ich glaube, dass er kommt. | «Que» = *dass*, com dois *s*.
+Ich weiß nicht, wo ist er. => Ich weiß nicht, wo er ist. | Pergunta indirecta: verbo no fim.
+Ich weiß nicht, wenn er kommt. (dúvida) => Ich weiß nicht, ob er kommt. | «Se… ou não» = *ob*.
+@Q
+g|G|Ich glaube, ___ er morgen kommt.|dass|«Que» = *dass*.
+g|G|Ich weiß nicht, ___ sie Zeit hat. (se)|ob|Pode acrescentar-se «ou não»: *ob*.
+g|G|Er sagt, dass er kein Geld ___. (haben)|hat|Verbo no fim.
+g|G|Wissen Sie, wo der Bahnhof ___? (sein)|ist|Pergunta indirecta: verbo no fim.
+g|G|Ich hoffe, dass du mir helfen ___. (können)|kannst|Modal conjugado no fim, em presente normal.
+m|O|Qual está bem escrita?|Ich finde, dass das Haus zu klein ist.;Ich finde, das das Haus zu klein ist.;Ich finde, das dass Haus zu klein ist.|Primeiro a conjunção *dass* (que), depois o artigo *das*.
+m|F|«Sabe quando chega o comboio?»|Wissen Sie, wann der Zug ankommt?;Wissen Sie, wann kommt der Zug an?;Wissen Sie, wann der Zug kommt an?|Indirecta: verbo reunido no fim.
+m|F|Sem «dass»:|Ich glaube, er ist krank.;Ich glaube, er krank ist.;Ich glaube, ist er krank.|Sem conjunção, a ordem é a normal.
+m|G|«Espero que venhas.»|Ich hoffe, dass du kommst.;Ich hoffe, dass du kommen.;Ich hoffe, ob du kommst.|Não há conjuntivo: presente normal.
+m|G|Em que frase «se» é «ob»?|Não sei se ele vem.;Se chover, fico em casa.;Se quiseres, ligo-te.|Dúvida sim/não. As outras são condições: *wenn*.
+t|F|Acho que isso está certo.|Ich glaube, dass das stimmt / Ich denke, dass das stimmt / Ich finde, dass das stimmt / Ich glaube, das stimmt / Ich glaube, dass es stimmt / Ich glaube, dass das richtig ist / Ich finde, dass das richtig ist|*stimmen* = estar certo.
+t|F|Ela diz que está cansada.|Sie sagt, dass sie müde ist / Sie sagt, sie ist müde|Verbo no fim com *dass*.
+t|F|Não sei onde ele mora.|Ich weiß nicht, wo er wohnt / Ich weiss nicht, wo er wohnt|Pergunta indirecta.
+@O
+Was denkst du über Deutsch? | O que achas do alemão? | ich finde dass … / ich denke dass … / ich glaube dass … / ich finde deutsch … | Ich finde, dass Deutsch interessant ist.
+Weißt du, wie das Wetter morgen wird? | Sabes como vai estar o tempo amanhã? | ich glaube dass … / ich weiß nicht … / nein ich weiß … nicht / ich glaube … / ja … | Ich glaube, dass es morgen regnet.
+@S
+- *dass* = que; *ob* = se (ou não); verbo no fim.
+- Pergunta indirecta: palavra W ou *ob* + verbo no fim.
+- Sem *dass*, ordem normal: *Ich glaube, er kommt.*
+%% 45 | Se e quando | Orações com wenn
+> Exprimir condições e hábitos
+> Distinguir wenn, wann e als
+> Combinar planos condicionais
+== wenn: duas ideias, uma palavra
+*wenn* significa «se» (condição) e «quando, sempre que» (tempo). Muitas vezes nem o alemão distingue:
+- *Wenn es regnet, bleibe ich zu Hause.* Se / Quando chove, fico em casa.
+Verbo no fim, como sempre nas subordinadas.
+== Condições sobre o futuro
+Em português usamos o futuro do conjuntivo: «se **chover**», «quando **chegares**». Em alemão é o **presente simples** nas duas partes:
+| Português | Alemão
+| Se tiveres tempo, vem. | *Wenn du Zeit **hast**, komm!*
+| Quando chegar a casa, ligo-te. | *Wenn ich nach Hause **komme**, rufe ich dich an.*
+== Com dann
+Podes reforçar com *dann* no início da principal: *Wenn du willst, **dann** gehen wir.*
+== As três palavras para «quando»
+| Palavra | Uso | Exemplo
+| *wann* | **perguntas** | *Wann kommst du?*
+| *wenn* | presente, futuro, ou repetido no passado | *Wenn ich müde bin, …*
+| *als* | **uma só vez no passado** | *Als ich klein war, …*
+Regra dos alemães para *als*: um acontecimento ou uma época que já terminou. *Als ich zehn war…* (quando eu tinha dez anos).
+Dentro de uma pergunta indirecta é *wann*: *Ich weiß nicht, **wann** er kommt.*
+== Outros conectores de tempo (nível B1: só reconhecer)
+Têm a mesma estrutura:
+- *bevor* (antes de): ***Bevor** ich schlafe, lese ich.*
+- *nachdem* (depois de), *während* (enquanto), *bis* (até que).
+Por agora basta reconhecê-los.
+@V
+wenn | se / quando / sempre que | vén
+als | quando (uma vez no passado) | alss
+bevor | antes de | be-FÓA
+der Plan; die Pläne | o plano | plan
+die Lust | a vontade | lust
+das Kino; die Kinos | o cinema | KI-no
+der Ausflug; die Ausflüge | o passeio / a excursão | AUSS-fluk
+passen | servir / dar jeito / caber | PA-ssen
+sonst | senão | zónst
+Bescheid sagen | avisar | be-XAIT ZA-guen
+hungrig | com fome | HUNG-rihh
+sofort | imediatamente | zo-FÓRT
+@E
+Wenn es regnet, bleiben wir zu Hause. | Se chover, ficamos em casa.
+Ich rufe dich an, wenn ich Zeit habe. | Telefono-te quando tiver tempo.
+Wenn du willst, gehen wir ins Kino. | Se quiseres, vamos ao cinema.
+Als ich klein war, hatte ich einen Hund. | Quando era pequeno, tinha um cão.
+Bevor ich schlafe, lese ich ein bisschen. | Antes de dormir leio um pouco.
+Sag mir Bescheid, wenn du ankommst! | Avisa-me quando chegares!
+Hast du Lust auf einen Ausflug? | Apetece-te um passeio?
+@D Planos para sábado
+Lea: Was machen wir am Samstag? | O que fazemos no sábado?
+Tom: Wenn das Wetter schön ist, machen wir einen Ausflug. | Se o tempo estiver bom, fazemos um passeio.
+Lea: Und wenn es regnet? | E se chover?
+Tom: Dann gehen wir ins Museum. | Então vamos ao museu.
+Lea: Als ich klein war, war ich dort jeden Sonntag! | Quando era pequena, ia lá todos os domingos!
+Tom: Dann vielleicht ins Kino, wenn du Lust hast. | Então talvez ao cinema, se te apetecer.
+Lea: Gut. Sag mir Bescheid, wenn du aufstehst! | Está bem. Avisa-me quando te levantares!
+@N *Bescheid sagen* é uma expressão que não se traduz à letra e que se ouve todos os dias, sobretudo no trabalho.
+@X
+Wenn kommst du? => Wann kommst du? | Pergunta: *wann*.
+Wenn ich klein war, hatte ich… (época única) => Als ich klein war, hatte ich… | Época terminada: *als*.
+Wenn es regnet, wir bleiben zu Hause. => Wenn es regnet, bleiben wir zu Hause. | Verbo, vírgula, verbo.
+@Q
+g|G|___ es regnet, bleibe ich zu Hause. (se)|Wenn|Condição: *wenn*.
+g|G|___ kommst du nach Hause? (quando)|Wann|Pergunta: *wann*.
+g|G|___ ich klein war, hatte ich eine Katze. (quando)|Als|Época única no passado: *als*.
+g|G|Ich weiß nicht, ___ der Film beginnt. (quando)|wann|Pergunta indirecta: *wann*.
+g|G|Wenn du Zeit ___, komm! (haben)|hast|Presente, onde o português usa «tiveres».
+g|C|Wenn ich müde bin, ___ ich Kaffee. (trinken)|trinke|Verbo da principal logo após a vírgula.
+m|F|«Se quiseres, ajudo-te.»|Wenn du willst, helfe ich dir.;Wenn willst du, ich helfe dir.;Wenn du willst, ich helfe dir.|*willst* no fim da subordinada, *helfe* logo a seguir.
+m|G|«Quando chegares, liga-me.» Que tempo usa o alemão?|presente;futuro;conjuntivo|*Wenn du ankommst, ruf mich an!*
+m|V|«Sag mir Bescheid!»|Avisa-me!;Diz-me a verdade!;Cala-te!|Expressão fixa.
+m|G|Quando se usa «als»?|para um momento ou época única no passado;em perguntas;para o futuro|Repetido no passado seria *wenn*.
+t|F|Se tiver tempo, vou.|Wenn ich Zeit habe, komme ich / Ich komme, wenn ich Zeit habe / Wenn ich Zeit habe, gehe ich|Presente nas duas partes.
+t|F|Antes de dormir, leio um livro.|Bevor ich schlafe, lese ich ein Buch / Ich lese ein Buch, bevor ich schlafe|*bevor* + verbo no fim; depois da vírgula, o verbo.
+t|F|Apetece-te café?|Hast du Lust auf Kaffee / Hast du Lust auf einen Kaffee|*Lust auf* + acusativo.
+@O
+Was machst du, wenn es regnet? | O que fazes quando chove? | wenn es regnet … ich … / ich … wenn es regnet / ich … | Wenn es regnet, bleibe ich zu Hause.
+Was machst du, wenn du müde bist? | O que fazes quando estás cansado? | wenn ich müde bin … ich … / ich … | Wenn ich müde bin, trinke ich Kaffee.
+@S
+- *wenn* = se / sempre que; verbo no fim; presente para o futuro.
+- *wann* = pergunta; *als* = uma vez no passado.
+- Subordinada primeiro: verbo, vírgula, verbo.
+%% 46 | Levanto-me, lavo-me, apresso-me | Verbos reflexivos
+> Usar sich e os pronomes reflexivos
+> Descrever a rotina pessoal e emoções
+> Distinguir mich de mir nos reflexivos
+== O que é um verbo reflexivo
+Quando a acção volta para quem a faz: «lavo-**me**». Em alemão os pronomes já os conheces; só *er, sie, es, sie, Sie* têm uma forma própria, *sich*:
+| Pronome | sich waschen
+| *ich* | *wasche **mich***
+| *du* | *wäschst **dich***
+| *er / sie / es* | *wäscht **sich***
+| *wir* | *waschen **uns***
+| *ihr* | *wascht **euch***
+| *sie / Sie* | *waschen **sich***
+O pronome vem **depois do verbo conjugado**: *Ich wasche mich*. Nunca antes («me lavo»).
+== Nem sempre coincidem com o português
+- Reflexivos nas duas línguas: *sich beeilen* (apressar-se), *sich erkälten* (constipar-se), *sich freuen* (alegrar-se).
+- Só em alemão: *sich ausruhen* (descansar).
+- Só em português: levantar-se = *aufstehen*; chamar-se = *heißen*; esquecer-se = *vergessen*.
+Por isso, aprende o verbo já com *sich*, se o tiver.
+== Os mais úteis
+- *sich freuen*: ficar contente. *Ich freue mich!*
+- *sich treffen*: encontrar-se. *Wir treffen uns um acht.*
+- *sich fühlen*: sentir-se. *Ich fühle mich gut.*
+- *sich setzen*: sentar-se. *Setzen Sie sich!*
+- *sich anziehen / ausziehen / umziehen*: vestir-se / despir-se / mudar de roupa.
+- *sich interessieren für*: interessar-se por.
+- *sich vorstellen*: apresentar-se. *Darf ich mich vorstellen?*
+== mich ou mir?
+Se há outro complemento directo na frase, o reflexivo passa a **dativo**:
+- *Ich wasche **mich**.* Lavo-me.
+- *Ich wasche **mir** die Hände.* Lavo as mãos.
+A diferença só se nota em *mich/mir* e *dich/dir*.
+== Em perguntas, Perfekt e subordinadas
+- *Hast du **dich** gewaschen?* Todos os reflexivos usam *haben*.
+- *…weil ich **mich** nicht gut fühle.* O pronome vem logo a seguir ao sujeito.
+@V
+sich waschen | lavar-se | zihh VA-xen
+sich anziehen | vestir-se | zihh AN-tsi-en
+sich freuen | ficar contente / alegrar-se | zihh FRÓI-en
+sich fühlen | sentir-se | zihh FÜ-len
+sich beeilen | apressar-se | zihh be-AI-len
+sich setzen | sentar-se | zihh ZÉ-tsen
+sich treffen | encontrar-se | zihh TRÉ-fen
+sich ausruhen | descansar | zihh AUSS-ru-en
+sich vorstellen | apresentar-se | zihh FÓA-xté-len
+sich interessieren für | interessar-se por | zihh in-te-re-SSI-ren füa
+sich erkälten | constipar-se | zihh êa-KÉL-ten
+sich entschuldigen | pedir desculpa | zihh ent-XUL-di-guen
+@E
+Ich wasche mich und ziehe mich an. | Lavo-me e visto-me.
+Wir treffen uns um acht vor dem Kino. | Encontramo-nos às oito em frente ao cinema.
+Beeil dich! | Despacha-te!
+Ich freue mich sehr. | Fico muito contente.
+Wie fühlen Sie sich heute? | Como se sente hoje?
+Setzen Sie sich, bitte. | Sente-se, por favor.
+Er interessiert sich für Musik. | Ele interessa-se por música.
+Ich wasche mir die Hände. | Lavo as mãos.
+@D Vamos chegar atrasados
+Anna: Tom, beeil dich! Wir treffen uns in zehn Minuten mit Paul! | Tom, despacha-te! Encontramo-nos com o Paul daqui a dez minutos!
+Tom: Ich muss mich noch anziehen. | Ainda tenho de me vestir.
+Anna: Was? Du hast dich noch nicht angezogen? | O quê? Ainda não te vestiste?
+Tom: Ich fühle mich nicht so gut. Ich glaube, ich habe mich erkältet. | Não me sinto muito bem. Acho que me constipei.
+Anna: Oh. Dann ruh dich aus. Ich rufe Paul an. | Oh. Então descansa. Eu ligo ao Paul.
+Tom: Danke. Er freut sich bestimmt nicht. | Obrigado. Ele não vai ficar contente, com certeza.
+@N *in zehn Minuten* = daqui a dez minutos. *bestimmt* = com certeza. *Ruh dich aus!* junta imperativo, reflexivo e separável.
+@X
+Ich mich wasche. => Ich wasche mich. | O verbo fica na posição 2.
+Ich stehe mich auf. => Ich stehe auf. | *aufstehen* não é reflexivo.
+Ich wasche mich die Hände. => Ich wasche mir die Hände. | Já há complemento directo: dativo.
+@Q
+g|G|Ich freue ___ sehr!|mich|*ich* → *mich*.
+g|G|Er interessiert ___ für Musik.|sich|3.ª pessoa: *sich*.
+g|G|Wir treffen ___ um acht.|uns|*wir* → *uns*.
+g|G|Beeil ___! (du)|dich|*du* → *dich*.
+g|G|Ich wasche ___ die Hände.|mir|Há outro complemento directo: dativo.
+g|G|Setzen Sie ___, bitte!|sich|*Sie* → *sich*, com minúscula.
+g|C|Hast du dich schon ___? (anziehen)|angezogen|*ziehen → gezogen*, com *an-* à frente.
+g|C|Ihr ___ euch nicht gut. (sich fühlen)|fühlt / fuehlt|*ihr* → *-t*.
+m|G|Qual NÃO é reflexivo em alemão?|aufstehen;sich freuen;sich beeilen|Levantar-se = *aufstehen*, sem *sich*.
+m|F|«…porque não me sinto bem.»|…, weil ich mich nicht gut fühle.;…, weil ich nicht gut fühle mich.;…, weil ich fühle mich nicht gut.|Pronome a seguir ao sujeito, verbo no fim.
+m|G|Que auxiliar usam os reflexivos no Perfekt?|haben;sein;werden|Sempre *haben*.
+t|F|Sente-se, por favor.|Setzen Sie sich, bitte / Bitte setzen Sie sich / Setzen Sie sich bitte|Imperativo formal + *sich*.
+t|F|Encontramo-nos às sete.|Wir treffen uns um sieben / Wir treffen uns um sieben Uhr|*sich treffen*.
+t|F|Interesso-me por futebol.|Ich interessiere mich für Fußball / Ich interessiere mich für Fussball|*sich interessieren für* + acusativo.
+@O
+Wie fühlst du dich heute? | Como te sentes hoje? | ich fühle mich … / gut / sehr gut / nicht so gut | Ich fühle mich gut.
+Wofür interessierst du dich? | Por que te interessas? | ich interessiere mich für … / für … | Ich interessiere mich für Musik.
+@S
+- *mich, dich, sich, uns, euch, sich*, depois do verbo.
+- Com outro complemento directo: *mir, dir*.
+- Perfekt com *haben*.
+- Nem todos coincidem com o português.
+%% 47 | Maior, melhor, o mais alto | Comparar
+> Formar o comparativo e o superlativo
+> Usar als e so … wie
+> Dizer o que preferes
+== Um só mecanismo, como o inglês
+O português diz «**mais** barato». O alemão junta **-er**, tal como «cheap**er**»: *billig → billig**er***. **Nunca** se usa *mehr* antes de adjectivo.
+| | Forma | Exemplo
+| positivo | — | *Das Handy ist billig.*
+| comparativo | *-er* | *Dieses ist billig**er**.*
+| superlativo | *am -sten* | *Das hier ist **am billigsten**.*
+Vale para adjectivos curtos e longos: *interessant → interessanter → am interessantesten*.
+== Ajustes
+- Muitos adjectivos de uma sílaba ganham Umlaut: *alt → älter, groß → größer, warm → wärmer, kalt → kälter, jung → jünger* (mais novo).
+- *teuer → teurer*, *dunkel → dunkler*: cai um *e*.
+- Superlativo com *-esten* depois de *-t, -d, -s, -z*: *am kältesten*. Mas *am größten*.
+== Os irregulares, que são os mais usados
+| Positivo | Comparativo | Superlativo
+| *gut* | *besser* | *am besten*
+| *viel* | *mehr* | *am meisten*
+| *gern* | *lieber* | *am liebsten*
+| *hoch* | *höher* | *am höchsten*
+| *nah* | *näher* | *am nächsten*
+Inglês: *gut, besser, am besten* ≈ «good, better, best».
+== Comparar duas coisas
+- Diferentes: comparativo + ***als***: *Porto ist kleiner **als** Berlin.*
+- Iguais: ***so … wie***: *Er ist **so** groß **wie** ich.*
+- Negativo: ***nicht so … wie***: *Leiria ist nicht so groß wie Porto.*
+O erro de muitos alemães é dizer *größer wie*. A norma é *als*.
+== Dizer preferências
+*gern – lieber – am liebsten* funciona com qualquer verbo:
+- *Ich trinke **gern** Tee.* Gosto de beber chá.
+- *Ich trinke **lieber** Kaffee.* Prefiro café.
+- ***Am liebsten** trinke ich Wasser.* O que mais gosto de beber é água.
+== Superlativo antes de nome
+Com artigo: *der größte Berg, die schönste Stadt, das beste Essen*. As terminações explicam-se na aula 49.
+@V
+besser | melhor | BÉ-ssa
+mehr | mais | mêa
+lieber | antes / de preferência | LI-ba
+am besten | o melhor de todos | am BÉSS-ten
+am liebsten | de preferência a tudo | am LIP-sten
+jung | jovem | iung
+schnell | rápido | xnél
+hoch | alto (altura) | horr
+kurz | curto | kurts
+lang | comprido | lang
+stark | forte | xtark
+genauso | exactamente tão | gue-NAU-zo
+der Unterschied; die Unterschiede | a diferença | UN-ta-xit
+@E
+Berlin ist größer als Köln. | Berlim é maior do que Colónia.
+Mein Bruder ist älter als ich. | O meu irmão é mais velho do que eu.
+Der Zug ist schneller als der Bus. | O comboio é mais rápido do que o autocarro.
+Ich trinke lieber Tee als Kaffee. | Prefiro chá a café.
+Hier schmeckt der Fisch am besten. | Aqui o peixe é o melhor.
+Leiria ist nicht so groß wie Porto. | Leiria não é tão grande como o Porto.
+Am liebsten esse ich Schokolade. | O que mais gosto de comer é chocolate.
+Heute ist es kälter als gestern. | Hoje está mais frio do que ontem.
+@D Berlim ou Munique?
+Marta: Wo wohnst du lieber, in Berlin oder in München? | Onde preferes morar, em Berlim ou em Munique?
+Jonas: In Berlin! Die Mieten sind nicht so hoch wie in München. | Em Berlim! As rendas não são tão altas como em Munique.
+Marta: Aber München ist schöner, finde ich. | Mas Munique é mais bonita, acho eu.
+Jonas: Schöner, ja. Und die Berge sind näher. | Mais bonita, sim. E as montanhas ficam mais perto.
+Marta: Und wo ist das Essen am besten? | E onde é que se come melhor?
+Jonas: In Portugal! | Em Portugal!
+Marta: Richtig! | Certo!
+@N Repara na ordem *Die Mieten sind nicht so hoch wie…*. *hoch* perde o *c* no comparativo: *höher*.
+@X
+mehr billig => billiger | Adjectivo + *-er*, sem *mehr*.
+größer wie => größer als | Diferença = *als*.
+Ich mag mehr Tee. => Ich trinke lieber Tee. | Preferência = *lieber*.
+@Q
+g|G|Berlin ist ___ als Köln. (groß)|größer / groesser|Umlaut + *-er*.
+g|G|Mein Deutsch ist heute ___ als gestern. (gut)|besser|Irregular.
+g|G|Ich trinke ___ Tee als Kaffee. (gern)|lieber|*gern → lieber*.
+g|G|Der Zug ist schneller ___ der Bus.|als|Diferença: *als*.
+g|G|Er ist so groß ___ ich.|wie|Igualdade: *so … wie*.
+g|G|Im Winter ist es am ___. (kalt)|kältesten / kaeltesten|Umlaut; depois de *-t*, *-esten*.
+g|G|Sie arbeitet ___ als ich. (viel)|mehr|*viel → mehr*.
+g|G|Das Auto ist ___ als das Fahrrad. (teuer)|teurer|Cai um *e*.
+m|G|«mais interessante»|interessanter;mehr interessant;am interessant|Também os adjectivos longos levam *-er*.
+m|G|«Prefiro cozinhar.»|Ich koche lieber.;Ich koche mehr.;Ich lieber koche.|Verbo + *lieber*.
+m|K|«Tom ist nicht so alt wie Lea.» Quem é mais velho?|a Lea;o Tom;têm a mesma idade|*nicht so … wie* = não tão … como.
+t|F|A minha irmã é mais nova do que eu.|Meine Schwester ist jünger als ich / Meine Schwester ist juenger als ich|*jung → jünger*.
+t|F|O que mais gosto de beber é café.|Am liebsten trinke ich Kaffee / Ich trinke am liebsten Kaffee|*am liebsten* na posição 1 → inversão.
+t|F|O metro é mais rápido.|Die U-Bahn ist schneller|*schnell → schneller*.
+@O
+Trinkst du lieber Kaffee oder Tee? | Preferes café ou chá? | ich trinke lieber … / lieber … | Ich trinke lieber Kaffee.
+Was isst du am liebsten? | O que mais gostas de comer? | am liebsten esse ich … / ich esse am liebsten … | Am liebsten esse ich Fisch.
+Ist Lissabon größer als Leiria? | Lisboa é maior do que Leiria? | ja lissabon ist größer als leiria / ja lissabon ist größer / ja viel größer / ja | Ja, Lissabon ist größer als Leiria.
+@S
+- *-er* + *als*; *am -sten*; *so … wie*.
+- Umlaut frequente em adjectivos curtos.
+- *gut/besser/am besten*, *viel/mehr/am meisten*, *gern/lieber/am liebsten*.
+%% 48 | Revisão: razões e opiniões | Revisão do módulo 8 | R
+> Defender uma opinião com razões
+> Escolher a posição do verbo: 1, 2 ou fim
+> Avaliar o módulo 8
+== As três posições do verbo
+Toda a sintaxe alemã cabe nesta tabela:
+| Posição | Quando | Exemplo
+| **1** | pergunta sim/não, imperativo | ***Kommst** du? **Komm**!*
+| **2** | afirmação, pergunta com W | *Heute **komme** ich.*
+| **fim** | subordinada | *…, weil ich **komme**.*
+Pergunta-te qual das três é e a frase constrói-se sozinha.
+== Os conectores por grupo
+| Grupo | Conectores | Verbo
+| posição zero | *und, aber, oder, denn, sondern* | normal
+| advérbios | *deshalb, trotzdem, dann, danach* | logo a seguir
+| subordinantes | *weil, dass, ob, wenn, als, bevor* | no fim
+== Construir uma opinião
+Receita em quatro passos:
+- Opinião: *Ich finde, dass Zugfahren besser ist als Autofahren.*
+- Razão: *Man kann lesen, weil man nicht fahren muss.*
+- Condição: *Wenn der Zug pünktlich ist, ist man auch schneller.*
+- Contraste: *Trotzdem fahren viele Leute lieber mit dem Auto.*
+Com esta estrutura já fazes uma pequena exposição oral de A2.
+@V
+der Vorteil; die Vorteile | a vantagem | FÓA-tail
+der Nachteil; die Nachteile | a desvantagem | NARR-tail
+pünktlich | pontual | PÜNKT-lihh
+bequem | confortável / cómodo | be-KVÊM
+gefährlich | perigoso | gue-FÊA-lihh
+allein | sozinho | a-LAIN
+zum Beispiel | por exemplo | tsum BAI-xpil
+@E
+Ich finde, dass Zugfahren bequemer ist. | Acho que andar de comboio é mais cómodo.
+Ein Vorteil ist, dass man lesen kann. | Uma vantagem é que se pode ler.
+Weil ich allein wohne, koche ich selten. | Como moro sozinho, raramente cozinho.
+Wenn der Bus pünktlich ist, komme ich um acht. | Se o autocarro for pontual, chego às oito.
+Ich weiß nicht, ob das gefährlich ist. | Não sei se isso é perigoso.
+Ich freue mich, dass du da bist. | Fico contente por estares aqui.
+@D Cidade ou campo?
+Lena: Wohnst du lieber in der Stadt oder auf dem Land? | Preferes morar na cidade ou no campo?
+Paul: In der Stadt, weil es dort mehr Kinos und Cafés gibt. | Na cidade, porque lá há mais cinemas e cafés.
+Lena: Aber auf dem Land ist es ruhiger. | Mas no campo é mais sossegado.
+Paul: Stimmt. Ein Nachteil ist, dass man immer ein Auto braucht. | É verdade. Uma desvantagem é precisar-se sempre de carro.
+Lena: Ich glaube, dass die Kinder dort glücklicher sind. | Acho que as crianças são mais felizes lá.
+Paul: Vielleicht. Wenn ich Kinder habe, ziehe ich um! | Talvez. Quando tiver filhos, mudo-me!
+@N *auf dem Land* = no campo. *Stimmt* sozinho = «é verdade».
+@X
+Trotzdem ich gehe. => Trotzdem gehe ich. | *trotzdem* ocupa a posição 1.
+Ich denke, dass Zugfahren ist besser. => Ich denke, dass Zugfahren besser ist. | *dass* → verbo no fim.
+@Q
+g|G|Ich nehme den Zug, ___ er schneller ist. (porque)|weil|Verbo no fim: *weil*.
+g|G|Er ist krank. ___ bleibt er zu Hause. (por isso)|Deshalb / Darum / Deswegen / Daher|Consequência, com inversão.
+g|G|Ich weiß nicht, ___ sie allein wohnt. (se)|ob|Dúvida sim/não.
+g|G|___ ich zwanzig war, habe ich in Porto gewohnt. (quando)|Als|Época única no passado.
+g|G|Ich finde, dass Berlin ___ als Köln ist. (interessant)|interessanter|Comparativo.
+g|G|Wir haben ___ gestern im Park getroffen.|uns|*sich treffen* → *uns*.
+g|G|Wenn du willst, ___ ich dir. (helfen)|helfe|Verbo, vírgula, verbo.
+m|F|Em «…, dass er morgen ___», o verbo:|vai para o fim;fica na posição 2;desaparece|*dass* é subordinante.
+m|G|Que grupo põe o verbo no fim?|weil, dass, ob, wenn;und, aber, denn;deshalb, dann|São os subordinantes.
+m|V|«Stimmt!» é usado para:|concordar;discordar;cantar|= É verdade.
+t|F|Acho que o carro é mais cómodo.|Ich finde, dass das Auto bequemer ist / Ich glaube, dass das Auto bequemer ist / Ich denke, dass das Auto bequemer ist|Comparativo + verbo no fim.
+t|F|Se estiveres doente, fica em casa.|Wenn du krank bist, bleib zu Hause / Bleib zu Hause, wenn du krank bist / Wenn du krank bist, bleibe zu Hause|Imperativo logo após a vírgula.
+t|F|Uma vantagem é que é barato.|Ein Vorteil ist, dass es billig ist|*dass* + verbo no fim.
+@O
+Wohnst du lieber in der Stadt oder auf dem Land? Warum? | Preferes morar na cidade ou no campo? Porquê? | ich wohne lieber … weil … / lieber … weil … / ich wohne lieber … | Ich wohne lieber in der Stadt, weil es dort mehr Arbeit gibt.
+Was ist besser: Auto oder Zug? | O que é melhor: carro ou comboio? | ich finde dass … / der zug ist besser … / das auto ist besser … / ich finde … | Ich finde, dass der Zug besser ist, weil man lesen kann.
+@R Dois irmãos
+Nina und Felix sind Geschwister, aber sehr verschieden. Nina wohnt in Hamburg, weil sie große Städte liebt. Sie geht oft aus und fühlt sich nie allein. Felix ist zwei Jahre jünger als Nina und wohnt lieber auf dem Land. Er sagt, dass die Stadt zu laut und zu teuer ist. Wenn Nina Urlaub hat, besucht sie ihren Bruder. Nach drei Tagen will sie aber wieder nach Hause, weil es ihr zu ruhig ist.
+? Porque mora o Felix no campo? | acha a cidade barulhenta e cara;trabalha lá;a irmã mora lá | *Er sagt, dass die Stadt zu laut und zu teuer ist.*
+? Wer ist älter? | Nina;Felix;Sie sind gleich alt. | *Felix ist zwei Jahre jünger als Nina.*
+? Warum will Nina nach drei Tagen nach Hause? | Es ist ihr zu ruhig.;Sie ist krank.;Felix ist zu laut. | *weil es ihr zu ruhig ist*.
+@S
+- Três posições: 1, 2 ou fim.
+- *weil/dass/ob/wenn/als/bevor* → fim. *deshalb/trotzdem* → logo a seguir.
+- Opinião = *Ich finde, dass…* + *weil…* + *wenn…* + *trotzdem…*

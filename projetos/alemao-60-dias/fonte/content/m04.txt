@@ -1,0 +1,534 @@
+%% 19 | Dizer que não | Negação
+> Escolher entre nicht e kein sem hesitar
+> Colocar nicht no sítio certo
+> Usar outras palavras negativas
+== Duas ferramentas, uma decisão
+Já conheces as duas palavras. Falta decidir depressa. Pergunta: **o que estou a negar?**
+| Nego… | Uso | Exemplo
+| um nome com *ein* ou sem artigo | *kein* | *Ich habe **kein** Auto. Ich trinke **keinen** Kaffee.*
+| um nome com *der/die/das* ou possessivo | *nicht* | *Ich kaufe das Auto **nicht**.*
+| um verbo, adjectivo, advérbio, lugar | *nicht* | *Ich schlafe **nicht**. Er ist **nicht** müde.*
+O português só tem «não», por isso esta escolha não te vem naturalmente. Vai buscá-la à frase positiva: *Ich habe **ein** Auto* → *kein*.
+== Onde se põe o nicht
+Em português, «não» vem antes do verbo. Em alemão **nunca**. Há duas posições:
+- **No fim**, quando negas a frase inteira: *Ich komme heute **nicht**. Ich kenne den Mann **nicht**.*
+- **Antes** daquilo que negas, se for adjectivo, advérbio, lugar ou expressão com preposição: *Das ist **nicht** teuer. Ich wohne **nicht** in Porto. Er kocht **nicht** gern.*
+Com verbo separável, *nicht* vem antes do prefixo: *Ich rufe **nicht** an.*
+Com complemento directo definido, o *nicht* vem depois dele: *Ich kaufe das Buch **nicht**.*
+== Corrigir com sondern
+«Não A, **mas sim** B» pede *sondern*, não *aber*:
+- *Das ist kein Kaffee, **sondern** Tee.* Não é café, mas sim chá.
+Usa *aber* quando as duas coisas são verdade: *Er ist klein, aber schön.*
+== Outras negativas
+*nichts* (nada), *niemand* (ninguém), *nie* (nunca), *nicht mehr* (já não), *noch nicht* (ainda não).
+Em alemão **uma negativa basta**. «Não tenho nada» = *Ich habe **nichts***. Nunca se diz duas vezes «não».
+@V
+nichts | nada | nihhts
+niemand | ninguém | NI-mant
+noch nicht | ainda não | nórr nihht
+nicht mehr | já não | nihht mêa
+sondern | mas sim | ZÓN-dern
+kennen | conhecer | KÉ-nen
+der Tee; die Tees | o chá | tê
+das Bier; die Biere | a cerveja | bia
+der Wein; die Weine | o vinho | vain
+die Milch | o leite | milhh
+kalt | frio | kalt
+warm | quente | varm
+richtig | certo | RIHH-tihh
+falsch | errado | falx
+@E
+Ich trinke keinen Kaffee. | Não bebo café.
+Er kommt heute nicht. | Ele não vem hoje.
+Das ist nicht teuer. | Isso não é caro.
+Ich kenne den Mann nicht. | Não conheço o homem.
+Ich habe nichts. | Não tenho nada.
+Der Tee ist noch nicht kalt. | O chá ainda não está frio.
+Das ist kein Bier, sondern Wein. | Isto não é cerveja, mas sim vinho.
+Sie wohnt nicht mehr in Berlin. | Ela já não mora em Berlim.
+@D Um convidado difícil
+Mia: Möchtest du einen Kaffee? | Queres um café?
+Onkel Karl: Nein, ich trinke keinen Kaffee. | Não, não bebo café.
+Mia: Vielleicht ein Bier? | Talvez uma cerveja?
+Onkel Karl: Nein, ich trinke nicht mehr. | Não, já não bebo.
+Mia: Einen Tee? | Um chá?
+Onkel Karl: Der Tee ist nicht warm, sondern kalt. | O chá não está quente, está é frio.
+Mia: Dann trinkst du nichts! | Então não bebes nada!
+Onkel Karl: Doch! Ein Wasser, bitte. | Bebo, sim! Uma água, por favor.
+@N *Möchtest du…?* (queres…?) é a oferta educada; estudas *möchte* já na próxima aula. *vielleicht* = talvez.
+@X
+Ich nicht komme. => Ich komme nicht. | O *nicht* nunca vem antes do verbo conjugado.
+Ich habe nicht Auto. => Ich habe kein Auto. | Nome sem artigo: *kein*.
+Ich habe nicht nichts. => Ich habe nichts. | Uma só negativa por frase.
+@Q
+g|G|Ich habe ___ Hunger. (negação)|keinen|*der Hunger*, sem artigo, em acusativo: *keinen*.
+g|G|Das Buch ist ___ teuer. (negação)|nicht|Nega-se um adjectivo: *nicht*.
+g|G|Wir haben ___ Milch. (negação)|keine|*die Milch*, sem artigo: *keine*.
+g|G|Ich kenne deinen Bruder ___. (negação)|nicht|Nome com possessivo: *nicht*, no fim.
+g|G|Das ist kein Wein, ___ Bier.|sondern|«Não A, mas sim B»: *sondern*.
+g|V|Ich habe Durst, aber hier ist ___. (nada)|nichts|*nichts* = nada; *nicht* = não.
+m|F|«Não vou hoje.»|Ich komme heute nicht.;Ich nicht komme heute.;Ich komme kein heute.|Nega-se a frase toda: *nicht* no fim.
+m|F|«Não moro no Porto.»|Ich wohne nicht in Porto.;Ich wohne in Porto kein.;Ich nicht wohne in Porto.|*nicht* vem antes da expressão de lugar.
+m|V|«noch nicht» significa:|ainda não;já não;nunca|*noch nicht* = ainda não; *nicht mehr* = já não.
+m|G|«Não conheço ninguém.»|Ich kenne niemand.;Ich kenne nicht niemand.;Ich kenne kein niemand.|Basta uma negativa. Também se diz *niemanden*, mais cuidado.
+t|F|Ela já não trabalha aqui.|Sie arbeitet nicht mehr hier / Sie arbeitet hier nicht mehr|*nicht mehr* = já não.
+t|F|Não bebo cerveja.|Ich trinke kein Bier|*das Bier* sem artigo → *kein*.
+@O
+Trinkst du Kaffee? | Bebes café? | ja ich trinke kaffee / nein ich trinke keinen kaffee / ja gern / ja / nein | Nein, ich trinke keinen Kaffee.
+Wohnst du in Berlin? | Moras em Berlim? | nein ich wohne nicht in berlin / nein ich wohne in … / ja ich wohne in berlin | Nein, ich wohne nicht in Berlin.
+@S
+- *kein*: nomes com *ein* ou sem artigo. *nicht*: tudo o resto.
+- *nicht* no fim (frase toda) ou antes do que se nega.
+- *nicht/kein … sondern…* = não… mas sim…
+- Uma só negativa por frase.
+%% 20 | No café e no restaurante | möchte e pedir
+> Pedir comida e bebida com educação
+> Conjugar möchte
+> Pedir a conta e pagar
+== Porque não dizer «ich will»
+*Ich will einen Kaffee* é gramaticalmente correcto, mas soa a criança birrenta. Para pedir, usa uma destas:
+| Forma | Tom
+| *Ich möchte einen Kaffee, bitte.* | educado, sempre certo
+| *Ich hätte gern einen Kaffee.* | ainda mais cortês
+| *Ich nehme einen Kaffee.* | natural, directo
+| *Einen Kaffee, bitte.* | rápido, ao balcão
+Todas pedem **acusativo**: *einen Kaffee, eine Suppe, ein Wasser*. Mesmo na forma curta! Diz-se *Einen Kaffee, bitte*, porque o «eu queria» está subentendido.
+== möchte: «queria»
+Vem do verbo *mögen* e corresponde ao nosso «queria» ou «gostaria».
+| Pronome | möchte
+| *ich* | *möchte*
+| *du* | *möchtest*
+| *er / sie* | *möchte*
+| *wir* | *möchten*
+| *ihr* | *möchtet*
+| *sie / Sie* | *möchten*
+Repara: *ich* e *er* são **iguais**, sem *-t*. Isto vai repetir-se em todos os verbos modais.
+== möchte + outro verbo
+Quando há segundo verbo, ele vai em infinitivo para o **fim** da frase:
+- *Ich möchte **bezahlen**.* Queria pagar.
+- *Wir möchten einen Tisch **reservieren**.* Queríamos reservar uma mesa.
+É outra vez o «parêntesis»: verbo conjugado na posição 2, o outro no fim.
+== No restaurante, passo a passo
+- Entrar: *Haben Sie einen Tisch für zwei Personen?* (*für* pede sempre acusativo.)
+- Pedir a carta: *Die Speisekarte, bitte.*
+- Perguntar: *Was empfehlen Sie?* (O que recomenda?)
+- Conta: *Die Rechnung, bitte* ou *Zahlen, bitte!*
+- O empregado pergunta: *Zusammen oder getrennt?* (Tudo junto ou separado?) Pagar cada um a sua parte é normalíssimo.
+== A gorjeta
+Costuma arredondar-se cerca de 5 a 10%, dizendo o total ao pagar. A conta é 18,20 €: dás uma nota e dizes *Zwanzig, bitte*. Ou *Stimmt so!* («está certo assim», fique com o troco).
+@V
+die Speisekarte; die Speisekarten | a ementa | XPAI-ze-kar-te
+die Rechnung; die Rechnungen | a conta | RÉHH-nung
+die Suppe; die Suppen | a sopa | ZU-pe
+der Salat; die Salate | a salada | za-LAT
+das Brot; die Brote | o pão | brot
+das Brötchen; die Brötchen | o pãozinho | BRÖT-hhen
+der Kuchen; die Kuchen | o bolo | KU-rren
+die Pommes | as batatas fritas | PÓ-mes
+bestellen | pedir / encomendar | be-XTÉ-len
+reservieren | reservar | re-zer-VI-ren
+lecker | delicioso | LÉ-ka
+für | para | füa
+ohne | sem | Ô-ne
+mit | com | mit
+@E
+Ich möchte einen Kaffee, bitte. | Queria um café, por favor.
+Ich hätte gern eine Suppe. | Queria uma sopa, se faz favor.
+Haben Sie einen Tisch für zwei Personen? | Tem uma mesa para duas pessoas?
+Die Rechnung, bitte! | A conta, por favor!
+Wir möchten bezahlen. | Queríamos pagar.
+Was möchten Sie trinken? | O que deseja beber?
+Der Kuchen ist sehr lecker. | O bolo está delicioso.
+Einen Salat ohne Fleisch, bitte. | Uma salada sem carne, por favor.
+@D No restaurante
+Kellner: Guten Abend! Was möchten Sie trinken? | Boa noite! O que desejam beber?
+Marta: Ich hätte gern ein Wasser. | Eu queria uma água.
+Jonas: Und ich nehme ein Bier. | E eu tomo uma cerveja.
+Kellner: Und zu essen? | E para comer?
+Marta: Ich möchte den Fisch mit Salat, bitte. | Queria o peixe com salada, por favor.
+Jonas: Für mich die Suppe. Zahlen wir zusammen? | Para mim a sopa. Pagamos juntos?
+Marta: Nein, getrennt! | Não, separado!
+Jonas: Die Rechnung, bitte! | A conta, por favor!
+@N *zu essen / zu trinken* = para comer / beber. *für mich*: depois de *für*, *ich* passa a *mich* (acusativo).
+@X
+Ein Kaffee, bitte. => Einen Kaffee, bitte. | O café é o que recebes: acusativo. (Na rua ouvirás ambos.)
+Er möchtet Tee. => Er möchte Tee. | *er möchte*, sem *-t*.
+Ich möchte bezahlen die Suppe. => Ich möchte die Suppe bezahlen. | O infinitivo é a última palavra.
+@Q
+g|C|Ich ___ einen Tee, bitte. (möchte)|möchte / moechte|*ich möchte*.
+g|C|Was ___ du essen? (möchte)|möchtest / moechtest|*du* → *-st*.
+g|C|Mein Bruder ___ bezahlen. (möchte)|möchte / moechte|*er* é igual a *ich*: sem *-t*.
+g|A|___ Kaffee, bitte! (um)|Einen|Acusativo, porque se subentende «eu queria».
+g|A|Ich hätte gern ___ Suppe. (uma)|eine|*die Suppe*: feminino não muda.
+g|G|Das Wasser ist für ___ Kind. (meu)|mein|*für* pede acusativo, mas o neutro não muda.
+m|V|O empregado pergunta «Zusammen oder getrennt?». Quer saber:|se pagam juntos ou separados;se a comida é junta;se querem sobremesa|*getrennt* = separado.
+m|V|Dizes «Stimmt so!». O empregado:|fica com o troco;traz a ementa;volta a fazer a conta|É a forma de deixar gorjeta.
+m|G|Qual é o pedido mais educado?|Ich hätte gern ein Wasser.;Ich will ein Wasser.;Gib Wasser!|*hätte gern* e *möchte* são corteses; *will* é brusco.
+m|F|«Queria reservar uma mesa.»|Ich möchte einen Tisch reservieren.;Ich möchte reservieren einen Tisch.;Ich reservieren möchte einen Tisch.|Infinitivo no fim.
+t|F|A conta, por favor.|Die Rechnung, bitte / Die Rechnung bitte / Zahlen, bitte|Também serve *Zahlen, bitte!*
+t|F|Queria uma salada sem peixe.|Ich möchte einen Salat ohne Fisch / Ich hätte gern einen Salat ohne Fisch|*der Salat* → *einen Salat*.
+t|F|Tem uma mesa para três pessoas?|Haben Sie einen Tisch für drei Personen|Formal: *Haben Sie*.
+@O
+Was möchten Sie trinken? | O que deseja beber? | ich möchte … / ich hätte gern … / ich nehme … / … bitte | Ich möchte ein Wasser, bitte.
+Was möchten Sie essen? | O que deseja comer? | ich möchte … / ich hätte gern … / ich nehme … / … bitte | Ich nehme den Fisch.
+Zusammen oder getrennt? | Juntos ou separado? | zusammen bitte / getrennt bitte / zusammen / getrennt | Getrennt, bitte.
+@S
+- *Ich möchte / Ich hätte gern / Ich nehme* + acusativo.
+- *möchte*: *ich* e *er* iguais; segundo verbo no fim.
+- *für* e *ohne* pedem acusativo.
+- *Die Rechnung, bitte. — Zusammen oder getrennt?*
+%% 21 | No supermercado | Quantidades e es gibt
+> Pedir quantidades
+> Usar es gibt e welch-
+> Perceber embalagens e secções
+== Quantidades sem «de»
+O português diz «um quilo **de** maçãs». O alemão não liga com nada: *ein Kilo Äpfel*, *eine Flasche Wasser*, *zwei Liter Milch*.
+| Medida | Exemplo
+| *das Kilo* | *zwei Kilo Kartoffeln*
+| *das Gramm* | *200 Gramm Käse*
+| *der Liter* | *ein Liter Milch*
+| *die Flasche* (garrafa) | *drei Flaschen Bier*
+| *die Packung* (pacote) | *eine Packung Reis*
+| *die Dose* (lata) | *zwei Dosen Tomaten*
+| *das Stück* (pedaço, unidade) | *ein Stück Kuchen*
+*Kilo, Gramm, Liter, Stück* não mudam no plural depois de um número. *Flasche, Packung, Dose* mudam, por serem femininos.
+== es gibt: há
+Para dizer que algo existe usa-se *es gibt* + **acusativo**. É invariável, tal como o nosso «há»:
+- *Hier gibt es **einen** Supermarkt.* Aqui há um supermercado.
+- *Gibt es noch Brot?* Ainda há pão?
+- *Es gibt **keinen** Käse mehr.* Já não há queijo.
+À letra é «isso dá». Repara na inversão: *Hier **gibt es***.
+== welch-: qual
+Escolher entre várias coisas: *welcher, welche, welches*, com a última letra do artigo definido:
+| | Nominativo | Acusativo
+| *der* | *welcher Käse?* | *welchen Käse?*
+| *die* | *welche Milch?* | *welche Milch?*
+| *das* | *welches Brot?* | *welches Brot?*
+O truque: *de**r** → welche**r***, *de**n** → welche**n***, *da**s** → welche**s***.
+== viel ou viele
+- Com o que **não se conta**: *viel Wasser, viel Geld, wenig Zeit*.
+- Com o que **se conta**: *viele Äpfel, wenige Leute*.
+Igual ao inglês «much / many». Pergunta: *Wie viel Milch? Wie viele Eier?*
+== Vida real
+Muitas garrafas têm *Pfand*: pagas um depósito (muitas vezes 25 cêntimos) e recebe-lo de volta na máquina. Ao domingo quase todos os supermercados estão fechados.
+@V
+der Supermarkt; die Supermärkte | o supermercado | ZU-pa-markt
+der Käse; die Käse | o queijo | KÉ-ze
+das Ei; die Eier | o ovo | ai
+die Kartoffel; die Kartoffeln | a batata | kar-TÓ-fel
+die Tomate; die Tomaten | o tomate | to-MA-te
+das Obst | a fruta | opst
+das Gemüse | os legumes | gue-MÜ-ze
+der Reis | o arroz | raiss
+die Flasche; die Flaschen | a garrafa | FLA-xe
+die Packung; die Packungen | o pacote | PA-kung
+das Stück; die Stücke | o pedaço / a unidade | xtük
+es gibt | há | éss guipt
+viel | muito | fil
+wenig | pouco | VÊ-nihh
+geschlossen | fechado | gue-XLÓ-ssen
+@E
+Ich brauche ein Kilo Kartoffeln. | Preciso de um quilo de batatas.
+Gibt es noch Milch? | Ainda há leite?
+Es gibt keinen Käse mehr. | Já não há queijo.
+Welchen Wein möchten Sie? | Qual vinho deseja?
+Ein Stück Kuchen, bitte. | Uma fatia de bolo, por favor.
+Wir haben nicht viel Zeit. | Não temos muito tempo.
+Am Sonntag ist der Supermarkt geschlossen. | Ao domingo o supermercado está fechado.
+Wie viele Eier brauchst du? | De quantos ovos precisas?
+@D A lista de compras
+Anna: Was brauchen wir? | De que é que precisamos?
+Rui: Zwei Kilo Kartoffeln, Eier und eine Flasche Wein. | Dois quilos de batatas, ovos e uma garrafa de vinho.
+Anna: Wie viele Eier? | Quantos ovos?
+Rui: Zehn. Und gibt es noch Käse? | Dez. E ainda há queijo?
+Anna: Nein, es gibt keinen Käse mehr. Welchen möchtest du? | Não, já não há queijo. Qual queres?
+Rui: Den Käse aus Portugal natürlich! | O queijo de Portugal, claro!
+Anna: Der ist hier zu teuer. | Esse aqui é demasiado caro.
+@N *natürlich* = claro. *Der ist zu teuer*: o artigo sozinho pode substituir o nome, como «esse».
+@X
+ein Kilo von Äpfeln => ein Kilo Äpfel | Sem «de».
+Es gibt ein Supermarkt. => Es gibt einen Supermarkt. | *es gibt* pede acusativo.
+Ich habe viele Geld. => Ich habe viel Geld. | Dinheiro não se conta: *viel*.
+@Q
+g|G|Hier gibt ___ einen Supermarkt.|es|A expressão é *es gibt*; com inversão, *gibt es*.
+g|A|Es gibt ___ Käse mehr. (negação)|keinen|*der Käse* no acusativo: *keinen*.
+g|G|___ Brot möchten Sie? (qual)|Welches|*das Brot* → *welches*.
+g|G|___ Salat nimmst du? (qual)|Welchen|*der Salat*, complemento directo → *welchen*.
+g|G|Wir haben ___ Zeit. (pouco)|wenig|Não se conta: *wenig*, sem terminação.
+g|G|Wie ___ Äpfel möchten Sie?|viele|Maçãs contam-se: *viele*.
+g|V|zwei ___ Wasser (garrafas)|Flaschen|Feminino: o plural usa-se mesmo depois do número.
+m|F|«um quilo de tomates»|ein Kilo Tomaten;ein Kilo von Tomaten;ein Kilos Tomate|Sem preposição; o produto vai no plural.
+m|V|O «Pfand» é:|o depósito da garrafa;o saco de plástico;o desconto|Recebe-lo de volta ao devolver a garrafa.
+m|V|«geschlossen» numa porta quer dizer:|fechado;aberto;empurre|O contrário é *geöffnet* ou *offen*.
+t|F|Ainda há pão?|Gibt es noch Brot|Pergunta: verbo na posição 1.
+t|F|Preciso de uma garrafa de leite.|Ich brauche eine Flasche Milch|*brauchen* + acusativo, sem «de».
+t|F|Há aqui muitas pessoas.|Hier gibt es viele Leute / Es gibt hier viele Leute / Hier sind viele Leute / Es sind viele Leute hier / Hier sind viele Menschen / Hier gibt es viele Menschen|*viele* com o que se conta.
+@O
+Was brauchst du? | De que precisas? | ich brauche … | Ich brauche zwei Kilo Kartoffeln.
+Gibt es in Leiria einen Supermarkt? | Há um supermercado em Leiria? | ja es gibt einen supermarkt / ja in leiria gibt es … / ja es gibt … / ja | Ja, es gibt viele Supermärkte.
+@S
+- Quantidade + produto, sem «de».
+- *es gibt* + acusativo = há.
+- *welcher/welche/welches/welchen* segue o artigo definido.
+- *viel/wenig* (não se conta), *viele/wenige* (conta-se).
+%% 22 | Poder, ter de, querer | Modais I
+> Conjugar können, müssen e wollen
+> Montar frases com dois verbos
+> Dizer o que sabes, tens de e queres fazer
+== O que é um verbo modal
+É um verbo que **dá uma atitude a outro**: posso ir, tenho de ir, quero ir. O verbo principal fica em infinitivo e vai para o **fim**:
+| 1 | 2 (modal) | Meio | Fim (infinitivo)
+| *Ich* | *kann* | *gut Deutsch* | *sprechen.*
+| *Heute* | *muss* | *er bis acht* | *arbeiten.*
+| *Wir* | *wollen* | *einen Film* | *sehen.*
+Em português o segundo verbo vem logo: «quero **ver** um filme». Em alemão esperas pelo fim: «quero um filme **ver**».
+== A conjugação
+| Pronome | können | müssen | wollen
+| *ich* | *kann* | *muss* | *will*
+| *du* | *kannst* | *musst* | *willst*
+| *er / sie* | *kann* | *muss* | *will*
+| *wir* | *können* | *müssen* | *wollen*
+| *ihr* | *könnt* | *müsst* | *wollt*
+| *sie / Sie* | *können* | *müssen* | *wollen*
+Dois padrões: **a vogal muda em todo o singular** e **ich = er**, sem terminação. No plural são regulares.
+== O que significam
+- **können**: ser capaz, saber fazer, poder. *Ich kann schwimmen* = **sei** nadar. *Kann ich bezahlen?* = posso pagar?
+- **müssen**: ter de, por obrigação ou necessidade. *Ich muss gehen.*
+- **wollen**: querer, vontade firme. *Ich will Deutsch lernen.*
+Duas confusões a evitar:
+- «Saber» um facto é *wissen*; «saber fazer» é *können*.
+- *will* parece o futuro inglês, mas **não é**: *Ich will* = eu quero.
+== nicht müssen
+*Du musst nicht kommen* = **não precisas** de vir. Não é proibição! O inglês «must not» engana. Para proibir usa-se *nicht dürfen* (aula seguinte).
+== Com verbos separáveis
+No infinitivo, o verbo volta a juntar-se: *Ich muss um sechs **aufstehen**.*
+== Sem segundo verbo
+Quando é óbvio, omite-se: *Ich kann Deutsch. Ich muss nach Hause.*
+@V
+können | poder / saber fazer | KÖ-nen
+müssen | ter de | MÜ-ssen
+wollen | querer | VÓ-len
+schwimmen | nadar | XVI-men
+helfen | ajudar | HÉL-fen
+fragen | perguntar | FRA-guen
+antworten | responder | ANT-vór-ten
+warten | esperar | VAR-ten
+tanzen | dançar | TAN-tsen
+Auto fahren | conduzir | AU-to FA-ren
+vielleicht | talvez | fi-LAIHHT
+unbedingt | sem falta / absolutamente | UN-be-dingt
+@E
+Ich kann ein bisschen Deutsch sprechen. | Sei falar um pouco de alemão.
+Kannst du schwimmen? | Sabes nadar?
+Er muss heute lange arbeiten. | Ele tem de trabalhar até tarde hoje.
+Wir wollen am Samstag tanzen gehen. | Queremos ir dançar no sábado.
+Ich muss um sechs aufstehen. | Tenho de me levantar às seis.
+Du musst nicht warten. | Não precisas de esperar.
+Können Sie das noch einmal sagen? | Pode dizer isso outra vez?
+Sie will Portugiesisch lernen. | Ela quer aprender português.
+@D Ninguém pode
+Tom: Wollen wir heute Abend kochen? | Vamos cozinhar hoje à noite?
+Lea: Ich kann heute nicht. Ich muss lernen. | Hoje não posso. Tenho de estudar.
+Tom: Und morgen? | E amanhã?
+Lea: Morgen muss ich arbeiten. Kannst du am Freitag? | Amanhã tenho de trabalhar. Podes na sexta?
+Tom: Am Freitag will ich schlafen! | Na sexta quero é dormir!
+Lea: Kannst du eigentlich kochen? | Tu sabes mesmo cozinhar?
+Tom: Na ja… ich kann Pommes machen. | Bom… sei fazer batatas fritas.
+@N *Wollen wir…?* = «Vamos…?», a forma mais natural de propor um plano. *eigentlich* = na verdade, afinal. *na ja* = bem, pois…
+@X
+Er kannt schwimmen. => Er kann schwimmen. | *er* é igual a *ich*, sem *-t*.
+Ich muss arbeiten heute. => Ich muss heute arbeiten. | Infinitivo no fim.
+Ich weiß schwimmen. => Ich kann schwimmen. | «Saber fazer» = *können*.
+@Q
+g|C|Er ___ gut kochen. (können)|kann|Singular muda a vogal, e *er* não leva *-t*.
+g|C|Du ___ jetzt schlafen. (müssen)|musst|*du musst*.
+g|C|Ich ___ Deutsch lernen. (wollen)|will|*ich will* = quero.
+g|C|Ihr ___ hier warten. (können)|könnt / koennt|Plural regular: *könnt*.
+g|C|Wir ___ nach Hause. (müssen)|müssen / muessen|*wir* igual ao infinitivo. O «ir» fica subentendido.
+m|F|«Tenho de trabalhar hoje.»|Ich muss heute arbeiten.;Ich muss arbeiten heute.;Ich arbeiten muss heute.|Modal na 2, infinitivo no fim.
+m|G|«Du musst nicht kommen.» quer dizer:|Não precisas de vir.;Não podes vir.;Não deves vir.|*nicht müssen* tira a obrigação; não proíbe.
+m|G|«Ela sabe conduzir.»|Sie kann Auto fahren.;Sie weiß Auto fahren.;Sie kennt Auto fahren.|Capacidade = *können*.
+m|G|«Ich will gehen» traduz-se por:|Quero ir.;Irei.;Posso ir.|Não confundir com o futuro inglês.
+m|G|«Wollen wir ausgehen?»|Vamos sair?;Temos de sair?;Saímos sempre?|*Wollen wir…?* é uma proposta.
+t|F|Pode ajudar? (formal)|Können Sie helfen / Können Sie mir helfen|Pergunta: modal na posição 1.
+t|F|Amanhã tenho de me levantar cedo.|Morgen muss ich früh aufstehen / Ich muss morgen früh aufstehen|No infinitivo o verbo separável fica junto.
+t|F|Não sei nadar.|Ich kann nicht schwimmen|*nicht* antes do infinitivo.
+@O
+Was kannst du gut machen? | O que sabes fazer bem? | ich kann gut … / ich kann … | Ich kann gut kochen.
+Musst du morgen arbeiten? | Tens de trabalhar amanhã? | ja ich muss morgen arbeiten / nein ich muss morgen nicht arbeiten / ja ich muss … / nein ich muss nicht … / ja / nein | Ja, ich muss morgen arbeiten.
+@S
+- Modal na posição 2, infinitivo no fim.
+- Singular muda a vogal; *ich = er*, sem terminação.
+- *können* = poder/saber fazer; *müssen* = ter de; *wollen* = querer.
+- *nicht müssen* = não ser preciso.
+%% 23 | Posso? Devo? Gosto? | Modais II
+> Conjugar dürfen, sollen e mögen
+> Pedir e recusar autorização
+> Dar recados e conselhos
+== dürfen: ter autorização
+| Pronome | dürfen | sollen | mögen
+| *ich* | *darf* | *soll* | *mag*
+| *du* | *darfst* | *sollst* | *magst*
+| *er / sie* | *darf* | *soll* | *mag*
+| *wir* | *dürfen* | *sollen* | *mögen*
+| *ihr* | *dürft* | *sollt* | *mögt*
+| *sie / Sie* | *dürfen* | *sollen* | *mögen*
+*sollen* é o único cuja vogal não muda.
+*dürfen* é «ter licença para»:
+- *Darf ich hier rauchen?* Posso (é permitido) fumar aqui?
+- *Hier **darf** man **nicht** parken.* Aqui é proibido estacionar.
+Compara: *Ich **kann** nicht schwimmen* (não sei) — *Ich **darf** nicht schwimmen* (não me deixam).
+== As três negações que mudam tudo
+| Alemão | Português
+| *Du musst nicht…* | Não precisas de…
+| *Du darfst nicht…* | Não podes (é proibido)…
+| *Du sollst nicht…* | Não deves (alguém disse-te)…
+== sollen: a vontade de outra pessoa
+*sollen* transmite uma ordem, um recado ou um conselho **de outrem**:
+- *Der Arzt sagt, ich **soll** viel trinken.* O médico diz que devo beber muita água.
+- *Ich **soll** dich fragen…* Pediram-me para te perguntar…
+E nas ofertas: *Soll ich helfen?* Queres que eu ajude?
+Diferença face a *müssen*: em *müssen* não há alternativa; em *sollen* há alguém que o quer.
+== mögen: gostar de coisas e pessoas
+*mögen* usa-se quase sempre **sem segundo verbo**, com um nome em acusativo:
+- *Ich **mag** Kaffee. Ich mag dich.* Gosto de café. Gosto de ti.
+Para acções usa *gern* (aula 14): *Ich koche **gern***.
+| Gostar de… | Usa
+| coisa ou pessoa | *Ich mag Fisch.*
+| fazer algo | *Ich schwimme gern.*
+E *möchte* é o «queria» do mesmo verbo.
+== man: a gente, se
+As proibições usam *man*: *Man darf hier nicht essen.* = Não se pode comer aqui. *man* conjuga-se como *er*.
+@V
+dürfen | ter licença para / poder | DÜR-fen
+sollen | dever (por indicação) | ZÓ-len
+mögen | gostar de | MÖ-guen
+rauchen | fumar | RAU-rren
+parken | estacionar | PAR-ken
+man | a gente / se | man
+sagen | dizer | ZA-guen
+öffnen | abrir | ÖF-nen
+schließen | fechar | XLI-ssen
+verboten | proibido | fea-BÔ-ten
+erlaubt | permitido | êa-LAUPT
+laut | alto (som) / barulhento | laut
+leise | baixinho | LAI-ze
+die Schokolade; die Schokoladen | o chocolate | xo-ko-LA-de
+@E
+Darf ich das Fenster öffnen? | Posso abrir a janela?
+Hier darf man nicht rauchen. | Aqui não se pode fumar.
+Ich soll mehr schlafen. | Devo dormir mais (disseram-me).
+Soll ich dich anrufen? | Queres que eu te telefone?
+Ich mag Schokolade. | Gosto de chocolate.
+Magst du Hunde? | Gostas de cães?
+Du darfst hier nicht parken. | Não podes estacionar aqui.
+@D Regras da casa
+Vermieterin: So, das ist Ihr Zimmer. Hier darf man nicht rauchen. | Então, este é o seu quarto. Aqui não se pode fumar.
+Rui: Kein Problem, ich rauche nicht. Darf ich hier kochen? | Não há problema, não fumo. Posso cozinhar aqui?
+Vermieterin: Ja, natürlich. Aber abends sollen Sie leise sein. | Sim, claro. Mas à noite deve fazer pouco barulho.
+Rui: Und darf ich einen Hund haben? | E posso ter um cão?
+Vermieterin: Nein, Hunde sind verboten. Mögen Sie Katzen? | Não, os cães são proibidos. Gosta de gatos?
+Rui: Ja… warum? | Gosto… porquê?
+Vermieterin: Ich habe fünf. | Tenho cinco.
+@N *die Vermieterin* = senhoria. *warum* = porquê. *So,…* no início é um «Bem,…». Em muitos prédios há *Ruhezeit* (horas de silêncio), em regra a partir das 22h.
+@X
+Du musst nicht rauchen hier. (proibição) => Du darfst hier nicht rauchen. | *nicht müssen* só diz que não é preciso.
+Ich mag Kaffee trinken. => Ich trinke gern Kaffee. | Para acções, o mais natural é verbo + *gern*. *Ich mag schwimmen* também se ouve.
+Ich darfe gehen. => Ich darf gehen. | Sem terminação.
+@Q
+g|C|___ ich hier parken? (dürfen)|Darf|*ich darf*, vogal *a*.
+g|C|Du ___ viel Wasser trinken. (sollen)|sollst|*sollen* não muda a vogal.
+g|C|Er ___ keinen Fisch. (mögen)|mag|*er mag* = *ich mag*.
+g|C|Hier ___ man nicht laut sein. (dürfen)|darf|*man* conjuga-se como *er*.
+g|C|___ ihr Schokolade? (mögen)|Mögt / Moegt|Plural: *ihr mögt*.
+m|G|«Aqui é proibido fumar.»|Hier darf man nicht rauchen.;Hier muss man nicht rauchen.;Hier kann man rauchen.|Proibição = *nicht dürfen*.
+m|G|«Der Arzt sagt, ich soll schlafen.» Quem quer que eu durma?|o médico;eu;ninguém|*sollen* transmite a vontade de outra pessoa.
+m|G|«Gosto de cozinhar.»|Ich koche gern.;Ich gern koche.;Ich möchte kochen.|Acção → verbo + *gern*. *Ich möchte kochen* é «queria cozinhar».
+m|G|«Soll ich helfen?» é:|uma oferta de ajuda;uma ordem;uma proibição|«Queres que ajude?»
+m|G|«Ich darf nicht schwimmen.»|Não me deixam nadar.;Não sei nadar.;Não preciso de nadar.|*dürfen* = autorização. Não saber = *nicht können*.
+t|F|Posso fechar a janela?|Darf ich das Fenster schließen / Darf ich das Fenster schliessen / Kann ich das Fenster schließen / Darf ich das Fenster zumachen / Kann ich das Fenster zumachen|*darf* é o mais educado para pedir licença.
+t|F|Gosto do teu irmão.|Ich mag deinen Bruder|Pessoa → *mögen* + acusativo.
+t|F|Não podes estacionar aqui.|Du darfst hier nicht parken|Proibição: *nicht dürfen*.
+@O
+Was magst du? | De que gostas? | ich mag … | Ich mag Schokolade.
+Darf man hier rauchen? | Pode-se fumar aqui? | nein hier darf man nicht rauchen / nein man darf hier nicht rauchen / ja man darf hier rauchen / nein / ja | Nein, hier darf man nicht rauchen.
+@S
+- *dürfen* = autorização; *sollen* = vontade de outrem; *mögen* = gostar de coisas/pessoas.
+- *nicht dürfen* proíbe; *nicht müssen* dispensa.
+- Gostar de fazer = verbo + *gern*.
+%% 24 | Revisão: comer, comprar, combinar | Revisão do módulo 4 | R
+> Resolver uma ida ao restaurante e ao supermercado do princípio ao fim
+> Escolher o modal certo
+> Avaliar o módulo 4
+== Os seis modais e möchte num relance
+| Verbo | ich / er | Ideia
+| *können* | *kann* | capacidade, possibilidade
+| *müssen* | *muss* | obrigação
+| *wollen* | *will* | vontade firme
+| *dürfen* | *darf* | autorização
+| *sollen* | *soll* | vontade de outrem
+| *mögen* | *mag* | gostar
+| (*mögen*) | *möchte* | queria, educado
+Todos: *ich = er*, sem *-t*; infinitivo no fim.
+== nicht, kein e os modais
+A negação segue as regras de sempre: *Ich möchte **kein** Fleisch essen. Ich kann heute **nicht** kommen.*
+== Um convite completo
+| Passo | Frase
+| propor | *Wollen wir am Samstag essen gehen?*
+| aceitar | *Gern! / Gute Idee!*
+| recusar | *Leider kann ich nicht. Ich muss arbeiten.*
+| alternativa | *Vielleicht am Sonntag?*
+| fechar | *Super, bis dann!*
+Ao recusar, os alemães dizem o motivo directamente. Não é má educação: é clareza.
+@V
+die Einladung; die Einladungen | o convite | AIN-la-dung
+einladen | convidar | AIN-la-den
+die Party; die Partys | a festa | PÁR-ti
+mitbringen | trazer (consigo) | MIT-brin-guen
+der Gast; die Gäste | o convidado | gast
+gute Idee | boa ideia | GU-te i-DÊ
+satt | cheio (de comida) | zat
+@E
+Ich möchte dich zum Essen einladen. | Queria convidar-te para jantar.
+Was soll ich mitbringen? | O que devo levar?
+Leider kann ich nicht kommen. | Infelizmente não posso ir.
+Danke, ich bin satt. | Obrigado, estou cheio.
+Wir müssen noch Getränke kaufen. | Ainda temos de comprar bebidas.
+Mein Freund isst kein Fleisch. | O meu amigo não come carne.
+@D O jantar de sábado
+Mia: Ich mache am Samstag eine Party. Kannst du kommen? | No sábado dou uma festa. Podes vir?
+Ben: Gern! Was soll ich mitbringen? | Com todo o gosto! O que devo levar?
+Mia: Vielleicht einen Salat. Aber ohne Fleisch, Lea isst kein Fleisch. | Talvez uma salada. Mas sem carne, a Lea não come carne.
+Ben: Okay. Und darf ich meine Schwester mitbringen? | Está bem. E posso levar a minha irmã?
+Mia: Natürlich! Wie viele Gäste sind wir dann? | Claro! Quantos convidados somos então?
+Ben: Zwölf. Dann müssen wir mehr Bier kaufen! | Doze. Então temos de comprar mais cerveja!
+@N *eine Party machen* = dar uma festa. *mehr* = mais (quantidade).
+@X
+Ich kann kommen nicht. => Ich kann nicht kommen. | *nicht* antes do infinitivo.
+Ich möchte nicht Fleisch. => Ich möchte kein Fleisch. | Nome sem artigo: *kein*.
+@Q
+g|C|Lea ___ kein Fleisch essen. (dürfen)|darf|*sie darf*.
+g|C|___ du mir helfen? (können)|Kannst|*du kannst*; na pergunta abre a frase.
+g|G|Ich möchte ___ Wein, danke. (negação)|keinen|*der Wein*, acusativo: *keinen*.
+g|G|Haben Sie einen Tisch ___ vier Personen?|für / fuer|«Para quatro pessoas» = *für*.
+g|G|___ Wein möchtest du? (qual)|Welchen|Masculino, acusativo.
+g|G|Es gibt ___ Supermarkt hier. (um)|einen|*es gibt* + acusativo.
+m|G|A tua chefe pediu que esperes. Dizes a um colega:|Ich soll warten.;Ich darf warten.;Ich mag warten.|A vontade é de outra pessoa: *sollen*.
+m|V|Já não queres comer mais. Dizes:|Danke, ich bin satt.;Danke, ich bin voll.;Danke, ich habe satt.|*satt sein* = estar cheio. *Ich bin voll* pode soar a «estou bêbedo».
+m|V|«Zahlen, bitte!» diz-se para:|pedir a conta;pedir números;reservar|*zahlen* = pagar.
+m|G|«Não precisas de trazer nada.»|Du musst nichts mitbringen.;Du darfst nichts mitbringen.;Du kannst nicht mitbringen.|Dispensa = *nicht müssen*; *nichts* = nada.
+t|F|O que devo levar?|Was soll ich mitbringen|*sollen*: pede-se a vontade do outro.
+t|F|Infelizmente tenho de trabalhar.|Leider muss ich arbeiten / Ich muss leider arbeiten|Inversão depois de *leider*.
+t|F|Queria duas garrafas de água.|Ich möchte zwei Flaschen Wasser / Ich hätte gern zwei Flaschen Wasser|Sem «de»; *Flaschen* no plural.
+@O
+Wollen wir am Samstag essen gehen? | Vamos jantar fora no sábado? | gern / ja gern / gute idee / leider kann ich nicht … / ja … / nein … | Leider kann ich nicht. Ich muss arbeiten.
+Was möchtest du trinken? | O que queres beber? | ich möchte … / ich hätte gern … / ich nehme … / … bitte | Ich möchte einen Tee.
+@R Uma mensagem da Mia
+Hallo Rui! Ich mache am Samstag um acht eine Party. Kannst du kommen? Du musst nichts mitbringen, es gibt viel Essen. Du darfst gern deine Freundin mitbringen! Leider kann man hier nicht gut parken, also kommt bitte zu Fuß. Bis Samstag! Mia
+? Muss Rui etwas mitbringen? | Nein, er muss nichts mitbringen.;Ja, einen Salat.;Ja, Bier. | *Du musst nichts mitbringen* = não precisas de trazer nada.
+? Porque devem vir a pé? | é difícil estacionar;a casa é perto;há cerveja | *Man kann hier nicht gut parken.* *zu Fuß* = a pé.
+? Wann ist die Party? | am Samstag um acht;am Sonntag um acht;am Samstag um zehn | *am Samstag um acht*.
+@S
+- Escolhe o modal pela ideia, não pela tradução: «poder» pode ser *können* ou *dürfen*.
+- Recusar: *Leider kann ich nicht. Ich muss…*
+- Em qualquer pedido: *möchte / hätte gern* + acusativo.

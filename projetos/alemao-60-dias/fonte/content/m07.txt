@@ -1,0 +1,529 @@
+%% 37 | O que fizeste? | Perfekt com haben
+> Formar o passado conversacional
+> Construir o particípio dos verbos regulares
+> Perguntar e contar o que se fez
+== O passado da conversa
+Para contar o que se fez, o alemão falado usa o **Perfekt**. Parece o nosso «tenho feito», mas **significa «fiz»**: *Ich habe gekocht* = cozinhei. Esquece a tradução palavra a palavra.
+Constrói-se com duas peças:
+| 1 | 2 (haben) | Meio | Fim (particípio)
+| *Ich* | *habe* | *gestern eine Suppe* | *gekocht.*
+| *Gestern* | *haben* | *wir viel* | *gelernt.*
+| *Was* | *hast* | *du am Samstag* | *gemacht?*
+| — | *Hast* | *du das Buch* | *gekauft?*
+Outra vez o parêntesis: *haben* na posição 2, particípio **no fim**.
+== O particípio dos verbos regulares
+**ge- + raiz + -t**
+| Infinitivo | Particípio
+| *machen* | ***ge**mach**t***
+| *kaufen* | ***ge**kauf**t***
+| *lernen* | ***ge**lern**t***
+| *spielen* | ***ge**spiel**t***
+| *arbeiten* | ***ge**arbeit**et*** (raiz em *-t*: *-et*)
+| *warten* | ***ge**wart**et***
+O particípio **nunca muda**: nem género, nem número, nem pessoa.
+== haben faz o trabalho das pessoas
+Só *haben* se conjuga: *ich habe, du hast, er hat, wir haben, ihr habt, sie haben* + *gemacht*. Sabes conjugar *haben* desde a aula 11: já sabes o Perfekt de centenas de verbos.
+== nicht e outras palavras
+O *nicht* vem antes do particípio: *Ich habe heute **nicht** gearbeitet.*
+Tempo antes de lugar, como sempre: *Ich habe gestern in Leiria gearbeitet.*
+== E war, hatte?
+Continuam a usar-se para *sein* e *haben*. Uma narrativa normal mistura os dois: *Ich **war** zu Hause und **habe** Deutsch **gelernt**.*
+@V
+hat gemacht | fez | hat gue-MARRT
+hat gekauft | comprou | hat gue-KAUFT
+hat gelernt | aprendeu / estudou | hat gue-LÉRNT
+hat gearbeitet | trabalhou | hat gue-AR-bai-tet
+hat gewartet | esperou | hat gue-VAR-tet
+putzen | limpar | PU-tsen
+reden | falar / conversar | RÊ-den
+lachen | rir | LA-rren
+gerade | agora mesmo / há pouco | gue-RA-de
+den ganzen Tag | o dia todo | dên GAN-tsen tak
+das Spiel; die Spiele | o jogo | xpil
+der Fußball; die Fußbälle | o futebol / a bola | FUSS-bal
+die Hausaufgabe; die Hausaufgaben | o trabalho de casa | HAUSS-auf-ga-be
+@E
+Was hast du gestern gemacht? | O que fizeste ontem?
+Ich habe den ganzen Tag gearbeitet. | Trabalhei o dia todo.
+Wir haben zusammen gekocht. | Cozinhámos juntos.
+Hast du die Hausaufgaben gemacht? | Fizeste os trabalhos de casa?
+Er hat ein Fahrrad gekauft. | Ele comprou uma bicicleta.
+Sie haben Fußball gespielt. | Eles jogaram futebol.
+Ich habe das nicht gesagt. | Eu não disse isso.
+Wir haben eine Stunde gewartet. | Esperámos uma hora.
+@D Segunda-feira de manhã
+Lena: Na, was hast du am Wochenende gemacht? | Então, o que fizeste no fim-de-semana?
+Paul: Am Samstag habe ich die Wohnung geputzt. | No sábado limpei a casa.
+Lena: Und am Sonntag? | E no domingo?
+Paul: Da habe ich mit Freunden gekocht und Karten gespielt. Und du? | Cozinhei com amigos e joguei às cartas. E tu?
+Lena: Ich habe Deutsch gelernt. | Estudei alemão.
+Paul: Den ganzen Sonntag? | O domingo todo?
+Lena: Nein, eine Stunde. Dann hatte ich keine Lust mehr. | Não, uma hora. Depois já não me apetecia.
+@N *Da* aqui significa «então, nesse dia». *Lust haben* = apetecer: *Hast du Lust?* (Apetece-te?) é um convite muito comum.
+@X
+Ich habe gekocht eine Suppe. => Ich habe eine Suppe gekocht. | Particípio no fim.
+Ich habe gearbeitt. => Ich habe gearbeitet. | Raiz em *-t*: *-et*.
+Wir haben gemachten. => Wir haben gemacht. | O particípio é invariável.
+@Q
+g|C|Ich habe eine Suppe ___. (kochen)|gekocht|*ge-* + *koch* + *-t*.
+g|C|Hast du viel ___? (lernen)|gelernt|*ge-lern-t*.
+g|C|Er hat gestern ___. (arbeiten)|gearbeitet|Raiz em *-t* → *-et*.
+g|C|Wir ___ Karten gespielt. (haben)|haben|Só *haben* se conjuga.
+g|C|___ ihr das Auto gekauft? (haben)|Habt|*ihr habt*.
+g|C|Was hat sie ___? (sagen)|gesagt|*ge-sag-t*.
+m|F|«Ontem comprei um livro.»|Gestern habe ich ein Buch gekauft.;Gestern ich habe ein Buch gekauft.;Gestern habe ich gekauft ein Buch.|*haben* na 2, particípio no fim.
+m|G|«Ich habe gekocht» significa:|Cozinhei.;Tenho cozinhado.;Vou cozinhar.|Apesar da forma, é um passado concluído.
+m|F|Onde fica o «nicht»?|Ich habe heute nicht gearbeitet.;Ich nicht habe heute gearbeitet.;Ich habe heute gearbeitet nicht.|Antes do particípio.
+m|G|Que forma muda conforme a pessoa?|haben;o particípio;as duas|O particípio é invariável.
+t|F|O que fizeste ontem?|Was hast du gestern gemacht|*was* + *hast* + *du* … particípio.
+t|F|Ela jogou futebol.|Sie hat Fußball gespielt / Sie hat Fussball gespielt|*Fußball spielen*, sem artigo.
+t|F|Esperei uma hora.|Ich habe eine Stunde gewartet|*warten* → *gewartet*.
+@O
+Was hast du gestern gemacht? | O que fizeste ontem? | ich habe … / gestern habe ich … / ich war … | Ich habe gestern gearbeitet.
+Hast du heute Deutsch gelernt? | Estudaste alemão hoje? | ja ich habe heute deutsch gelernt / ja ich habe … gelernt / nein ich habe … nicht gelernt / ja / nein | Ja, ich habe heute Deutsch gelernt.
+@S
+- *haben* (posição 2) + particípio (fim).
+- Regulares: *ge-* + raiz + *-(e)t*.
+- Significa «fiz», não «tenho feito».
+%% 38 | Li, comi, vi | Particípios irregulares
+> Reconhecer particípios em -en
+> Decorar os verbos irregulares essenciais por famílias
+> Contar uma refeição ou um serão
+== Os verbos fortes
+Um grupo de verbos antigos e muito usados faz o particípio em **-en** e pode mudar a vogal: *ge- + raiz (talvez mudada) + -en*. O inglês tem o mesmo: «speak → spoken», *sprechen → gesprochen*.
+Não há regra que diga quais são: decoram-se. Mas não um a um: por **famílias de som**.
+== As famílias
+| Padrão | Infinitivo | Particípio
+| vogal igual | *lesen* | *gelesen*
+| | *sehen* | *gesehen*
+| | *geben* | *gegeben*
+| | *essen* | *gegessen*
+| | *schlafen* | *geschlafen*
+| e → o | *sprechen* | *gesprochen*
+| | *nehmen* | *genommen*
+| | *treffen* | *getroffen*
+| | *helfen* | *geholfen*
+| i → u | *trinken* | *getrunken*
+| | *finden* | *gefunden*
+| | *singen* (cantar) | *gesungen*
+| ei → ie | *schreiben* | *geschrieben*
+| ie → o | *schließen* | *geschlossen*
+A família *i-u* reconhece-se no inglês: «drink–drunk», «sing–sung», «find–found».
+Nota: *essen → ge**g**essen*, com um *g* a mais.
+== Os mistos
+Mudam a vogal mas acabam em *-t*:
+- *denken* (pensar) → *gedacht*
+- *bringen* (trazer) → *gebracht*
+- *kennen* → *gekannt*
+- *wissen* → *gewusst*
+== Como estudar
+Aprende três formas em sequência ritmada: **trinken – trinkt – getrunken**. Diz em voz alta. As listas mudas esquecem-se; as cantadas ficam.
+Dez destes verbos cobrem a maior parte das conversas. Domina primeiro *gegessen, getrunken, gesehen, gelesen, geschlafen, gesprochen, geschrieben, genommen, getroffen, gefunden*.
+@V
+hat gegessen | comeu | hat gue-GUÉ-ssen
+hat getrunken | bebeu | hat gue-TRUN-ken
+hat gesehen | viu | hat gue-ZÊ-en
+hat gelesen | leu | hat gue-LÊ-zen
+hat geschlafen | dormiu | hat gue-XLA-fen
+hat gesprochen | falou | hat gue-XPRÓ-rren
+hat geschrieben | escreveu | hat gue-XRI-ben
+hat genommen | tomou / levou | hat gue-NÓ-men
+hat getroffen | encontrou | hat gue-TRÓ-fen
+hat gefunden | achou / encontrou | hat gue-FUN-den
+hat gebracht | trouxe | hat gue-BRARRT
+denken | pensar | DÉN-ken
+bringen | trazer / levar | BRIN-guen
+die Nachricht; die Nachrichten | a mensagem / a notícia | NARR-rihht
+@E
+Ich habe schon gegessen. | Já comi.
+Hast du gut geschlafen? | Dormiste bem?
+Wir haben einen Film gesehen. | Vimos um filme.
+Sie hat mir eine Nachricht geschrieben. | Ela escreveu-me uma mensagem.
+Er hat den Schlüssel gefunden. | Ele encontrou a chave.
+Ich habe zu viel Kaffee getrunken. | Bebi demasiado café.
+Hast du mit Anna gesprochen? | Falaste com a Anna?
+Gestern habe ich Tom getroffen. | Ontem encontrei o Tom.
+@D Pequeno-almoço tardio
+Mia: Guten Morgen! Hast du gut geschlafen? | Bom dia! Dormiste bem?
+Ben: Nein, nur vier Stunden. Wir haben noch zwei Filme gesehen. | Não, só quatro horas. Ainda vimos dois filmes.
+Mia: Und viel getrunken? | E beberam muito?
+Ben: Nur Cola! Hast du schon gegessen? | Só cola! Já comeste?
+Mia: Ja. Hast du meine Nachricht nicht gelesen? | Já. Não leste a minha mensagem?
+Ben: Nein, ich habe mein Handy nicht gefunden. | Não, não encontrei o meu telemóvel.
+Mia: Es liegt im Brot. | Está no pão.
+@N *schon* com Perfekt = já. *noch nicht* é o contrário: *Ich habe noch nicht gegessen* (ainda não comi).
+@X
+Ich habe geesst. => Ich habe gegessen. | Verbo forte, com *g* extra.
+Ich habe getrinkt. => Ich habe getrunken. | Família *i → u*.
+Ich habe es gebringt. => Ich habe es gebracht. | Misto: vogal muda e acaba em *-t*.
+@Q
+g|C|Ich habe Tee ___. (trinken)|getrunken|*i → u*, como «drink–drunk».
+g|C|Hast du schon ___? (essen)|gegessen|Com *g* a mais.
+g|C|Er hat ein Buch ___. (lesen)|gelesen|Vogal igual.
+g|C|Wir haben mit dem Arzt ___. (sprechen)|gesprochen|*e → o*.
+g|C|Sie hat eine Nachricht ___. (schreiben)|geschrieben|*ei → ie*.
+g|C|Ich habe den Bus ___. (nehmen)|genommen|*e → o*, com dois *m*.
+g|C|Hast du Tom ___? (sehen)|gesehen|Vogal igual.
+g|C|Er hat Kuchen ___. (bringen)|gebracht|Misto: *-acht*.
+m|G|Qual é regular?|gemacht;getrunken;gelesen|Acaba em *-t* sem mudar a vogal.
+m|G|«Ainda não dormi.»|Ich habe noch nicht geschlafen.;Ich habe schon nicht geschlafen.;Ich noch nicht habe geschlafen.|*noch nicht* antes do particípio.
+t|F|Já comeste?|Hast du schon gegessen|*schon* antes do particípio.
+t|F|Encontrámos a chave.|Wir haben den Schlüssel gefunden / Wir haben den Schluessel gefunden|*finden → gefunden*.
+t|F|Ela ajudou-me.|Sie hat mir geholfen|*helfen* + dativo; *e → o*.
+@O
+Was hast du heute gegessen? | O que comeste hoje? | ich habe … gegessen / heute habe ich … gegessen / ich habe noch nichts gegessen | Ich habe Fisch gegessen.
+Wie hast du geschlafen? | Como dormiste? | ich habe … geschlafen / gut / sehr gut / schlecht / nicht so gut | Ich habe gut geschlafen.
+@S
+- Verbos fortes: *ge…en*, por vezes com mudança de vogal.
+- Famílias: *e→o*, *i→u*, *ei→ie*, vogal igual.
+- Mistos: *gebracht, gedacht, gewusst, gekannt*.
+%% 39 | Fui, cheguei, fiquei | Perfekt com sein
+> Escolher entre haben e sein
+> Contar uma viagem
+> Decorar os particípios de movimento
+== Um segundo auxiliar
+Alguns verbos formam o Perfekt com *sein* em vez de *haben*: *Ich **bin** nach Berlin **gefahren**.* À letra «sou ido», como o antigo «é chegado».
+== A regra
+Usa *sein* quando o verbo indica:
+- **Movimento de A para B**: *gehen, fahren, fliegen, kommen, laufen, reisen*.
+- **Mudança de estado**: *aufstehen* (deitado → de pé), *einschlafen* (acordado → a dormir), *werden, sterben* (morrer), *wachsen* (crescer).
+- E três que é preciso decorar: *sein, bleiben, passieren* (acontecer).
+Tudo o resto, ou seja a grande maioria, leva *haben*.
+Teste rápido: **mudei de sítio ou de estado?** Sim → *sein*. E se há complemento directo → *haben*.
+== Os particípios
+| Infinitivo | Perfekt
+| *gehen* | *ist gegangen*
+| *fahren* | *ist gefahren*
+| *fliegen* | *ist geflogen*
+| *kommen* | *ist gekommen*
+| *laufen* | *ist gelaufen*
+| *bleiben* | *ist geblieben*
+| *werden* | *ist geworden*
+| *passieren* | *ist passiert*
+| *sein* | *ist gewesen* (na fala prefere-se *war*)
+== A subtileza do dormir
+*schlafen* → *ich **habe** geschlafen* (dormir é um estado que dura). *einschlafen* → *ich **bin** eingeschlafen* (adormecer é mudar de estado).
+== A pergunta mais útil
+*Was ist passiert?* O que aconteceu?
+== Contar uma viagem
+*Am Freitag **bin** ich nach Wien **geflogen**. Ich **habe** im Hotel **geschlafen**. Am Samstag **sind** wir ins Museum **gegangen** und **haben** viel **gesehen**.*
+Repara como os dois auxiliares se alternam conforme o verbo.
+@V
+ist gegangen | foi (a pé) | ist gue-GANG-en
+ist gefahren | foi (de veículo) | ist gue-FA-ren
+ist geflogen | foi de avião | ist gue-FLO-guen
+ist gekommen | veio | ist gue-KÓ-men
+ist geblieben | ficou | ist gue-BLI-ben
+ist gelaufen | correu / andou | ist gue-LAU-fen
+ist geworden | tornou-se / ficou | ist gue-VÓR-den
+ist passiert | aconteceu | ist pa-SSIRT
+reisen | viajar | RAI-zen
+laufen | correr / andar | LAU-fen
+der Unfall; die Unfälle | o acidente | UN-fal
+der Flughafen; die Flughäfen | o aeroporto | FLUK-ha-fen
+der Berg; die Berge | a montanha | bérk
+@E
+Ich bin mit dem Zug gefahren. | Fui de comboio.
+Wann bist du gekommen? | Quando vieste?
+Wir sind zu Hause geblieben. | Ficámos em casa.
+Was ist passiert? | O que aconteceu?
+Sie ist nach Lissabon geflogen. | Ela foi de avião para Lisboa.
+Er ist krank geworden. | Ele ficou doente.
+Am Abend sind wir ins Kino gegangen. | À noite fomos ao cinema.
+Seid ihr zu Fuß gegangen? | Foram a pé?
+@D Atrasado outra vez
+Chefin: Herr Lang, es ist halb zehn! Was ist passiert? | Senhor Lang, são nove e meia! O que aconteceu?
+Herr Lang: Entschuldigung! Der Bus ist nicht gekommen. | Desculpe! O autocarro não veio.
+Chefin: Und dann? | E depois?
+Herr Lang: Dann bin ich zu Fuß gegangen. | Então fui a pé.
+Chefin: Eine Stunde? | Uma hora?
+Herr Lang: Ja… und ich habe in einem Café gefrühstückt. | Sim… e tomei o pequeno-almoço num café.
+Chefin: Aha! | Ah!
+@N *Der Bus ist nicht gekommen* é uma desculpa clássica. *frühstücken* é regular e leva *haben*.
+@X
+Ich habe nach Berlin gefahren. => Ich bin nach Berlin gefahren. | Movimento de A para B: *sein*.
+Ich bin gut geschlafen. => Ich habe gut geschlafen. | Dormir é um estado que dura: *haben*.
+Wir haben zu Hause geblieben. => Wir sind zu Hause geblieben. | *bleiben* leva *sein*: decora.
+@Q
+g|C|Ich ___ nach Wien gefahren. (haben/sein)|bin|Movimento A→B: *sein*.
+g|C|Wir ___ einen Film gesehen. (haben/sein)|haben|Complemento directo: *haben*.
+g|C|Er ___ zu Hause geblieben. (haben/sein)|ist|*bleiben* leva *sein*.
+g|C|Sie ist nach Porto ___. (fliegen)|geflogen|*ie → o*.
+g|C|Wann bist du nach Hause ___? (gehen)|gegangen|Irregular: decora *gegangen*.
+g|C|Was ist ___? (passieren)|passiert|Verbos em *-ieren* não levam *ge-*.
+g|C|___ ihr gestern gekommen? (haben/sein)|Seid|*ihr seid* + *gekommen*.
+m|G|Porque se diz «ich habe geschlafen»?|dormir não muda de sítio nem de estado;dormir é movimento;é uma excepção sem lógica|Adormecer (*einschlafen*) é que é mudança: *bin eingeschlafen*.
+m|G|Que grupo leva sempre sein?|gehen, kommen, bleiben;essen, trinken, lesen;machen, kaufen, sagen|Movimento + *bleiben*.
+m|G|«Fomos a pé.»|Wir sind zu Fuß gegangen.;Wir haben zu Fuß gegangen.;Wir sind zu Fuß gefahren.|A pé = *gehen*, com *sein*.
+t|F|O que aconteceu?|Was ist passiert|A pergunta mais útil do passado.
+t|F|Fui de carro para Lisboa.|Ich bin mit dem Auto nach Lissabon gefahren|*sein* + *gefahren* no fim.
+t|F|Ela ficou doente. (werden)|Sie ist krank geworden|Mudança de estado.
+@O
+Wohin bist du im Urlaub gefahren? | Para onde foste de férias? | ich bin nach … gefahren / ich bin … geflogen / ich bin … gefahren / ich bin zu hause geblieben | Ich bin nach Porto gefahren.
+Bist du gestern ins Kino gegangen? | Foste ao cinema ontem? | ja ich bin … gegangen / nein ich bin … nicht … gegangen / nein ich bin zu hause geblieben / nein ich war … / ja / nein | Nein, ich bin zu Hause geblieben.
+@S
+- *sein* com movimento A→B, mudança de estado, e *sein, bleiben, passieren*.
+- Todos os outros: *haben*.
+- *gegangen, gefahren, geflogen, gekommen, geblieben, geworden*.
+%% 40 | Telefonei, visitei, estudei | Particípios sem ge-
+> Formar o particípio de verbos separáveis
+> Saber quando não se usa ge-
+> Contar um dia completo no passado
+== Separáveis: o ge- mete-se no meio
+Prefixo + **ge** + resto, tudo junto:
+| Infinitivo | Particípio
+| *einkaufen* | *ein**ge**kauft*
+| *aufmachen* | *auf**ge**macht*
+| *anrufen* | *an**ge**rufen*
+| *aufstehen* | *ist auf**ge**standen*
+| *fernsehen* | *fern**ge**sehen*
+| *ankommen* | *ist an**ge**kommen*
+| *mitbringen* | *mit**ge**bracht*
+Forma o particípio do verbo base e cola o prefixo à frente: *rufen → gerufen → angerufen*.
+== Inseparáveis: sem ge-
+Com *be-, ge-, er-, ver-, zer-, ent-, emp-, miss-* **não entra** *ge-*:
+| Infinitivo | Particípio
+| *besuchen* | *besucht*
+| *bezahlen* | *bezahlt*
+| *verstehen* | *verstanden*
+| *vergessen* (esquecer) | *vergessen*
+| *verlieren* (perder) | *verloren*
+| *beginnen* | *begonnen*
+| *bekommen* (receber) | *bekommen*
+| *erzählen* (contar) | *erzählt*
+| *gefallen* | *gefallen*
+*bekommen* **não** é o inglês «become»! É «receber».
+== Verbos em -ieren: sem ge-, com -t
+São quase todos de origem latina, portanto fáceis para ti:
+- *studieren → studiert*, *telefonieren → telefoniert*, *reservieren → reserviert*, *reparieren → repariert*, *fotografieren → fotografiert*.
+== A lógica por trás
+O *ge-* só aparece quando a **primeira sílaba é a forte**. *KAUfen → gekauft*; *beSUchen* tem a força na segunda → sem *ge-*; *studIEren* também → sem *ge-*. Nos separáveis, *ge-* cola-se à raiz, que recupera o seu acento.
+== Que auxiliar?
+A regra da aula 39 mantém-se: *Ich **bin** aufgestanden* (mudança de estado), *ich **habe** eingekauft*.
+@V
+vergessen | esquecer(-se) | fea-GUÉ-ssen
+verlieren | perder | fea-LI-ren
+bekommen | receber | be-KÓ-men
+erzählen | contar (histórias) | êa-TSÉ-len
+studieren | estudar (na universidade) | xtu-DI-ren
+telefonieren | falar ao telefone | tê-le-fo-NI-ren
+reparieren | reparar | re-pa-RI-ren
+aufmachen | abrir | AUF-ma-rren
+zumachen | fechar | TSU-ma-rren
+hat angerufen | telefonou | hat AN-gue-ru-fen
+ist aufgestanden | levantou-se | ist AUF-gue-xtan-den
+hat verstanden | percebeu | hat fea-XTAN-den
+der Brief; die Briefe | a carta | brif
+das Paket; die Pakete | a encomenda / o pacote | pa-KÊT
+@E
+Ich habe dich gestern angerufen. | Telefonei-te ontem.
+Hast du das verstanden? | Percebeste isso?
+Wir haben schon eingekauft. | Já fizemos as compras.
+Er ist um fünf aufgestanden. | Ele levantou-se às cinco.
+Ich habe meinen Schlüssel vergessen. | Esqueci-me da chave.
+Sie hat in Porto studiert. | Ela estudou no Porto.
+Haben Sie das Paket bekommen? | Recebeu a encomenda?
+Mein Bruder hat das Auto repariert. | O meu irmão reparou o carro.
+@D Um dia perdido
+Tom: Warum hast du mich nicht angerufen? | Porque não me telefonaste?
+Lea: Ich habe mein Handy verloren! | Perdi o telemóvel!
+Tom: Oh nein! Wo? | Oh não! Onde?
+Lea: Ich weiß nicht. Ich bin früh aufgestanden, habe eingekauft und meine Oma besucht. | Não sei. Levantei-me cedo, fiz compras e visitei a minha avó.
+Tom: Hast du im Supermarkt gefragt? | Perguntaste no supermercado?
+Lea: Ja. Sie haben nichts gefunden. | Sim. Não encontraram nada.
+Tom: Und bei deiner Oma? | E em casa da tua avó?
+Lea: Die habe ich noch nicht gefragt… | A ela ainda não perguntei…
+@N Numa enumeração com o mesmo auxiliar não é preciso repeti-lo. *die Oma* = avó, *der Opa* = avô, na linguagem de casa.
+@X
+Ich habe geeinkauft. => Ich habe eingekauft. | O *ge-* vai para o meio.
+Ich habe gebesucht. => Ich habe besucht. | *be-* não admite *ge-*.
+Ich habe gestudiert. => Ich habe studiert. | Verbos em *-ieren* não levam *ge-*.
+@Q
+g|C|Ich habe dich ___. (anrufen)|angerufen|*an* + *ge* + *rufen*.
+g|C|Hast du schon ___? (einkaufen)|eingekauft|*ein* + *ge* + *kauft*.
+g|C|Wir haben die Oma ___. (besuchen)|besucht|*be-*: sem *ge-*.
+g|C|Er hat in Berlin ___. (studieren)|studiert|*-ieren*: sem *ge-*, com *-t*.
+g|C|Ich habe das nicht ___. (verstehen)|verstanden|*ver-*: sem *ge-*; irregular.
+g|C|Sie ___ um sechs aufgestanden. (ela, haben/sein)|ist|Mudança de estado: *sein*.
+g|C|Haben Sie schon ___? (bezahlen)|bezahlt|*be-*: sem *ge-*.
+g|C|Ich habe den Termin ___. (vergessen)|vergessen|Igual ao infinitivo.
+m|G|«Ich habe ein Paket bekommen.»|Recebi uma encomenda.;Tornei-me uma encomenda.;Vou buscar uma encomenda.|*bekommen* = receber.
+m|G|Porque não há ge- em «besucht»?|be- é inseparável e átono;o verbo é irregular;é uma pergunta|O *ge-* só entra antes de sílaba forte.
+m|G|Particípio de «fernsehen»:|ferngesehen;gefernsehen;fernsehen|Prefixo + *ge* + *sehen*.
+t|F|Perdi o passaporte. (der Pass)|Ich habe meinen Pass verloren / Ich habe den Pass verloren|*verlieren → verloren*.
+t|F|O comboio já chegou.|Der Zug ist schon angekommen|Movimento: *sein*; *an-ge-kommen*.
+@O
+Wann bist du heute aufgestanden? | A que horas te levantaste hoje? | ich bin um … aufgestanden / heute bin ich um … aufgestanden / um … | Ich bin um sieben aufgestanden.
+Was hast du am Wochenende gemacht? | O que fizeste no fim-de-semana? | ich habe … / ich bin … / am wochenende habe ich … / am wochenende bin ich … / ich war … | Ich habe eingekauft und meine Eltern besucht.
+@S
+- Separáveis: prefixo + *ge* + base (*angerufen*).
+- Inseparáveis e *-ieren*: sem *ge-* (*besucht, studiert*).
+- O auxiliar segue a regra da aula 39.
+%% 41 | Ao telefone | Ligar frases
+> Fazer e atender uma chamada
+> Ligar ideias com denn, deshalb e trotzdem
+> Deixar uma mensagem
+== O telefone em alemão
+Um alemão atende com o **apelido**, não com «estou»: *Weber.* ou *Weber, guten Tag.* Em casa, muitos dizem *Hallo?*
+| Situação | Frase
+| apresentar-se | *Guten Tag, hier ist Sousa / hier spricht Sousa.*
+| pedir alguém | *Kann ich bitte mit Frau Weber sprechen?*
+| passar | *Einen Moment, bitte. Ich verbinde.*
+| não está | *Sie ist leider nicht da.*
+| recado | *Möchten Sie eine Nachricht hinterlassen?*
+| ligar depois | *Ich rufe später noch einmal an.*
+| despedir-se | ***Auf Wiederhören!***
+*Wiederhören* em vez de *Wiedersehen*: ao telefone «ouve-se», não se «vê».
+Soletra com calma e confirma números: *Können Sie das bitte wiederholen?* (Pode repetir?)
+== Dois tipos de ligação
+**Tipo 1: contam zero.** *und, aber, oder, denn, sondern*. A frase seguinte mantém a ordem normal:
+- *Ich bleibe zu Hause, **denn** ich **bin** krank.* …pois estou doente.
+**Tipo 2: ocupam a posição 1.** *deshalb, trotzdem, dann, danach*. O verbo vem logo a seguir:
+- *Ich bin krank. **Deshalb bleibe** ich zu Hause.* Por isso fico em casa.
+- *Ich bin krank. **Trotzdem arbeite** ich.* Mesmo assim trabalho.
+| Palavra | Sentido | Ordem
+| *denn* | pois | *denn ich bin…*
+| *deshalb* | por isso | *deshalb bin ich…*
+| *trotzdem* | mesmo assim | *trotzdem bin ich…*
+Para as decorar, a frase dos alunos alemães usa as iniciais **ADUSO**: *aber, denn, und, sondern, oder* = posição zero.
+== denn e deshalb são o inverso uma da outra
+*denn* introduz a **causa**; *deshalb* introduz a **consequência**. Existe um terceiro caminho, *weil* («porque»), que muda a ordem da frase toda. É já o tema da aula 43.
+@V
+hier spricht | daqui fala | hia xprihht
+Auf Wiederhören | adeus (ao telefone) | auf VI-da-hö-ren
+verbinden | ligar / passar a chamada | fea-BIN-den
+wiederholen | repetir | vi-da-HO-len
+später | mais tarde | XPÉ-ta
+denn | pois | dén
+deshalb | por isso | DÉSS-halp
+trotzdem | mesmo assim | TRÓTS-dêm
+besetzt | ocupado | be-ZÉTST
+erreichen | contactar / alcançar | êa-RAI-hhen
+der Anruf; die Anrufe | a chamada | AN-ruf
+das Büro; die Büros | o escritório | bü-RO
+da sein | estar (presente) | da zain
+@E
+Guten Tag, hier spricht Sousa. | Boa tarde, daqui fala Sousa.
+Kann ich bitte mit Frau Weber sprechen? | Posso falar com a senhora Weber, por favor?
+Sie ist leider nicht da. | Infelizmente ela não está.
+Können Sie das bitte wiederholen? | Pode repetir, por favor?
+Ich komme nicht, denn ich bin krank. | Não vou, pois estou doente.
+Es regnet. Deshalb nehme ich den Bus. | Está a chover. Por isso vou de autocarro.
+Er ist müde. Trotzdem lernt er. | Ele está cansado. Mesmo assim estuda.
+Ich rufe später noch einmal an. | Volto a ligar mais tarde.
+@D Marcar uma consulta
+Praxis: Praxis Doktor Braun, guten Tag. | Consultório do doutor Braun, boa tarde.
+Inês: Guten Tag, hier spricht Inês Matos. Ich brauche einen Termin. | Boa tarde, daqui fala Inês Matos. Preciso de uma consulta.
+Praxis: Geht es am Dienstag um neun? | Pode ser na terça às nove?
+Inês: Da muss ich leider arbeiten, denn meine Kollegin ist krank. | Infelizmente tenho de trabalhar, pois a minha colega está doente.
+Praxis: Und am Mittwoch um halb fünf? | E na quarta às quatro e meia?
+Inês: Das passt gut. | Isso dá-me jeito.
+Praxis: Wie schreibt man Ihren Namen? | Como se escreve o seu nome?
+Inês: M – A – T – O – S. | M-A-T-O-S.
+Praxis: Danke. Dann bis Mittwoch. Auf Wiederhören! | Obrigado. Então até quarta. Adeus!
+@N *Geht es…?* = «Pode ser…?». *Das passt* = dá, encaixa. *Praxis* é o consultório médico.
+@X
+Deshalb ich bleibe zu Hause. => Deshalb bleibe ich zu Hause. | *deshalb* ocupa a posição 1.
+Denn bin ich krank. => denn ich bin krank | *denn* conta zero: ordem normal.
+Auf Wiedersehen! (ao telefone) => Auf Wiederhören! | Ao telefone não te vêem.
+@Q
+g|G|Ich bin müde. ___ gehe ich ins Bett. (por isso)|Deshalb / Darum / Deswegen / Daher|Consequência; repara na inversão.
+g|G|Es regnet. ___ gehen wir in den Park. (mesmo assim)|Trotzdem|Contraste; inversão.
+g|G|Ich komme nicht, ___ ich habe keine Zeit. (pois)|denn|Causa, com ordem normal.
+g|V|Guten Tag, hier ___ Rui Sousa. (fala)|spricht / ist|*hier spricht* ou *hier ist* + nome.
+g|C|Sie ist nicht da. Ich ___ später an. (anrufen)|rufe|*rufe … an*.
+m|F|Que frase está certa?|Deshalb habe ich keine Zeit.;Deshalb ich habe keine Zeit.;Deshalb keine Zeit habe ich.|*deshalb* na 1, verbo na 2.
+m|F|E com «denn»?|denn ich habe keine Zeit;denn habe ich keine Zeit;denn ich keine Zeit habe|*denn* conta zero.
+m|V|Ao telefone despedes-te com:|Auf Wiederhören!;Auf Wiedersehen!;Guten Appetit!|*hören* = ouvir.
+m|V|«Es ist besetzt.» ao telefone:|está ocupado;não existe;está desligado|Também se diz de uma casa de banho.
+m|V|«Das passt mir gut.»|Dá-me jeito.;Fica-me caro.;Já passou.|*passen* = servir, convir.
+t|F|Pode repetir, por favor? (formal)|Können Sie das bitte wiederholen / Können Sie das wiederholen, bitte / Können Sie bitte wiederholen|*wiederholen* não se separa.
+t|F|Estou doente. Por isso fico em casa.|Ich bin krank. Deshalb bleibe ich zu Hause|Inversão depois de *deshalb*.
+t|F|Posso falar com o senhor Klein?|Kann ich mit Herrn Klein sprechen / Kann ich bitte mit Herrn Klein sprechen|*Herr* passa a *Herrn* em acusativo e dativo.
+@O
+Weber, guten Tag! | Weber, boa tarde! | guten tag hier spricht … / guten tag hier ist … / hallo hier ist … | Guten Tag, hier spricht Gustavo.
+Frau Klein ist nicht da. Möchten Sie eine Nachricht hinterlassen? | A senhora Klein não está. Quer deixar mensagem? | nein danke ich rufe später … an / ja bitte … / ich rufe später … an / nein danke | Nein danke, ich rufe später noch einmal an.
+@S
+- Telefone: *hier spricht…*, *Kann ich mit … sprechen?*, *Auf Wiederhören*.
+- Posição zero (ADUSO): *aber, denn, und, sondern, oder*.
+- Posição 1, com inversão: *deshalb, trotzdem, dann, danach*.
+%% 42 | Revisão geral de A1 | Revisão do módulo 7 | R
+> Contar um acontecimento passado com princípio, meio e fim
+> Rever o essencial do A1
+> Fazer o simulacro de A1
+== O passado num só quadro
+| Tipo | Particípio | Exemplo
+| regular | *ge…t* | *gemacht*
+| forte | *ge…en* | *getrunken*
+| separável | prefixo-*ge*-… | *eingekauft, angerufen*
+| inseparável | sem *ge-* | *besucht, verloren*
+| *-ieren* | sem *ge-*, com *-t* | *studiert*
+Auxiliar: *sein* para movimento, mudança de estado, *bleiben, passieren*. *haben* para o resto. E *war / hatte* para ser e ter.
+== O que o A1 espera de ti
+Segundo o Quadro Europeu Comum, no fim do A1 a pessoa consegue:
+- apresentar-se e apresentar outros;
+- fazer e responder a perguntas pessoais simples;
+- usar frases do dia-a-dia para necessidades concretas;
+- conversar de forma simples, **se o outro falar devagar e ajudar**.
+Lê a última linha outra vez. Pedir *Langsam, bitte* não é falhar: faz parte do nível.
+== O que o exame avalia
+O exame *Start Deutsch 1* tem quatro partes: ouvir, ler, escrever e falar. No separador Testes tens um simulacro que mistura toda a matéria até aqui.
+== Escrever um e-mail curto
+| Parte | Informal | Formal
+| abertura | *Liebe Anna, / Lieber Tom,* | *Sehr geehrte Frau Weber,*
+| fecho | *Liebe Grüße* | *Mit freundlichen Grüßen*
+Depois da vírgula da saudação continua-se com **minúscula**.
+@V
+die Prüfung; die Prüfungen | o exame | PRÜ-fung
+der Fehler; die Fehler | o erro | FÊ-la
+der Gruß; die Grüße | o cumprimento | gruss
+lieber / liebe | querido / querida (em cartas) | LI-ba, LI-be
+üben | praticar | Ü-ben
+wichtig | importante | VIHH-tihh
+einfach | simples / fácil | AIN-farr
+schwer | difícil / pesado | xvêa
+@E
+Ich habe die Prüfung gemacht. | Fiz o exame.
+Das war nicht schwer. | Não foi difícil.
+Liebe Grüße aus Leiria! | Beijinhos e abraços de Leiria!
+Wir müssen noch viel üben. | Ainda temos de praticar muito.
+Fehler sind normal. | Os erros são normais.
+Gestern bin ich zu Hause geblieben und habe gelernt. | Ontem fiquei em casa e estudei.
+@D Depois do exame
+Marta: Und? Wie war die Prüfung? | Então? Como foi o exame?
+Jonas: Es ging. Das Hören war schwer. | Assim-assim. A parte de ouvir foi difícil.
+Marta: Hast du viel geübt? | Praticaste muito?
+Jonas: Ja, jeden Tag eine Stunde. Trotzdem habe ich Fehler gemacht. | Sim, uma hora por dia. Mesmo assim fiz erros.
+Marta: Das ist normal. Hast du alles verstanden? | É normal. Percebeste tudo?
+Jonas: Fast alles! Jetzt gehen wir essen. | Quase tudo! Agora vamos comer.
+@N *Es ging* é o passado de *es geht*: «correu mais ou menos». *fast* = quase, e não «rápido» como em inglês.
+@X
+Liebe Tom => Lieber Tom | Homem: *Lieber*; mulher: *Liebe*.
+Ich habe geübt viel. => Ich habe viel geübt. | Particípio no fim.
+@Q
+g|C|Gestern ___ wir ins Museum gegangen. (haben/sein)|sind|Movimento: *sein*.
+g|C|Ich habe die Prüfung nicht ___. (vergessen)|vergessen|*ver-*: sem *ge-*; igual ao infinitivo.
+g|C|Um wie viel Uhr ist der Zug ___? (ankommen)|angekommen|*an-ge-kommen*.
+g|A|Hast du ___ Termin? (um)|einen|*der Termin*, acusativo.
+g|G|Ich fahre mit ___ Bruder. (meu)|meinem|*mit* + dativo.
+g|G|Heute ___ ich keine Zeit, denn ich arbeite. (haben)|habe|Inversão depois de *heute*.
+g|G|Das Bild gefällt ___ sehr. (a ele)|ihm|*gefallen* + dativo.
+m|V|Carta a uma amiga chamada Lena:|Liebe Lena,;Lieber Lena,;Sehr geehrte Lena,|Mulher + informal: *Liebe*.
+m|V|«fast alles» significa:|quase tudo;tudo depressa;nada|*fast* = quase.
+m|F|«Mesmo assim fui trabalhar.»|Trotzdem bin ich zur Arbeit gegangen.;Trotzdem ich bin zur Arbeit gegangen.;Trotzdem habe ich zur Arbeit gegangen.|Inversão e auxiliar *sein*.
+t|F|Ontem telefonei à minha mãe.|Gestern habe ich meine Mutter angerufen / Ich habe gestern meine Mutter angerufen / Gestern habe ich mit meiner Mutter telefoniert|*anrufen* pede acusativo: *meine Mutter*.
+t|F|Tenho de praticar todos os dias.|Ich muss jeden Tag üben / Ich muss jeden Tag ueben|*jeden Tag* = todos os dias.
+t|F|O exame foi difícil.|Die Prüfung war schwer / Die Prüfung war schwierig|*sein* no passado: *war*.
+@O
+Erzählen Sie bitte: Wie heißen Sie und wo wohnen Sie? | Conte, por favor: como se chama e onde mora? | ich heiße … und … wohne in … / ich heiße … ich wohne in … / mein name ist … ich wohne in … | Ich heiße Gustavo und ich wohne in Leiria.
+Was haben Sie gestern gemacht? | O que fez ontem? | ich habe … / ich bin … / gestern habe ich … / gestern bin ich … / ich war … | Gestern habe ich gearbeitet und gelernt.
+Was machen Sie gern? | O que gosta de fazer? | ich … gern / ich … gern … | Ich höre gern Musik.
+@R Um e-mail
+Lieber Jonas, wie geht es dir? Letzte Woche bin ich nach Dresden gefahren, denn meine Schwester wohnt jetzt dort. Wir haben die Stadt gesehen, viel gegessen und viel gelacht. Am Sonntag habe ich leider meinen Zug verpasst. Deshalb bin ich mit dem Bus nach Hause gefahren. Das hat sieben Stunden gedauert! Hast du nächste Woche Zeit? Liebe Grüße, Marta
+? Porque é que a Marta foi a Dresden? | a irmã mora lá;por trabalho;para um exame | *denn meine Schwester wohnt jetzt dort.*
+? Wie ist Marta nach Hause gefahren? | mit dem Bus;mit dem Zug;mit dem Auto | Perdeu o comboio (*Zug verpasst*): *Deshalb bin ich mit dem Bus … gefahren.*
+? O que quer saber no fim? | se o Jonas tem tempo;se o Jonas está doente;quanto custa o bilhete | *Hast du nächste Woche Zeit?*
+@S
+- Quadro dos particípios: *ge…t, ge…en, -ge-,* sem *ge-*.
+- *sein* ou *haben*? Muda de sítio ou de estado?
+- Já tens a gramática central do A1. Faz o simulacro e revê os erros.

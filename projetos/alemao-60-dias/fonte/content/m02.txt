@@ -1,0 +1,520 @@
+%% 7 | der, die, das: os três géneros | Artigos e género
+> Perceber o que é o género gramatical e porque existe
+> Reconhecer o género pela terminação
+> Criar um método para memorizar artigos
+== O que são der, die e das
+São os **artigos definidos**, como «o» e «a». O português tem dois géneros; o alemão tem três:
+| Artigo | Género | Exemplo
+| *der* | masculino | *der Tisch* (a mesa)
+| *die* | feminino | *die Lampe* (o candeeiro)
+| *das* | neutro | *das Buch* (o livro)
+Nesta aplicação cada género tem sempre a mesma cor: **der azul**, **die vermelho**, **das verde**. Usa-as como âncora visual.
+== Porque é que existem
+O género gramatical é uma forma de **arrumar os substantivos em famílias**, herdada de línguas muito antigas. O latim também tinha masculino, feminino e neutro; o português fundiu o neutro com o masculino, o alemão conservou os três.
+Não tem a ver com o objecto em si. Uma mesa não é feminina por natureza, tal como em alemão não é masculina. É por isso que *das Mädchen* (a rapariga) é neutro: não por falta de respeito, mas porque **a terminação** *-chen* obriga ao neutro.
+== Para que serve
+O artigo não é enfeite. Vai mostrar-te quem faz a acção e quem a recebe (aula 11), decide as terminações dos adjectivos (aula 49) e o pronome que substitui o nome:
+| Nome | Pronome
+| *Der Tisch ist neu.* | *Er ist neu.*
+| *Die Lampe ist neu.* | *Sie ist neu.*
+| *Das Buch ist neu.* | *Es ist neu.*
+Para uma mesa dizes *er*. Soa estranho, mas é a regra: o pronome segue o género da palavra.
+== Pistas pela terminação
+Estas são as mais fiáveis:
+| Terminação | Género | Exemplo
+| -ung, -heit, -keit, -schaft | sempre die | *die Zeitung* (o jornal)
+| -ion, -tät, -ik | die | *die Information*
+| -in (pessoas) | sempre die | *die Freundin*
+| -e (coisas) | quase sempre die | *die Lampe*
+| -chen, -lein | sempre das | *das Mädchen*
+| -um (palavras de origem latina) | quase sempre das | *das Museum*
+| -ling, -ismus, -or | der | *der Motor*
+| -er (quem faz a acção) | der | *der Lehrer* (o professor)
+Excepções a conhecer: *der Name*, *der Käse* (o queijo) e *das Ende* acabam em *-e* mas não são femininos.
+== Pistas pelo significado
+- **der**: pessoas do sexo masculino, dias, meses, estações do ano, pontos cardeais, marcas de carros (*der Montag*, *der BMW*).
+- **die**: pessoas do sexo feminino, números usados como nome (*die Eins*), motas (*die Honda*).
+- **das**: verbos usados como nome (*das Essen*, o comer), cores e línguas (*das Deutsch*), a maior parte dos metais.
+== E quando não há pista?
+Há muitos nomes curtos sem regra: *der Tisch, die Tür, das Bett*. Aqui só há um método que funciona: **nunca aprendas um substantivo sem o artigo**. A palavra não é «Tisch», é «derTisch», como se fosse uma só.
+Três técnicas que ajudam:
+- Cor: imagina uma mesa azul, uma porta vermelha, uma cama verde.
+- Voz: diz sempre artigo + nome em voz alta.
+- Frase: guarda-a dentro de uma frase curta: *Der Tisch ist neu.*
+== Cuidado com o português
+O género raramente coincide. *der Tisch* (**a** mesa), *die Lampe* (**o** candeeiro), *die Sonne* (**o** sol), *der Mond* (**a** lua). Não traduzas o género: aprende-o de novo.
+@V
+der Tisch; die Tische | a mesa | tix
+der Stuhl; die Stühle | a cadeira | xtul
+die Lampe; die Lampen | o candeeiro | LAM-pe
+die Tür; die Türen | a porta | tüa
+die Zeitung; die Zeitungen | o jornal | TSAI-tung
+das Buch; die Bücher | o livro | burr
+das Bett; die Betten | a cama | bét
+das Fenster; die Fenster | a janela | FENS-ta
+der Mann; die Männer | o homem | man
+das Kind; die Kinder | a criança | kint
+das Mädchen; die Mädchen | a rapariga | MÉT-hhen
+neu | novo | nói
+alt | velho | alt
+@E
+Der Tisch ist neu. | A mesa é nova.
+Die Lampe ist schön. | O candeeiro é bonito.
+Das Buch ist gut. | O livro é bom.
+Die Zeitung ist alt. | O jornal é velho.
+Wo ist der Stuhl? Er ist hier. | Onde está a cadeira? Está aqui.
+Das Mädchen heißt Lea. | A rapariga chama-se Lea.
+Das Fenster ist alt, die Tür ist neu. | A janela é velha, a porta é nova.
+@D Mudança de casa
+Anna: Wo ist die Lampe? | Onde está o candeeiro?
+Tom: Sie ist hier. Und wo ist der Tisch? | Está aqui. E onde está a mesa?
+Anna: Er ist auch hier. Er ist sehr alt! | Também está aqui. É muito velha!
+Tom: Ja, aber schön. Und das Bett? | Sim, mas bonita. E a cama?
+Anna: Das Bett? Oh nein! | A cama? Oh não!
+@N *die Lampe → sie*, *der Tisch → er*. O pronome concorda com o género da palavra alemã. *aber* = mas.
+@X
+die Tisch => der Tisch | «a mesa» é masculina em alemão.
+Der Tisch ist neu. Es ist schön. => Er ist schön. | *der* retoma-se com *er*, mesmo para objectos.
+die Mädchen (uma só) => das Mädchen | *-chen* obriga sempre ao neutro.
+@Q
+g|A|___ Zeitung (der/die/das)|die|Terminação *-ung*: sempre feminino.
+g|A|___ Mädchen (uma rapariga: der/die/das)|das|Terminação *-chen*: sempre neutro.
+g|A|___ Lehrer (der/die/das)|der|*-er* para quem faz a acção: masculino.
+g|A|___ Museum (der/die/das)|das|Terminação *-um*: neutro.
+g|A|___ Information (der/die/das)|die|Terminação *-ion*: feminino.
+g|A|___ Montag (segunda-feira: der/die/das)|der|Os dias da semana são todos masculinos.
+g|A|___ Freiheit (liberdade: der/die/das)|die|Terminação *-heit*: sempre feminino.
+m|A|«Die Lampe ist neu. ___ ist schön.»|Sie;Er;Es|*die* → *sie*, também para objectos.
+m|A|«Der Tisch ist alt. ___ ist hier.»|Er;Es;Sie|*der* → *er*. Em inglês seria «it», em alemão não.
+m|A|Porque é que «Mädchen» é neutro?|Por causa da terminação -chen;Porque é uma criança;É um erro histórico sem regra|Todos os diminutivos em *-chen* e *-lein* são neutros.
+m|A|Qual é a melhor forma de aprender um nome?|Com o artigo, como uma só palavra;Sem artigo, para ser mais rápido;Com o género português|O género português engana: «a mesa» é *der Tisch*.
+t|A|O livro é novo.|Das Buch ist neu|*das Buch*: nome curto, sem pista, decora-se com o artigo.
+t|A|A cadeira é velha.|Der Stuhl ist alt|*der Stuhl*: masculino, ao contrário de «a cadeira».
+@O
+Ist der Tisch neu? | A mesa é nova? | ja er ist neu / nein er ist alt / nein er ist nicht neu / ja der tisch ist neu | Ja, er ist neu.
+Wo ist die Lampe? | Onde está o candeeiro? | sie ist hier / die lampe ist hier / hier | Sie ist hier.
+@S
+- Três géneros: *der* (m), *die* (f), *das* (n).
+- *-ung, -heit, -keit, -schaft, -ion, -in* → *die*; *-chen, -um* → *das*; *-er* (pessoa) → *der*.
+- Sem pista, decora artigo + nome.
+- *der → er, die → sie, das → es*.
+%% 8 | Um, uma, nenhum | ein e kein
+> Usar ein e eine
+> Negar substantivos com kein
+> Saber quando não se usa artigo
+== O artigo indefinido
+«Um / uma» em alemão é *ein / eine*. Usa-se, como em português, quando algo aparece **pela primeira vez** ou não é específico:
+| Género | Definido | Indefinido
+| masculino | *der Tisch* | *ein Tisch*
+| feminino | *die Lampe* | *eine Lampe*
+| neutro | *das Buch* | *ein Buch*
+Masculino e neutro são iguais: *ein*. Só o feminino leva *-e*. Um truque: *die* acaba em *-e*, *eine* também.
+Sequência típica: *Das ist **ein** Buch. **Das** Buch ist neu.* Primeiro «um», depois «o», tal como fazemos.
+== Não existe plural de ein
+«Uns, umas» não tem equivalente directo. No plural, simplesmente não há artigo: *Das sind Bücher.* (São livros.)
+== kein: o «não» dos substantivos
+O português diz «isto não é uma mesa». O alemão junta o «não» ao «um» e faz uma só palavra: *k + ein*.
+| Género | Afirmação | Negação
+| masculino | *Das ist ein Tisch.* | *Das ist kein Tisch.*
+| feminino | *Das ist eine Lampe.* | *Das ist keine Lampe.*
+| neutro | *Das ist ein Buch.* | *Das ist kein Buch.*
+| plural | *Das sind Bücher.* | *Das sind keine Bücher.*
+Ao contrário de *ein*, o *kein* **tem plural**: *keine*.
+Regra simples: se na frase positiva há *ein* ou não há artigo nenhum, nega-se com *kein*. Se há *der/die/das*, usa-se *nicht*: *Das ist nicht der Tisch.*
+== Quando não há artigo
+- Profissões e nacionalidades: *Ich bin Student.*
+- Cidades e quase todos os países: *Portugal ist schön.* Excepções com artigo: *die Schweiz* (a Suíça), *die Türkei*, *die USA* (plural).
+- Quantidades não definidas: *Ich trinke Wasser.* (Bebo água.)
+@V
+ein | um | ain
+eine | uma | AI-ne
+kein | nenhum / não… um | kain
+keine | nenhuma / não… uma | KAI-ne
+das Handy; die Handys | o telemóvel | HÉN-di
+der Computer; die Computer | o computador | kóm-PIU-ta
+die Tasche; die Taschen | a mala / o saco | TA-xe
+der Schlüssel; die Schlüssel | a chave | XLÜ-ssel
+der Stift; die Stifte | a caneta / o lápis | xtift
+die Brille; die Brillen | os óculos | BRI-le
+das Auto; die Autos | o carro | AU-to
+das Problem; die Probleme | o problema | pro-BLÊM
+aber | mas | A-ba
+@E
+Das ist ein Handy. | Isto é um telemóvel.
+Das ist eine Tasche. | Isto é uma mala.
+Das ist kein Computer. | Isto não é um computador.
+Das ist keine Brille. | Isto não são uns óculos.
+Kein Problem! | Não há problema!
+Das sind keine Schlüssel. | Isto não são chaves.
+Das ist ein Auto. Das Auto ist neu. | Isto é um carro. O carro é novo.
+@D Perdidos e achados
+Frau Weber: Guten Tag. Ist das eine Tasche? | Boa tarde. Isto é uma mala?
+Mitarbeiter: Ja, das ist eine Tasche. | Sim, é uma mala.
+Frau Weber: Und was ist das? Ein Handy? | E isto o que é? Um telemóvel?
+Mitarbeiter: Nein, das ist kein Handy. Das ist eine Brille. | Não, não é um telemóvel. São uns óculos.
+Frau Weber: Ah! Die Brille ist alt, aber sehr schön. | Ah! Os óculos são velhos, mas muito bonitos.
+Mitarbeiter: Und hier ist ein Schlüssel. | E aqui está uma chave.
+@N *die Brille* é singular em alemão: um objecto, uma palavra. *das Handy* parece inglês, mas um inglês não o usa assim: é invenção alemã.
+@X
+Das ist nicht ein Buch. => Das ist kein Buch. | *nicht* + *ein* funde-se em *kein*.
+Das ist ein Lampe. => Das ist eine Lampe. | Feminino leva *-e*.
+Ich bin ein Student. => Ich bin Student. | Profissões sem artigo.
+@Q
+g|A|Das ist ___ Tasche. (uma)|eine|*die Tasche* → *eine*.
+g|A|Das ist ___ Auto. (um)|ein|*das Auto* → *ein*, sem terminação.
+g|A|Das ist ___ Schlüssel. (uma)|ein|*der Schlüssel* é masculino em alemão → *ein*.
+g|G|Das ist ___ Handy. Das ist eine Brille. (negação)|kein|*das Handy* → *kein*, sem *-e*.
+g|G|Das ist ___ Lampe. Das ist ein Stuhl. (negação)|keine|*die Lampe* → *keine*.
+g|G|Das sind ___ Bücher. (negação)|keine|No plural é sempre *keine*.
+m|A|«Das ist ein Tisch. ___ Tisch ist neu.»|Der;Ein;Die|À segunda menção já é conhecido: artigo definido, e *Tisch* é masculino.
+m|G|«Isto não é um problema.»|Das ist kein Problem.;Das ist nicht ein Problem.;Das ist nein Problem.|*nicht ein* não se usa: junta-se em *kein*.
+m|G|«Isto não é a mesa (aquela).»|Das ist nicht der Tisch.;Das ist kein der Tisch.;Das ist keine Tisch.|Com artigo definido nega-se com *nicht*.
+m|A|Qual país leva artigo?|die Schweiz;Portugal;Deutschland|São poucos os que levam: *die Schweiz, die Türkei, die USA*…
+t|F|Não há problema!|Kein Problem|Expressão muito usada, também para «de nada».
+t|A|Isto é uma caneta.|Das ist ein Stift / Das ist ein Kuli|*der Stift*: masculino, logo *ein*.
+@O
+Ist das ein Handy? | Isto é um telemóvel? | ja das ist ein handy / nein das ist kein handy / ja | Ja, das ist ein Handy.
+Was ist das? | O que é isto? | das ist ein … / das ist eine … / das sind … | Das ist ein Buch.
+@S
+- *ein* (m, n), *eine* (f), plural sem artigo.
+- *kein* nega *ein* e nomes sem artigo; tem plural *keine*.
+- Com *der/die/das* usa-se *nicht*.
+%% 9 | Um livro, dois livros | Plural
+> Perceber os cinco padrões de plural
+> Usar die no plural
+> Usar quantidades no dia-a-dia
+== A parte fácil
+No plural, o artigo definido é **sempre** *die*, seja qual for o género:
+| Singular | Plural
+| *der Tisch* | *die Tische*
+| *die Lampe* | *die Lampen*
+| *das Buch* | *die Bücher*
+O género deixa de se notar. *ein* desaparece e *kein* passa a *keine*.
+== A parte que se treina: cinco padrões
+O português junta quase sempre «s». O alemão tem cinco soluções:
+| Padrão | Quando é típico | Exemplo
+| -e (às vezes com Umlaut) | muitos masculinos curtos | *der Tisch → die Tische*, *der Stuhl → die Stühle*
+| -(e)n | quase todos os femininos | *die Lampe → die Lampen*
+| -er (com Umlaut se possível) | muitos neutros curtos | *das Kind → die Kinder*, *das Buch → die Bücher*
+| nada (às vezes Umlaut) | nomes em -er, -en, -el, -chen | *das Fenster → die Fenster*
+| -s | estrangeirismos | *das Auto → die Autos*
+== A regra que vale mais
+Se a palavra é **feminina**, aposta em *-n* ou *-en*: acertas na grande maioria das vezes. Excepções frequentes: *die Stadt → die Städte* (cidade), *die Hand → die Hände* (mão).
+Femininos em *-in* duplicam o *n*: *die Freundin → die Freundinnen*.
+== O Umlaut como marca de plural
+Em *Mann → Männer* ou *Stuhl → Stühle* a vogal muda. Só *a, o, u, au* podem receber Umlaut. O inglês guarda restos do mesmo fenómeno: «man → men», «foot → feet».
+== Como estudar
+No dicionário verás *das Buch, ¨-er*: significa plural com Umlaut e *-er*. Nas tabelas desta aplicação damos sempre o plural completo. Aprende três coisas de uma vez: **das Buch, die Bücher**.
+== Só singular, só plural
+*die Leute* (as pessoas) só existe no plural. *das Obst* (a fruta) só no singular.
+@V
+der Apfel; die Äpfel | a maçã | AP-fel
+die Stadt; die Städte | a cidade | xtat
+das Haus; die Häuser | a casa | hauss
+die Straße; die Straßen | a rua | XTRA-sse
+das Foto; die Fotos | a fotografia | FÔ-to
+der Hund; die Hunde | o cão | hunt
+die Katze; die Katzen | o gato | KA-tse
+das Zimmer; die Zimmer | o quarto | TSI-ma
+die Leute | as pessoas | LÓI-te
+viele | muitos | FI-le
+wie viele | quantos | vi FI-le
+groß | grande | gross
+klein | pequeno | klain
+@E
+Die Häuser sind alt. | As casas são velhas.
+Wie viele Kinder sind hier? | Quantas crianças estão aqui?
+Hier sind viele Leute. | Há aqui muitas pessoas.
+Zwei Hunde und drei Katzen. | Dois cães e três gatos.
+Die Städte sind groß. | As cidades são grandes.
+Die Zimmer sind klein, aber schön. | Os quartos são pequenos, mas bonitos.
+Das sind keine Fotos. | Isto não são fotografias.
+@D As fotografias
+Lea: Was ist das? | O que é isto?
+Ben: Das sind Fotos. Hier ist Lissabon. | São fotografias. Aqui é Lisboa.
+Lea: Die Häuser sind schön! Und so viele Leute! | As casas são bonitas! E tantas pessoas!
+Ben: Ja, die Stadt ist groß. Und das ist Óbidos. | Sim, a cidade é grande. E isto é Óbidos.
+Lea: Die Straßen sind sehr klein. Und wie viele Katzen! | As ruas são muito pequenas. E quantos gatos!
+@N *so viele* = tantos. *wie viele* pergunta «quantos» com coisas que se contam.
+@X
+die Kindes / die Kinds => die Kinder | O *-s* só serve para estrangeirismos.
+das Bücher => die Bücher | No plural o artigo é sempre *die*.
+die Freundinen => die Freundinnen | Dois *n*.
+@Q
+g|V|das Buch → die ___|Bücher / Buecher|Neutro curto: Umlaut + *-er*.
+g|V|die Lampe → die ___|Lampen|Feminino em *-e*: junta-se *-n*.
+g|V|das Auto → die ___|Autos|Estrangeirismo: *-s*.
+g|V|der Tisch → die ___|Tische|Masculino curto: *-e*.
+g|V|das Fenster → die ___|Fenster|Nomes em *-er* neutros não mudam.
+g|V|die Freundin → die ___|Freundinnen|*-in* duplica o *n* e junta *-en*.
+g|V|das Kind → die ___|Kinder|Neutro curto: *-er*.
+g|A|___ Häuser sind alt. (der/die/das)|Die|Plural: sempre *die*, embora o singular seja *das Haus*.
+g|C|Die Städte ___ groß. (sein)|sind|Sujeito plural pede verbo no plural.
+m|G|Em que grupo é mais seguro apostar em -(e)n?|femininos;masculinos;neutros|A grande maioria dos femininos faz plural em *-n* ou *-en*.
+m|G|«Quantas pessoas?»|Wie viele Leute?;Wie Leute?;Viele Leute?|*wie viele* = quantos; *viele* = muitos.
+t|F|As casas são pequenas.|Die Häuser sind klein / Die Haeuser sind klein|O adjectivo não muda depois de *sein*.
+t|F|Dois cães e um gato.|Zwei Hunde und eine Katze|*die Katze* → *eine Katze*.
+@O
+Wie viele Leute sind hier? | Quantas pessoas estão aqui? | hier sind … leute / hier ist … | Hier sind drei Leute.
+Ist Lissabon groß? | Lisboa é grande? | ja lissabon ist groß / ja sehr groß / ja die stadt ist groß / nein … | Ja, Lissabon ist groß.
+@S
+- Artigo do plural: sempre *die*.
+- Padrões: *-e, -(e)n, -er, —, -s*, com ou sem Umlaut.
+- Femininos: quase sempre *-(e)n*.
+- Aprende singular e plural juntos.
+%% 10 | A minha família | Possessivos
+> Falar da família
+> Usar mein, dein, sein, ihr, unser, euer
+> Distinguir sein (dele) de ihr (dela)
+== Os possessivos
+Cada pessoa tem o seu:
+| Pessoa | Possessivo | Português
+| *ich* | *mein* | meu
+| *du* | *dein* | teu
+| *er / es* | *sein* | dele
+| *sie* | *ihr* | dela
+| *wir* | *unser* | nosso
+| *ihr* | *euer* | vosso
+| *sie* | *ihr* | deles
+| *Sie* | *Ihr* | seu (formal)
+== Terminações: as mesmas de ein e kein
+Não há nada de novo para decorar. Masculino e neutro sem terminação; feminino e plural com *-e*:
+| Género | ein | mein
+| *der Bruder* | *ein Bruder* | *mein Bruder*
+| *die Schwester* | *eine Schwester* | *meine Schwester*
+| *das Kind* | *ein Kind* | *mein Kind*
+| *die Eltern* (pl.) | — | *meine Eltern*
+Com terminação, *euer* perde um *e*: *euer Bruder*, mas *eure Schwester*.
+== Duas decisões em cada possessivo
+O português faz só uma: «seu/sua» concorda com a coisa possuída e fica ambíguo. O alemão faz duas:
+- **Quem possui?** escolhe a palavra: *sein* (dele) ou *ihr* (dela).
+- **O que é possuído?** escolhe a terminação: *-* ou *-e*.
+Exemplos:
+- O irmão do Tom: *sein Bruder*. A irmã do Tom: *seine Schwester*.
+- O irmão da Lea: *ihr Bruder*. A irmã da Lea: *ihre Schwester*.
+O inglês ajuda na primeira decisão: «his» = *sein*, «her» = *ihr*.
+Atenção: *sein* também é o verbo «ser». O contexto resolve: antes de um nome é possessivo.
+== Sem artigo antes
+O português diz «**o** meu irmão». O alemão diz só *mein Bruder*. Nunca *der mein Bruder*.
+== Outra forma: o -s dos nomes
+Com nomes próprios junta-se *-s*, sem apóstrofo: *Annas Bruder* (o irmão da Anna). Na fala usa-se muito *der Bruder von Anna*.
+@V
+die Familie; die Familien | a família | fa-MI-lie
+der Vater; die Väter | o pai | FA-ta
+die Mutter; die Mütter | a mãe | MU-ta
+die Eltern | os pais (pai e mãe) | ÉL-tern
+der Bruder; die Brüder | o irmão | BRU-da
+die Schwester; die Schwestern | a irmã | XVÉS-ta
+der Sohn; die Söhne | o filho | zôn
+die Tochter; die Töchter | a filha | TÓRR-ta
+die Großeltern | os avós | GRÔSS-él-tern
+die Geschwister | os irmãos (e irmãs) | gue-XVIS-ta
+verheiratet | casado | fea-HAI-ra-tet
+ledig | solteiro | LÊ-dihh
+mein | meu | main
+dein | teu | dain
+@E
+Das ist mein Bruder. | Este é o meu irmão.
+Meine Schwester heißt Rita. | A minha irmã chama-se Rita.
+Wie heißt deine Mutter? | Como se chama a tua mãe?
+Sein Vater arbeitet in Berlin. | O pai dele trabalha em Berlim.
+Ihre Tochter ist klein. | A filha dela é pequena.
+Unsere Eltern wohnen in Porto. | Os nossos pais moram no Porto.
+Annas Bruder ist verheiratet. | O irmão da Anna é casado.
+@D A fotografia de família
+Jonas: Wer ist das? Ist das dein Bruder? | Quem é este? É o teu irmão?
+Marta: Ja, das ist mein Bruder Pedro. Und das ist seine Frau. | Sim, é o meu irmão Pedro. E esta é a mulher dele.
+Jonas: Und die Kinder? | E as crianças?
+Marta: Ihr Sohn heißt Luís und ihre Tochter heißt Eva. | O filho deles chama-se Luís e a filha chama-se Eva.
+Jonas: Sind das deine Eltern? | Estes são os teus pais?
+Marta: Nein, das sind meine Großeltern! | Não, são os meus avós!
+@N Aqui *ihr Sohn* significa «o filho **deles**»: *ihr* serve para «dela» e «deles». *Frau* significa também «esposa» e *Mann* «marido».
+@X
+Das ist der mein Bruder. => Das ist mein Bruder. | Sem artigo antes do possessivo.
+Tom und ihr Schwester => Tom und seine Schwester | O dono é o Tom (*sein*), a coisa é feminina (*-e*).
+Mein Eltern => Meine Eltern | Plural leva *-e*.
+@Q
+g|G|Das ist ___ Schwester. (minha)|meine|Feminino: *-e*.
+g|G|Wie heißt ___ Bruder? (teu)|dein|Masculino: sem terminação.
+g|G|Tom und ___ Schwester (dele)|seine|Dono masculino → *sein*; *Schwester* feminina → *-e*.
+g|G|Lea und ___ Bruder (dela)|ihr|Dona feminina → *ihr*; *Bruder* masculino → sem terminação.
+g|G|___ Eltern wohnen in Porto. (nossos)|Unsere|Plural: *-e*.
+g|G|Frau Weber, wie heißt ___ Sohn? (seu, formal)|Ihr|Formal: *Ihr*, com maiúscula.
+g|G|Rui und Eva, wo ist ___ Auto? (vosso)|euer|*das Auto* é neutro: *euer* sem terminação.
+m|G|«ihre Tochter» pode significar:|a filha dela ou a filha deles;a filha dele;a tua filha|*ihr-* cobre «dela» e «deles». «Dele» seria *seine Tochter*.
+m|V|«die Geschwister» são:|irmãos e irmãs;só irmãs;primos|É uma palavra só de plural que inclui os dois sexos.
+m|G|«O irmão da Anna»|Annas Bruder;Anna Bruder;Bruder Annas|Nome próprio + *-s*, sem apóstrofo.
+t|F|O meu pai chama-se Rui.|Mein Vater heißt Rui / Mein Vater heisst Rui|Sem artigo antes do possessivo.
+t|F|A irmã dele é casada.|Seine Schwester ist verheiratet|*seine*: dono masculino, coisa feminina.
+@O
+Wie heißt dein Vater? | Como se chama o teu pai? | mein vater heißt … / er heißt … | Mein Vater heißt Paul.
+Bist du verheiratet? | És casado? | ja ich bin verheiratet / nein ich bin nicht verheiratet / nein ich bin ledig / nein / ja | Nein, ich bin nicht verheiratet.
+@S
+- *mein, dein, sein, ihr, unser, euer, ihr, Ihr*.
+- Terminações iguais às de *ein/kein*: feminino e plural com *-e*.
+- *sein* = dele; *ihr* = dela ou deles.
+%% 11 | Tenho um irmão | haben e acusativo
+> Conjugar haben
+> Perceber o que é um caso
+> Usar o acusativo: den, einen, keinen, meinen
+== O verbo haben (ter)
+| Pronome | haben
+| *ich* | *habe*
+| *du* | *hast*
+| *er / sie / es* | *hat*
+| *wir* | *haben*
+| *ihr* | *habt*
+| *sie / Sie* | *haben*
+Só *du hast* e *er hat* são irregulares: perdem o *b*.
+== O que é um «caso»
+Lê: «O cão morde o homem.» Em português, sabes quem morde pela **ordem**. Se trocares, muda tudo. O alemão marca o papel de cada um **no artigo**. Essa marca chama-se *caso*. Hoje aprendes dois:
+- **Nominativo**: o sujeito, quem faz. Pergunta: *wer?* (quem?). É o que usaste até aqui.
+- **Acusativo**: o complemento directo, quem ou o que recebe a acção. Pergunta: *wen?* (quem?) ou *was?* (o quê?).
+O português ainda tem casos, mas só nos pronomes: «**eu** vejo» / «vê-**me**». O inglês também: «he» / «him».
+== A excelente notícia: só muda o masculino
+| Género | Nominativo | Acusativo
+| masculino | *der, ein, kein, mein* | *den, einen, keinen, meinen*
+| feminino | *die, eine, keine* | *die, eine, keine*
+| neutro | *das, ein, kein* | *das, ein, kein*
+| plural | *die, keine* | *die, keine*
+Decora só isto: **no acusativo, o masculino ganha -en**: *der → den, ein → einen*.
+== Quando usar
+Estes verbos pedem sempre acusativo: *haben, brauchen* (precisar), *kaufen* (comprar), *suchen* (procurar), *sehen* (ver), *trinken* (beber).
+- *Ich habe **einen** Bruder.* Tenho um irmão.
+- *Ich suche **den** Schlüssel.* Procuro a chave.
+- *Ich kaufe **das** Buch.* Compro o livro.
+O verbo *sein* **nunca** leva acusativo: é um sinal de igual. *Das ist ein Tisch* (nominativo).
+== A liberdade que o caso dá
+*Der Hund sucht den Mann* e *Den Mann sucht der Hund* querem dizer **o mesmo**: o cão procura o homem. O *den* mostra quem é procurado, esteja onde estiver. É por isto que os artigos são tão importantes.
+@V
+haben | ter | HA-ben
+brauchen | precisar de | BRAU-rren
+suchen | procurar | ZU-rren
+kaufen | comprar | KAU-fen
+sehen | ver | ZÊ-en
+die Zeit; die Zeiten | o tempo (horas) | tsait
+der Termin; die Termine | a marcação / a reunião | tér-MIN
+das Geld | o dinheiro | guélt
+der Hunger | a fome | HUNG-a
+der Durst | a sede | durst
+die Idee; die Ideen | a ideia | i-DÊ
+der Kuli; die Kulis | a esferográfica | KU-li
+die Karte; die Karten | o cartão / o bilhete | KAR-te
+@E
+Ich habe einen Bruder. | Tenho um irmão.
+Hast du Zeit? | Tens tempo?
+Sie hat eine Tochter und einen Sohn. | Ela tem uma filha e um filho.
+Ich suche den Schlüssel. | Estou à procura da chave.
+Wir brauchen einen Tisch. | Precisamos de uma mesa.
+Ich habe Hunger. | Tenho fome.
+Er kauft das Auto. | Ele compra o carro.
+Ich habe keinen Termin. | Não tenho marcação.
+@D À porta do escritório
+Lena: Guten Morgen! Hast du einen Kuli? | Bom dia! Tens uma esferográfica?
+Paul: Ja, hier. Was suchst du? | Sim, toma. O que procuras?
+Lena: Ich suche den Schlüssel. Ich habe um zehn einen Termin! | Procuro a chave. Tenho uma reunião às dez!
+Paul: Du hast den Schlüssel hier, Lena. | Tens a chave aqui, Lena.
+Lena: Oh, danke! Und hast du auch ein Wasser? Ich habe Durst. | Oh, obrigada! E também tens uma água? Tenho sede.
+Paul: Nein, ich habe kein Wasser. | Não, não tenho água.
+@N *brauchen* leva acusativo directo, sem «de»: «preciso **de** uma mesa» = *ich brauche einen Tisch*. Em *Hunger haben* não há artigo.
+@X
+Ich habe ein Bruder. => Ich habe einen Bruder. | *Bruder* é masculino e complemento directo: *einen*.
+Das ist einen Tisch. => Das ist ein Tisch. | Depois de *sein* é nominativo.
+Er habt Zeit. => Er hat Zeit. | *er hat*, sem *b*.
+@Q
+g|C|Du ___ Zeit. (haben)|hast|Perde o *b*: *du hast*.
+g|C|Er ___ Hunger. (haben)|hat|*er hat*, com *t* e sem *b*.
+g|A|Ich suche ___ Schlüssel. (der → ?)|den|Complemento directo masculino: *den*.
+g|A|Wir brauchen ___ Tisch. (um)|einen|Masculino no acusativo: *einen*.
+g|A|Sie hat ___ Tochter. (uma)|eine|O feminino não muda no acusativo.
+g|A|Er kauft ___ Auto. (um)|ein|O neutro não muda no acusativo.
+g|G|Ich habe ___ Bruder. (nenhum)|keinen|*kein* + *-en*: masculino no acusativo.
+g|A|Das ist ___ Computer. (um)|ein|Depois de *sein* é nominativo: *ein*, sem *-en*.
+m|G|Que verbo NÃO pede acusativo?|sein;haben;kaufen|*sein* iguala sujeito e predicado: nominativo.
+m|K|«Den Mann sucht der Hund.» Quem procura?|o cão;o homem;os dois|*der Hund* é nominativo, logo sujeito, mesmo estando no fim.
+m|G|Que género muda no acusativo?|só o masculino;todos;feminino e neutro|*der → den*, *ein → einen*. Os outros ficam iguais.
+t|F|Tenho um irmão.|Ich habe einen Bruder|*einen*: masculino, complemento directo.
+t|F|Preciso de uma caneta.|Ich brauche einen Stift / Ich brauche einen Kuli|*brauchen* não leva preposição.
+@O
+Hast du Geschwister? | Tens irmãos? | ja ich habe einen bruder / ja ich habe eine schwester / ja ich habe … / nein ich habe keine geschwister / nein | Ja, ich habe einen Bruder.
+Hast du Hunger? | Tens fome? | ja ich habe hunger / nein ich habe keinen hunger / ja / nein | Nein, ich habe keinen Hunger.
+@S
+- *haben*: *habe, hast, hat, haben, habt, haben*.
+- Nominativo = sujeito; acusativo = complemento directo.
+- Só o masculino muda: *der→den, ein→einen, kein→keinen, mein→meinen*.
+- Depois de *sein*, nominativo.
+%% 12 | Revisão: coisas e pessoas | Revisão do módulo 2 | R
+> Dominar artigos, plurais e possessivos em conjunto
+> Escolher entre nominativo e acusativo
+> Avaliar o módulo 2
+== A tabela que resume o módulo
+| | masc. | fem. | neutro | plural
+| Nominativo | *der / ein / mein* | *die / eine / meine* | *das / ein / mein* | *die / — / meine*
+| Acusativo | *den / einen / meinen* | *die / eine / meine* | *das / ein / mein* | *die / — / meine*
+Oito quadrados, e só um é diferente no acusativo: o masculino.
+== O método das três perguntas
+Antes de escreveres um artigo, pergunta:
+- 1. **Que género** tem a palavra? (*Schlüssel* → *der*)
+- 2. **Que papel** tem na frase? (*Ich suche…* → complemento directo → acusativo)
+- 3. **Definido, indefinido ou possessivo?** (*o* → *den*; *um* → *einen*; *o meu* → *meinen*)
+Ao início demoras cinco segundos. Ao fim de umas semanas, a frase «soa mal» se estiver errada.
+== Pronomes que retomam o nome
+No acusativo, o pronome masculino também muda: *er → ihn*.
+- *Wo ist der Schlüssel? Ich suche **ihn**.* Procuro-a (a chave).
+- *Die Tasche? Ich kaufe **sie**.* Compro-a.
+- *Das Buch? Ich brauche **es**.* Preciso dele.
+Repara na mesma letra final: *den*, *einen*, *ihn*.
+== kein ou nicht: recapitular
+- Nome com *ein* ou sem artigo → *kein*: *Ich habe kein Auto.*
+- Tudo o resto → *nicht*: *Ich komme nicht. Das ist nicht mein Auto.*
+@V
+ihn | o / ele (acusativo) | in
+die Wohnung; die Wohnungen | o apartamento | VO-nung
+das Tier; die Tiere | o animal | tia
+der Nachbar; die Nachbarn | o vizinho | NARR-bar
+finden | achar / encontrar | FIN-den
+teuer | caro | TÓI-a
+billig | barato | BI-lihh
+leider | infelizmente | LAI-da
+@E
+Wo ist mein Handy? Ich suche es. | Onde está o meu telemóvel? Ando à procura dele.
+Der Tisch ist schön. Ich kaufe ihn. | A mesa é bonita. Vou comprá-la.
+Ich finde die Wohnung zu teuer. | Acho o apartamento demasiado caro.
+Unser Nachbar hat einen Hund. | O nosso vizinho tem um cão.
+Leider habe ich kein Geld. | Infelizmente não tenho dinheiro.
+Meine Schwester hat zwei Kinder. | A minha irmã tem dois filhos.
+@D Na feira da ladra
+Marta: Wie schön! Ist das eine Lampe? | Que bonito! Isto é um candeeiro?
+Verkäufer: Ja. Sie ist sehr alt. | É. É muito antigo.
+Marta: Und der Stuhl? Wie finden Sie ihn, Herr Klein? | E a cadeira? Que lhe parece, senhor Klein?
+Herr Klein: Ich finde ihn schön, aber zu teuer. | Acho-a bonita, mas demasiado cara.
+Marta: Ich kaufe die Lampe. Den Stuhl brauche ich nicht. | Levo o candeeiro. Da cadeira não preciso.
+@N *Den Stuhl brauche ich nicht*: o complemento passou para o início para dar ênfase. O *den* garante que ninguém pensa que a cadeira é o sujeito. *zu teuer* = demasiado caro.
+@X
+Der Tisch? Ich kaufe er. => Ich kaufe ihn. | Pronome masculino no acusativo: *ihn*.
+Ich habe nicht Geld. => Ich habe kein Geld. | Nome sem artigo nega-se com *kein*.
+@Q
+g|A|Ich finde ___ Hund schön. (o)|den|*finden* pede acusativo; *Hund* é masculino.
+g|A|___ Hund heißt Rex. (o)|Der|Sujeito: nominativo.
+g|G|Der Stuhl? Ich kaufe ___. (pronome)|ihn|*der Stuhl* → *er* → acusativo *ihn*.
+g|G|Die Lampe? Ich kaufe ___. (pronome)|sie|O feminino não muda.
+g|G|Ich habe ___ Zeit. (negação)|keine|*die Zeit*, sem artigo → *keine*.
+g|G|Das ist ___ mein Auto. (negação)|nicht|Com possessivo usa-se *nicht*.
+g|G|Tom sucht ___ Bruder. (o irmão dele)|seinen|Dono masculino (*sein*) + masculino acusativo (*-en*).
+g|V|die Wohnung → die ___|Wohnungen|Feminino em *-ung*: *-en*.
+m|A|Que linha está toda certa?|der Tisch, die Lampe, das Buch;die Tisch, der Lampe, das Buch;der Tisch, das Lampe, die Buch|*Tisch* m, *Lampe* f, *Buch* n.
+m|G|«Ich finde die Wohnung teuer.» Aqui «finden» significa:|achar (opinião);encontrar;perder|*finden* + acusativo + adjectivo exprime opinião.
+t|F|O meu vizinho tem um cão.|Mein Nachbar hat einen Hund|Sujeito *mein Nachbar* (nom.), complemento *einen Hund* (acus.).
+t|F|Infelizmente não tenho tempo.|Leider habe ich keine Zeit / Ich habe leider keine Zeit|Se *leider* abre a frase, o verbo vem logo a seguir.
+@O
+Hast du einen Hund oder eine Katze? | Tens um cão ou um gato? | ja ich habe einen hund / ja ich habe eine katze / nein ich habe keinen hund / nein ich habe … / ja / nein | Nein, ich habe keinen Hund.
+Wie heißt deine Mutter? | Como se chama a tua mãe? | meine mutter heißt … / sie heißt … | Meine Mutter heißt Maria.
+@R A família Klein
+Herr und Frau Klein wohnen in Köln. Sie haben zwei Kinder: einen Sohn und eine Tochter. Der Sohn heißt Ben. Er ist Student und braucht einen Computer, aber er hat kein Geld. Die Tochter heißt Mia. Sie hat einen Hund und drei Katzen. Die Wohnung ist klein, aber schön. Der Nachbar findet die Tiere nicht so schön.
+? Was braucht Ben? | einen Computer;einen Hund;eine Wohnung | *Er … braucht einen Computer.*
+? Wer hat Tiere? | Mia;Ben;der Nachbar | *Sie hat einen Hund und drei Katzen*: *sie* é a Mia.
+? O que pensa o vizinho dos animais? | não gosta muito;adora-os;quer comprá-los | *findet die Tiere nicht so schön* = não lhes acha muita graça.
+@S
+- Género → papel → tipo de artigo: três perguntas, sempre por esta ordem.
+- *er → ihn* no acusativo; *sie* e *es* não mudam.
+- *kein* para nomes sem artigo ou com *ein*; *nicht* para o resto.
